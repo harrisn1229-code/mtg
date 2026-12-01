@@ -2092,20 +2092,36 @@
     state.binders = Array.isArray(data.binders) ? data.binders : []; state.cards = Object.assign({}, state.cards, data.cards || {});
     normaliseState(); touch(); save(); refresh(); toast("Backup restored.");
   }
-  async function refreshPrices(){
+  // Prices also refresh on their own (quietly, at most once a day): when any card you have, want or play has no price
+  // yet — new published cards arrive unpriced — or when the last refresh is more than a week old.
+  async function autoPrices(){
+    const LS = "mtg-prices-auto";
+    let t = 0; try { t = +localStorage.getItem(LS) || 0; } catch(e){}
+    if (Date.now() - t < 20 * 3600e3 || navigator.onLine === false) return;
+    const keys = new Set();
+    Object.values(state.collection).concat(Object.values(state.wishlist)).forEach((e) => keys.add(e.set + ":" + e.cn));
+    state.decks.forEach((d) => d.entries.forEach((e) => keys.add(e.set + ":" + e.cn)));
+    if (!keys.size) return;
+    const unpriced = Array.from(keys).some((k) => { const c = state.cards[k]; const p = c && c.prices; return !p || (p.usd == null && p.usd_foil == null && p.usd_etched == null); });
+    const stale = !state.meta.pricedAt || (Date.now() - Date.parse(state.meta.pricedAt)) > 7 * 864e5;
+    if (!unpriced && !stale) return;
+    if (await refreshPrices(true)) { try { localStorage.setItem(LS, String(Date.now())); } catch(e){} }
+  }
+  async function refreshPrices(quiet){
     const keys = new Set();
     Object.values(state.collection).concat(Object.values(state.wishlist)).forEach((e) => keys.add(e.set + ":" + e.cn));
     state.decks.forEach((d) => d.entries.forEach((e) => keys.add(e.set + ":" + e.cn)));
     const idents = Array.from(keys).map((k) => { const c = state.cards[k]; const [set, cn] = [k.slice(0, k.indexOf(":")), k.slice(k.indexOf(":") + 1)]; return c && c.id ? { id: c.id } : { set, collector_number: cn }; });
-    if (!idents.length){ toast("Nothing to price yet."); return; }
-    const pg = progress("Refreshing prices");
+    if (!idents.length){ if (!quiet) toast("Nothing to price yet."); return false; }
+    const pg = quiet ? { set(){}, done(){} } : progress("Refreshing prices");
     try {
       const res = await fetchCollection(idents, (n, t) => pg.set(n, t));
       res.found.forEach((raw) => storeCard(trimCard(raw)));
       state.meta.pricedAt = today();
       touch(); save("cards", "meta"); pg.done(); refresh();
       toast("Prices updated for " + plural(res.found.length, "printing") + (res.notFound.length ? " (" + res.notFound.length + " not found)" : "") + ".");
-    } catch(e){ pg.done(); netError(e, "Price refresh stopped."); }
+      return true;
+    } catch(e){ pg.done(); if (!quiet) netError(e, "Price refresh stopped."); return false; }
   }
   // Ask the service worker to look for a new version now. If there is one, it takes over and the page
   // reloads itself (see the controllerchange listener at boot).
@@ -2824,8 +2840,8 @@
     booted = true;
     if (!location.hash || !routes[parseHash().name]) history.replaceState(null, "", "#/collection");
     render();
-    if (got.collection !== undefined) syncPublishedDecks(false);
-    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") syncPublishedDecks(false); });
+    (got.collection !== undefined ? syncPublishedDecks(false) : Promise.resolve()).catch(() => {}).then(autoPrices).catch(() => {});
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") syncPublishedDecks(false).catch(() => {}).then(autoPrices).catch(() => {}); });
     if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)){
       // A new version takes over as soon as it's installed; reload once so it shows now, not next launch.
       const hadCtl = !!navigator.serviceWorker.controller; let reloading = false;
