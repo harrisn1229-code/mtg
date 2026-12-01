@@ -153,6 +153,7 @@ export const charMethods = {
       for (const t of ab.effect.addSubtypes || []) if (!c.subtypes.includes(t)) c.subtypes.push(t);
       if (c.power == null) { c.power = ab.effect.power; c.toughness = ab.effect.toughness; }
     }
+    this.m5OffZone(c, o); // "land cards you own that aren't on the battlefield are Deserts" (engine-m5.js)
     if (c.keywords.changeling) c.allCreatureTypes = true;
     if (c.keywords.devoid) c.colors = [];
     if (o.zone === "stack" && o.x != null && d.cost && /\{X\}/i.test(d.cost)) c.cmc = d.cmc + o.x * (d.cost.match(/\{X\}/gi) || []).length;
@@ -220,6 +221,7 @@ export const charMethods = {
     }
     act.sort((a, b) => a.ts - b.ts);
     this._statics = act;
+    this.m5Refresh(act);
     this._ptDep = statics.some((s) => readsPT(s.st) || (s.cond && readsPT(s.cond)));
 
     // pass 1: base + type-changing

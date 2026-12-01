@@ -48,7 +48,8 @@ export const sheetMethods = {
   openZoom(ids) {
     const o = this.obj(ids[0]);
     if (!o || !o.c) return;
-    if (o.zone === "library" || (o.zone === "hand" && o.owner !== this.me)) return; // never reveal hidden cards
+    const libTop = o.zone === "library" && o.owner === this.me && this.g.canLookTop(o.owner) && (() => { const L = this.player(o.owner).library; return L.length > 0 && oid(L[L.length - 1]) === oid(o.id); })(); // your own top card when you may look at it any time
+    if ((o.zone === "library" && !libTop) || (o.zone === "hand" && o.owner !== this.me)) return; // never reveal hidden cards
     this.closeZoomOnly();
     let c = o.c;
     let v = o.isAbility ? this.stackView(o) : viewOfObj(o);

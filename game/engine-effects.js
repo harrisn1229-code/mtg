@@ -240,6 +240,7 @@ export const effectMethods = {
       case "chosen": { const s = ctx.source && (this.state.objects[ctx.source.id] || ctx.source); return !!s && !!s.chosen && s.chosen[C.key || "mode"] === C.value; }
       default: {
         { const r = this.m1Cond(C, ctx); if (r !== undefined) return r; }
+        { const r5 = this.m5Cond(t, C, ctx); if (r5 !== undefined) return r5; } // delirium (engine-m5.js)
         const m2 = this.m2Cond(t, C, ctx); // library batch m2 conditions (engine-m2.js)
         if (m2 !== undefined) return m2;
         if (!ctx.quiet) this.manualOnce(ctx.source, `Condition not automated (${t}); treated as false`);

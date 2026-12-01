@@ -2161,13 +2161,14 @@
     state.decks = Array.isArray(seed.decks) ? seed.decks : []; state.binders = Array.isArray(seed.binders) ? seed.binders : [];
     state.cards = seed.cards || {};
     state.meta = { seedVersion: seed.seedVersion || "", pricedAt: seed.pricedAt || seed.seedVersion || "", tiers: (seed.config && seed.config.tiers) || [2, 10, 40], loadedAt: new Date().toISOString(),
-      deckSeed: seed.seedVersion || "", pubDecks: state.decks.map((d) => d.id) };
+      deckSeed: seed.seedVersion || "", pubDecks: state.decks.map((d) => d.id), pubColl: Object.keys(state.collection) };
     normaliseState(); touch(); save();
   }
   // Published decks follow the published list on their own: on launch and when the app comes back
   // (at most hourly), new or changed published decks come in and retired ones go, without touching
-  // the collection, wishlist or decks you made here. A published deck you've edited here since its
-  // published date is left alone.
+  // the wishlist or decks you made here. A published deck you've edited here since its published date
+  // is left alone. Cards newly added to the published collection are added here too; nothing already
+  // here is changed, and a published card you've removed here doesn't come back.
   async function syncPublishedDecks(force){
     const LS = "mtg-seed-checked";
     if (!force){ let t = 0; try { t = +localStorage.getItem(LS) || 0; } catch(e){} if (Date.now() - t < 3600e3) return; }
@@ -2189,11 +2190,28 @@
       if (JSON.stringify(ld.entries) !== JSON.stringify(sd.entries) || ld.name !== sd.name){ state.decks[i] = sd; changed.push(sd.name); }
     });
     Object.keys(seed.cards || {}).forEach((k) => { if (!state.cards[k]) state.cards[k] = seed.cards[k]; });
+    // New published collection rows. Devices that haven't tracked the published collection yet take rows added after the
+    // published list they last synced.
+    const prevColl = Array.isArray(meta.pubColl) ? new Set(meta.pubColl) : null;
+    const since = (meta.deckSeed || meta.seedVersion || meta.loadedAt || "").slice(0, 10);
+    let addedCards = 0;
+    Object.keys(seed.collection || {}).forEach((k) => {
+      const v = seed.collection[k];
+      if (state.collection[k] || !v || !(v.qty > 0)) return;
+      if (prevColl ? prevColl.has(k) : !(since && (v.added || "") > since)) return;
+      state.collection[k] = Object.assign({}, v); addedCards += v.qty;
+    });
+    meta.pubColl = Object.keys(seed.collection || {});
     meta.pubDecks = Array.from(pubIds); meta.deckSeed = seed.seedVersion || "";
     normaliseState(); touch(); save();
-    if (changed.length || removed.length){
+    if (changed.length || removed.length || addedCards){
       refresh();
-      toast(changed.length ? "Updated " + (changed.length === 1 ? changed[0] : plural(changed.length, "published deck")) + "." : "Removed " + plural(removed.length, "retired deck") + ".");
+      const parts = [];
+      if (addedCards) parts.push("Added " + plural(addedCards, "card") + " to your collection");
+      if (changed.length) parts.push("updated " + (changed.length === 1 ? changed[0] : plural(changed.length, "published deck")));
+      else if (removed.length) parts.push("removed " + plural(removed.length, "retired deck"));
+      const msg = parts.join(" and ");
+      toast(msg.charAt(0).toUpperCase() + msg.slice(1) + ".");
     } else if (force) toast("Your published decks are up to date.");
   }
   async function reloadSeed(){

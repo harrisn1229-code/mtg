@@ -3,9 +3,9 @@ import assert from "node:assert/strict";
 import { allDecks, loadSeed, cardByName } from "./helpers.js";
 import { buildDeck, listDecks } from "../decks.js";
 
-test("all 4 decks build with zero missing, 1 commander, 99 library cards", () => {
+test("all 5 decks build with zero missing, 1 commander, 99 library cards", () => {
   const decks = allDecks();
-  assert.equal(decks.length, 4);
+  assert.equal(decks.length, 5);
   for (const d of decks) {
     assert.deepEqual(d.missing, [], d.name + " missing");
     assert.equal(d.commanders.length, 1, d.name + " commanders");
@@ -25,7 +25,7 @@ test("listDecks reports playable decks and does not mutate state", () => {
   const st = loadSeed();
   const before = JSON.stringify(st);
   const list = listDecks(st);
-  assert.equal(list.length, 4);
+  assert.equal(list.length, 5);
   for (const l of list) { assert.equal(l.playable, true); assert.equal(l.count, 100); assert.equal(l.missing, 0); }
   assert.equal(JSON.stringify(st), before);
   const d = buildDeck(st, st.decks[0].id);

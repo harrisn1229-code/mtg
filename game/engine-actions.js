@@ -33,11 +33,12 @@ export const actionMethods = {
     const O = (id) => st.objects[id];
     // lands
     if (sorc && pl.landsPlayed < pl.landsPerTurn) {
-      const cands = [...pl.hand.map((id) => [O(id), "hand"]), ...pl.exile.map((id) => [O(id), "exile"]).filter(([o]) => this.mayPlayFromExile(o, p))];
+      const cands = [...pl.hand.map((id) => [O(id), "hand"]), ...pl.exile.map((id) => [O(id), "exile"]).filter(([o]) => this.mayPlayFromExile(o, p)),
+        ...(this.mayPlayLandsFromGy(p) ? pl.graveyard.map((id) => [O(id), "graveyard"]) : [])]; // static playLandsFromGy (Ramunap Excavator)
       for (const [o, zone] of cands) {
         const d0 = o.def;
         if (d0.types.includes("land")) acts.push({ type: "land", obj: o.id, objRef: o, label: `Play ${d0.name}`, zone });
-        if (d0.layout === "mdfc" && d0.faces?.[1]?.types.includes("land") && !d0.types.includes("land"))
+        if (zone !== "graveyard" && d0.layout === "mdfc" && d0.faces?.[1]?.types.includes("land") && !d0.types.includes("land"))
           acts.push({ type: "land", obj: o.id, objRef: o, label: `Play ${d0.faces[1].name}`, zone, variant: "face1" });
       }
     }

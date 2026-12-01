@@ -53,7 +53,7 @@ export const combatMethods = {
       if (this.hasKw(o, "defender") || o.c.cantAttack) continue;
       // "can't attack you" statics (Fealty to the Realm, Champions of Minas Tirith)
       let defs = defenders;
-      for (const s of this._statics) if (s.st.type === "cantAttackYou" && s.you !== a && this._affects(s, o)) defs = defs.filter((d) => d !== pid(s.you));
+      for (const s of this._statics) if (s.st.type === "cantAttackYou" && s.you !== a && this._affects(s, o)) defs = defs.filter((d) => d !== pid(s.you) && !(s.st.walkers && st.objects[d]?.controller === s.you && st.objects[d].c.types.includes("planeswalker"))); // walkers: "…or planeswalkers you control" (Sandwurm Convergence)
       const dirQ = this.attackDirDefenders(a); // Teyo: only the nearest opponent in the chosen direction (and their planeswalkers)
       if (dirQ != null) defs = defs.filter((d) => d === pid(dirQ) || this.state.objects[d]?.controller === dirQ);
       const ds = this.m2Defenders(o, [...defs]);

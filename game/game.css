@@ -125,6 +125,9 @@ html.mp-lock,html.mp-lock body{overflow:hidden;overscroll-behavior:none}
 .cz .tax{position:absolute;right:-6px;top:-6px;z-index:3;min-width:20px;height:20px;padding:0 4px;border-radius:10px;background:var(--brass);color:#1b1306;font:700 11px/20px system-ui;text-align:center}
 .cz.glow .card{box-shadow:0 0 0 2px var(--brass2),0 0 12px 3px rgb(243 216 144 / .7)}
 .cz.opt .card,.cz.sel .card{box-shadow:0 0 0 2px var(--cyan),0 0 12px 3px rgb(95 216 232 / .6)}
+.cz.tp .card{box-shadow:0 0 0 1.5px var(--cyan),0 2px 6px #000a;opacity:.92}
+.cz.tp .pkl{position:absolute;left:0;right:0;bottom:0;z-index:3;font:700 8px/12px system-ui;letter-spacing:.1em;text-align:center;color:var(--cyan);background:rgb(0 0 0 / .62);border-radius:0 0 4px 4px;pointer-events:none}
+.cz.tp.glow .card{box-shadow:0 0 0 2px var(--brass2),0 0 12px 3px rgb(243 216 144 / .7)}
 .emo{position:absolute;z-index:40;left:62px;bottom:-34px;padding:6px 12px;border-radius:14px;background:#f3ecd8;color:#222;font:600 14px var(--serif);box-shadow:0 4px 14px #000a;animation:emo .25s ease-out}
 .emo.opp{top:46px;bottom:auto}
 .emo::before{content:"";position:absolute;left:14px;top:-6px;width:12px;height:12px;background:inherit;transform:rotate(45deg)}

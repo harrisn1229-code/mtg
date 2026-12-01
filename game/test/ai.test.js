@@ -138,6 +138,6 @@ test("reduced simulation: every real-deck pairing finishes without crashes or st
   const r = runSim({ games: 1, seed: 4242, quiet: true });
   assert.equal(r.crashes.length, 0, r.crashes.map((c) => c.repro + " " + c.err).join("\n"));
   assert.equal(r.stalls.length, 0);
-  assert.equal(r.games, 16);
+  assert.equal(r.games, 25);
   assert.ok(r.turns / r.games < 40, "games end in a sensible number of turns");
 });

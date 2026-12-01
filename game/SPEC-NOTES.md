@@ -275,3 +275,15 @@ Engine code is in `engine-m4.js` (a mixin like the others) plus small hooks else
 
 **AI**: scripted effects are valued through `aiValue` (default 8 for any `run` effect); `becomeMonarch`, `getRadCounters` and `level` counters have values in `ai.js`; Read-ahead, protector, mode and pile choices
 use the generic first-option/ordering paths. **UI**: counter badges now name lore/defense/level/stun/shield; player strips show the monarch, rad/energy/experience counters and emblems.
+
+### Deserts deck (overrides-3.js, engine-m5.js)
+Cards of "Muad'Dib, Prophet Foretold — Temur Deserts" live in `game/overrides-3.js` (merged last in `overrides.js`); deviations in `game/overrides-3.requests.md`; tests in `game/test/dune.test.js`.
+
+- **Delirium**: `g.cardTypesIn(p, zone)`, `g.hasDelirium(p, n=4)`, Cond `{type:"delirium", n?, who?}` (the nine card types; multi-type cards count each; tribal = kindred).
+- **Play from the top / look**: statics `{type:"lookTop"}` / `{type:"playFromTop"}` (engine-m4) are honoured with an ability `condition`; the UI shows `g.canLookTop(you)` as a small face-up "TOP" card next to the command zone (`renderPeek` in ui-render.js; tapping opens the normal card view with its play actions).
+- **Lands from the graveyard**: static `{type:"playLandsFromGy"}` -> `g.mayPlayLandsFromGy(p)`; `legalActions` offers `Play <land>` from the graveyard (normal land drop).
+- **Off-zone types**: static `{type:"offZoneTypes", types:["land"], addSubtypes:["desert"]}` (cards you own outside the battlefield; `baseC` + `m5Refresh`). Pair it with an `asType` static for the permanents on the battlefield.
+- **Batched triggers**: ability flag `batchObjs: true` on a `zoneChange` trigger merges the pending per-card events into one trigger with `event.objs` (Hedge Shredder: "one or more land cards are put into your graveyard from your library").
+- **Dynamic targets**: ability `targetsFn(g, ctx, source)` (triggers) returns the target specs at the time the trigger goes on the stack (Jessica: one per opponent); `targets` stays as the default for the AI.
+- **Attack restrictions**: `{type:"cantAttackYou", affects, walkers:true}` also protects your planeswalkers.
+- **AI**: `aiValue` on an effect may be a function `(ai, E) => number` (also honoured for `op:"mill"`); lands played from the library/graveyard get a small score bonus; equip scores subtract a little for expensive costs so the cheaper legal equip wins; `ai.cantAttackMe(o)` removes creatures that can't attack it from the crack-back estimate.

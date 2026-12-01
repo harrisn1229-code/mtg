@@ -29,6 +29,7 @@ import { actionMethods } from "./engine-actions.js";
 import { combatMethods } from "./engine-combat.js";
 import { extMethods } from "./engine-ext.js";
 import { installM3 } from "./engine-m3.js";
+import { m5Methods } from "./engine-m5.js";
 import { m1Methods, M1_EXILE_VARIANTS } from "./engine-m1.js";
 import { m2Methods } from "./engine-m2.js";
 import { m4Methods } from "./engine-m4.js";
@@ -942,8 +943,14 @@ export class Game {
         if (ab.condition) { let c = false; try { c = this.evalCond(ab.condition, { ...ctx, event: this._evtOverride || evt }); } catch { c = false; } if (!c) { this._evtOverride = null; continue; } }
         if (ab.oncePerTurn) { const tt = (s.trigTurns ||= {}); const key = ab.text || ""; if (tt[key] === st.turn) { this._evtOverride = null; continue; } tt[key] = st.turn; } // library m4: "This ability triggers only once each turn."
         const times = 1 + this.triggerDoubling(evt, ctrl);
-        const ev2 = this._evtOverride || evt;
+        let ev2 = this._evtOverride || evt;
         this._evtOverride = null;
+        // "whenever one or more <cards> change zones": `ab.batchObjs` merges the per-card zoneChange events that are still waiting into one trigger (event.objs)
+        if (ab.batchObjs && ev2.type === "zoneChange") {
+          const prev = st.pendingTriggers.find((t) => t.ab === ab && t.sourceId === s.id && t.event && t.event.batchObjs && t.event.type === "zoneChange");
+          if (prev) { prev.event.objs.push(ev2.obj); continue; }
+          ev2 = { ...ev2, batchObjs: true, objs: [ev2.obj] };
+        }
         // triggered mana abilities resolve immediately after the mana ability that triggered them (CR 605.4a)
         if (ab.manaTrigger) { if (evt.forMana) for (let i = 0; i < times; i++) this._manaTrig.push({ source: s, ab, controller: ctrl, event: ev2 }); continue; }
         for (let i = 0; i < times; i++) st.pendingTriggers.push({ sourceId: s.id, source: s, ab, controller: ctrl, event: ev2 });
@@ -1161,13 +1168,14 @@ export class Game {
       if (!r) { this.log(`${srcName}'s ability has no legal mode and is removed`); return; }
       modes = r.modes; modeTargets = r.modeTargets;
     }
-    if (ab.targets && ab.targets.length) {
-      const r = yield* this.chooseTargets$(t.controller, ab.targets, source, ctx, ab.effects);
+    const tspecs = typeof ab.targetsFn === "function" ? ab.targetsFn(this, ctx, source) : ab.targets; // targetsFn: target specs that depend on the game (one per opponent, ...)
+    if (tspecs && tspecs.length) {
+      const r = yield* this.chooseTargets$(t.controller, tspecs, source, ctx, ab.effects);
       if (!r) { this.log(`${srcName}'s triggered ability has no legal targets`); return; }
       targets = r;
       ctx.division = yield* this.chooseDivision$(t.controller, ab.effects || [], targets, source, ctx);
     }
-    const a = this.newAbilityObj(source, t.controller, ab, ctx, { trigger: true, targets, modes, modeTargets, specs: ab.targets || [] });
+    const a = this.newAbilityObj(source, t.controller, ab, ctx, { trigger: true, targets, modes, modeTargets, specs: tspecs || [] });
     const tgtText = a.targets.length ? ` targeting ${a.targets.map((id) => this.nameOf(id)).join(", ")}` : "";
     this.emit({ t: "ability", obj: a.id, source: source?.id ?? null, player: t.controller, targets: a.targets, trigger: true, text: `${srcName} triggers${tgtText}${ab.text ? ` — ${shorten(ab.text)}` : ""}` });
     this.afterTargeting(a);
@@ -1741,6 +1749,7 @@ export class Game {
 // mixins
 Object.assign(Game.prototype, charMethods, manaMethods, effectMethods, actionMethods, combatMethods, extMethods, m1Methods, m2Methods);
 Object.assign(Game.prototype, m4Methods); // library batch m4: Sagas, Classes, Battles, emblems, ...
+Object.assign(Game.prototype, m5Methods); // Deserts deck: delirium, lands from the graveyard, off-zone type additions
 installM3(Game); // library batch m3 (energy, voting, investigate, manifest, ...) — wraps methods, so it runs after the mixins
 
 export function publicAction(a) {

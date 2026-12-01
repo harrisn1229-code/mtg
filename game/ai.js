@@ -415,6 +415,7 @@ export class Brain {
         return v;
       }
       case "mill": {
+        if (e.aiValue != null) return typeof e.aiValue === "function" ? Number(e.aiValue(this, E)) || 0 : Number(e.aiValue); // scripted self-mill (Muad'Dib's landfall, Hedge Shredder)
         const n = this.amt(e.amount ?? 1, E);
         let v = 0;
         for (const q of plOf(e.who ?? "you")) { const lib = this.st.players[q].library.length; v += q === p ? (lib < n + 5 ? -n * 20 : -n * 0.3) : (lib <= n ? 400 : n * 0.8); }
@@ -595,7 +596,7 @@ export class Brain {
         const back = src?.def?.faces?.[1];
         return back ? this.permSpellValue(src, back, { p }) + (src.zone === "battlefield" ? this.objValue(src) : 0) : 0; // the card itself comes back
       }
-      default: return e && e.aiValue != null ? Number(e.aiValue) : e && typeof e.run === "function" ? 8 : 0; // scripted library effects: `aiValue` tags their worth
+      default: return e && e.aiValue != null ? (typeof e.aiValue === "function" ? Number(e.aiValue(this, E)) || 0 : Number(e.aiValue)) : e && typeof e.run === "function" ? 8 : 0; // scripted library effects: `aiValue` tags their worth
     }
   }
   myTurnFor(p) { return this.st.active === p && (this.st.step === "main1" || this.st.step === "beginCombat"); }
@@ -1105,6 +1106,7 @@ export class Brain {
     let d = o.def;
     if (a.variant === "face1" && d.faces?.[1]) d = d.faces[1];
     let s = 0;
+    if (a.zone === "library" || a.zone === "graveyard") s += 4; // a land from the top of the library / graveyard is free card advantage: keep the hand's lands for later turns
     if (a.variant === "face1") s -= 25; // prefer real lands; MDFC lands only when needed
     const tapped = (d.abilities || []).some((ab) => ab.kind === "static" && ab.effect?.type === "entersTapped" && (ab.effect.affects == null || ab.effect.affects === "self") && !ab.effect.unlessPay
       && !(ab.effect.unless && safe(() => this.g.evalCond(ab.effect.unless, { source: o, you: this.p, quiet: true }))));
@@ -1135,7 +1137,7 @@ export class Brain {
     if (host && host.controller === this.p && (host.id === best.c.id || this.attackPotential(host) + 15 >= best.s)) return null;
     if (!this.isMain() || !this.myTurn()) return null;
     if (this.st.step === "main2" && host) return null;
-    return { a, i, score: 25 + best.s * 0.2, intent: { targets: [[best.c.id]] } };
+    return { a, i, score: 25 + best.s * 0.2 - costCmc(parseManaCost(ab.cost?.mana || "")) * 0.3, intent: { targets: [[best.c.id]] } }; // several equip costs (Blackblade Reforged): the cheaper legal one first
   }
   attackPotential(c) { return num(c.c.power) * 10 + num(c.c.toughness) * 3 + (this.kw(c, "flying") ? 15 : 0) + (this.kw(c, "trample") ? 5 : 0) + (c.isCommander ? 10 : 0) - (this.kw(c, "defender") ? 50 : 0); }
 
@@ -1560,6 +1562,11 @@ export class Brain {
     return { attacks };
   }
 
+  /** Is creature `o` barred from attacking me by a "can't attack you" static (Sandwurm Convergence: flying creatures)? */
+  cantAttackMe(o) {
+    return (this.g._statics || []).some((s) => s.st.type === "cantAttackYou" && s.you === this.p && safe(() => this.g._affects(s, o)));
+  }
+
   /** Score of attacking with `set` (subset of candidates). */
   evalAttack(set, cands, oppBlockers, oppIdx, def0) {
     const L = this.level;
@@ -1587,7 +1594,7 @@ export class Brain {
     if (L >= 1 && score < 50000) {
       const lostIds = new Set();
       for (const a of set) { /* attackers that died in plan */ }
-      const theirs = this.bf.filter((o) => o.controller === oppIdx && this.isCre(o) && !this.kw(o, "defender") && !o.c.cantAttack);
+      const theirs = this.bf.filter((o) => o.controller === oppIdx && this.isCre(o) && !this.kw(o, "defender") && !o.c.cantAttack && !this.cantAttackMe(o));
       const killedBlockers = new Set();
       for (const [aid, bl] of plan.assign) {
         if (!bl.length) continue;

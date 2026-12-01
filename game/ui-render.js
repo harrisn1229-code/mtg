@@ -171,7 +171,30 @@ export const renderMethods = {
       }
       // command zone
       this.renderCmd(p, P);
+      this.renderPeek(p, P);
     });
+  },
+  /* "You may look at the top card of your library any time" (Muad'Dib, Fortune Teller's Talent): a small face-up card next to the command zone, yours only. */
+  renderPeek(p, P) {
+    const s = this["s" + p], S = this.S;
+    const top = p === this.me && P.library.length && this.g.canLookTop(p) ? S.objects[oid(P.library[P.library.length - 1])] : null;
+    if (!top || !top.c) { if (s.peek) { s.peek.remove(); s.peek = null; s.peekId = null; } return; }
+    const id = oid(top.id);
+    if (!s.peek) {
+      const el = document.createElement("div");
+      el.className = "cz tp"; el.setAttribute("role", "button"); el.tabIndex = 0;
+      el._card = makeCard(); el.appendChild(el._card);
+      el.insertAdjacentHTML("beforeend", '<span class="pkl">TOP</span>');
+      s.cmdz.insertBefore(el, s.cmdz.firstChild);
+      s.peek = el;
+    }
+    if (s.peekId !== id) {
+      s.peekId = id;
+      fillCard(s.peek._card, viewOfObj(top), "small");
+      s.peek.dataset.cid = id;
+      s.peek.setAttribute("aria-label", "Top card of your library: " + top.c.name);
+    }
+    s.peek.classList.toggle("glow", this.ctx.glow.has(id));
   },
   renderCmd(p, P) {
     const s = this["s" + p], S = this.S;

@@ -58,7 +58,7 @@ line("");
 line(`ALL cards (seed.json + fixtures): ${sa.cards}`);
 line(`  fully parsed cards : ${sa.full}/${sa.cards} = ${pct(sa.full, sa.cards)}`);
 line(`  parsed ability lines: ${sa.parsed}/${sa.lines} = ${pct(sa.parsed, sa.lines)}   (of which partial/manual: ${sa.partial} lines counted as NOT parsed)`);
-line(`DECK cards (unique cards in the 4 decks): ${sd.cards}${missing.length ? `   [name-only entries with no card data: ${missing.join("; ")}]` : ""}`);
+line(`DECK cards (unique cards in the 5 decks): ${sd.cards}${missing.length ? `   [name-only entries with no card data: ${missing.join("; ")}]` : ""}`);
 line(`  fully parsed cards : ${sd.full}/${sd.cards} = ${pct(sd.full, sd.cards)}`);
 line(`  parsed ability lines: ${sd.parsed}/${sd.lines} = ${pct(sd.parsed, sd.lines)}   (partial/manual lines: ${sd.partial}, counted as NOT parsed)`);
 line("");

@@ -11,10 +11,11 @@ const EVT_OBJ = { ref: "event", what: "object" };
 const OUTLAW = ["assassin", "mercenary", "pirate", "rogue", "warlock"];
 
 /** Clear the unparsed lines containing any of `clear`, add abilities (and optional def patch). */
-const fix = (clear, abilities = [], extra = {}) => ({
+const fix = (clear, abilities = [], extra = {}, dropAbility = null) => ({
   patch(def) {
     const rest = (def.unparsed || []).filter((l) => !clear.some((s) => l.includes(s)));
-    return out(def, { ...extra, abilities: [...(def.abilities || []), ...(typeof abilities === "function" ? abilities(def) : abilities)] }, rest);
+    const kept = dropAbility ? (def.abilities || []).filter((a) => !String(a.text || "").includes(dropAbility)) : def.abilities || []; // dropAbility: also remove the parsed ability whose text contains this
+    return out(def, { ...extra, abilities: [...kept, ...(typeof abilities === "function" ? abilities(def) : abilities)] }, rest);
   },
 });
 const trig = (on, effects, text, extra = {}) => ({ kind: "triggered", on, effects, text, ...extra });
@@ -53,6 +54,7 @@ export default {
       if ((ctx.discarded || []).some((o) => o.c.types.includes("creature"))) yield* g.runEffects$([{ op: "amass", amount: 1, subtype: "orc" }], ctx);
     }, "{T}, Discard a card: Draw a card. If the discarded card was a creature card, amass Orcs 1."),
   ]),
+  // The parser also reads this line (a plain sacrifice + a `manual` "create a Food" op), so the parsed ability is dropped: otherwise the opponent sacrifices twice and a manual event fires.
   "Voracious Fell Beast": fix(["each opponent sacrifices a creature of their choice"], [
     trigRun(SELF_ENTERS, function* (g, ctx) {
       let n = 0;
@@ -64,7 +66,7 @@ export default {
       }
       if (n) g.createToken(ctx.you, "food", n, { source: ctx.source });
     }, "When this creature enters, each opponent sacrifices a creature of their choice. Create a Food token for each creature sacrificed this way."),
-  ]),
+  ], {}, "each opponent sacrifices a creature of their choice"),
   "Grishnákh, Brash Instigator": fix(["amass Orcs 2. When you do"], [
     trigRun(SELF_ENTERS, function* (g, ctx) {
       yield* g.runEffects$([{ op: "amass", amount: 2, subtype: "orc" }], ctx);
