@@ -2169,13 +2169,17 @@
   // the wishlist or decks you made here. A published deck you've edited here since its published date
   // is left alone. Cards newly added to the published collection are added here too; nothing already
   // here is changed, and a published card you've removed here doesn't come back.
+  // Bump SYNC_REV when this sync learns something new: the first launch of that app version then runs it right away
+  // instead of waiting out the hourly check, and runs it even if an older version already saw the current list.
+  const SYNC_REV = "2";
   async function syncPublishedDecks(force){
-    const LS = "mtg-seed-checked";
-    if (!force){ let t = 0; try { t = +localStorage.getItem(LS) || 0; } catch(e){} if (Date.now() - t < 3600e3) return; }
+    const LS = "mtg-seed-checked", REV = "mtg-sync-rev";
+    let newRev = false; try { newRev = localStorage.getItem(REV) !== SYNC_REV; } catch(e){}
+    if (!force && !newRev){ let t = 0; try { t = +localStorage.getItem(LS) || 0; } catch(e){} if (Date.now() - t < 3600e3) return; }
     let seed; try { seed = await fetchSeed(); } catch(e){ if (force) toast("Couldn't reach the published list. Are you online?"); return; }
-    try { localStorage.setItem(LS, String(Date.now())); } catch(e){}
+    try { localStorage.setItem(LS, String(Date.now())); localStorage.setItem(REV, SYNC_REV); } catch(e){}
     const meta = state.meta || (state.meta = {});
-    if (!force && seed.seedVersion && seed.seedVersion === meta.deckSeed) return;
+    if (!force && !newRev && seed.seedVersion && seed.seedVersion === meta.deckSeed && Array.isArray(meta.pubColl)) return;
     const pub = Array.isArray(seed.decks) ? seed.decks : [], pubIds = new Set(pub.map((d) => d.id));
     // Devices set up before this existed don't know which decks were published; those carry a bracket and archetype.
     const prev = new Set(meta.pubDecks || state.decks.filter((d) => d.bracket != null && d.archetype).map((d) => d.id));
@@ -2190,10 +2194,10 @@
       if (JSON.stringify(ld.entries) !== JSON.stringify(sd.entries) || ld.name !== sd.name){ state.decks[i] = sd; changed.push(sd.name); }
     });
     Object.keys(seed.cards || {}).forEach((k) => { if (!state.cards[k]) state.cards[k] = seed.cards[k]; });
-    // New published collection rows. Devices that haven't tracked the published collection yet take rows added after the
-    // published list they last synced.
+    // New published collection rows. A device that hasn't tracked the published collection yet already has every row
+    // from the lists published before collection sync existed (the last was 2026-11-22), so it takes rows added after that.
     const prevColl = Array.isArray(meta.pubColl) ? new Set(meta.pubColl) : null;
-    const since = (meta.deckSeed || meta.seedVersion || meta.loadedAt || "").slice(0, 10);
+    const since = "2026-11-22";
     let addedCards = 0;
     Object.keys(seed.collection || {}).forEach((k) => {
       const v = seed.collection[k];
