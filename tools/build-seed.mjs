@@ -1,23 +1,36 @@
 #!/usr/bin/env node
-/* Builds data/seed.json — the collection, decks and card data the app loads on first launch.
+/* Publishes the decks in decks/*.txt into data/seed.json — what the app loads on first launch and
+   what every device syncs its published decks from. The repo is the only source: the collection,
+   wishlist and price tiers already in data/seed.json are kept as they are.
 
-   Usage:  node tools/build-seed.mjs /path/to/vault
+   Usage:  node tools/build-seed.mjs
 
-   Reads from the vault:
-     Machine/Cards/collection.json                              owned cards + wishlist
-     00 Human/40 Resources/Magic the Gathering/Decks/*.md       ```mtg-deck blocks
-     00 Human/70 Context/MTG Config.md                          price tier boundaries
-   Card data comes from the Scryfall API (https://scryfall.com/docs/api). No dependencies. */
+   Deck file format (decks/<id>.txt; the file name is the deck id):
+     name: Muad'Dib, Prophet Foretold — Temur Deserts
+     format: commander
+     commander: Muad'Dib, Prophet Foretold
+     archetype: Deserts / landfall
+     bracket: 3
+     status: building            building (in progress) | built | wishlist
+     created: 2026-12-01
+     updated: 2026-12-01
 
-import { readFile, writeFile, readdir, mkdir } from "node:fs/promises";
+     # Commander
+     1 Muad'Dib, Prophet Foretold (sld) 2918 *F* // what the card does in this deck
+     # Ramp
+     1 Sol Ring                  name only: Scryfall's default printing (marked as a guess)
+     1 Arcane Signet (ltc) 273 ?   "?" after the number: printing is a guess
+
+   Card data for printings not already in the seed comes from the Scryfall API
+   (https://scryfall.com/docs/api). Card records no longer used anywhere are dropped. No dependencies. */
+
+import { readFile, writeFile, readdir } from "node:fs/promises";
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const vault = process.argv[2] || process.env.MTG_VAULT;
-if (!vault) { console.error("Usage: node tools/build-seed.mjs /path/to/vault"); process.exit(1); }
-
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "data", "seed.json");
+const DECKS = join(ROOT, "decks");
 const API = "https://api.scryfall.com";
 const HEADERS = { "User-Agent": "mtg-seed-builder/1.0", "Accept": "application/json" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -80,73 +93,46 @@ function trim(c) {
   return out;
 }
 
-/* ---------- vault readers ---------- */
+/* ---------- deck files ---------- */
 
-function frontmatter(text) {
-  const m = text.match(/^---\n([\s\S]*?)\n---/);
-  const fm = {};
-  if (!m) return fm;
-  for (const line of m[1].split("\n")) {
-    const kv = line.match(/^([A-Za-z_][\w-]*):\s*(.*)$/);
-    if (kv) fm[kv[1]] = kv[2].trim();
-  }
-  return fm;
-}
+const LINE = /^\s*(\d+)\s+(.+?)(?:\s+\(([a-z0-9]{3,5})\)\s*(\S+?)(\s+\?)?)?(?:\s+\*(F|E)\*)?\s*$/i;
 
-const LINE = /^\s*(\d+)\s+(.+?)(?:\s+\(([a-z0-9]{3,5})\)\s*(\S+))?(?:\s+\*(F|E)\*)?\s*$/i;
-
-function parseDeckBlock(block) {
-  const entries = [];
-  let section = "Main";
-  for (const raw of block.split("\n")) {
+function parseDeckFile(text, id) {
+  const head = {}, entries = [];
+  let section = "Main", inList = false;
+  for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim();
     if (!line) continue;
+    const kv = !inList && line.match(/^([a-z_]+):\s*(.*)$/i);
+    if (kv) { head[kv[1].toLowerCase()] = kv[2].trim(); continue; }
+    inList = true;
     if (line.startsWith("#")) { section = line.replace(/^#+\s*/, "") || "Main"; continue; }
-    // Optional "// note" after a card: what it does in this deck (shown on the card's page).
-    const cut = line.indexOf(" // ");
+    // Card names can contain " // " (two-faced cards), so a note starts after the "(set) number" part.
+    const at = line.search(/\([a-z0-9]{3,5}\)\s*\S/i);
+    const cut = line.indexOf(" // ", at >= 0 ? at : 0);
     const note = cut >= 0 ? line.slice(cut + 4).trim() : "";
     const m = (cut >= 0 ? line.slice(0, cut) : line).match(LINE);
-    if (!m) continue;
+    if (!m) { console.warn(`  [${id}] skipped line: ${line}`); continue; }
     const e = { qty: Number(m[1]), name: m[2].trim(), section };
+    if (m[3]) { e.set = m[3].toLowerCase(); e.cn = m[4]; if (m[5]) e.guess = true; }
+    e.finish = m[6] ? (m[6].toUpperCase() === "E" ? "etched" : "foil") : "nonfoil";
     if (note) e.note = note;
-    if (m[3]) { e.set = m[3].toLowerCase(); e.cn = m[4]; }
-    e.finish = m[5] ? (m[5].toUpperCase() === "E" ? "etched" : "foil") : "nonfoil";
     entries.push(e);
   }
-  return entries;
-}
-
-async function readDecks() {
-  const dir = join(vault, "00 Human", "40 Resources", "Magic the Gathering", "Decks");
-  const decks = [];
-  for (const file of (await readdir(dir)).filter((f) => f.endsWith(".md")).sort()) {
-    const text = await readFile(join(dir, file), "utf8");
-    const block = text.match(/```mtg-deck\n([\s\S]*?)\n```/);
-    if (!block) continue;
-    const fm = frontmatter(text);
-    const name = basename(file, ".md");
-    decks.push({
-      id: name.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
-      name,
-      format: /commander|edh/i.test(fm.format || "") ? "commander" : "other",
-      commander: fm.commander || null,
-      archetype: fm.archetype || null,
-      bracket: fm.bracket ? Number(fm.bracket) : null,
-      // status: building ("in progress"), built (legacy "owned") or wishlist
-      ...(() => { const s = String(fm.status || "").toLowerCase().trim(); const v = s === "owned" ? "built" : /^in[ -]?progress$/.test(s) ? "building" : s; return /^(building|built|wishlist)$/.test(v) ? { status: v } : {}; })(),
-      created: fm.created || null,
-      updated: fm.updated || null,
-      entries: parseDeckBlock(block[1]),
-    });
-  }
-  return decks;
-}
-
-async function readTiers() {
-  try {
-    const fm = frontmatter(await readFile(join(vault, "00 Human", "70 Context", "MTG Config.md"), "utf8"));
-    return [Number(fm.tier_budget_max) || 2, Number(fm.tier_mid_max) || 10, Number(fm.tier_high_max) || 40];
-  } catch { return [2, 10, 40]; }
+  const s = String(head.status || "").toLowerCase();
+  const status = s === "owned" ? "built" : /^in[ -]?progress$/.test(s) ? "building" : s;
+  return {
+    id,
+    name: head.name || id,
+    format: head.format || "commander",
+    commander: head.commander || null,
+    archetype: head.archetype || null,
+    bracket: head.bracket ? Number(head.bracket) : null,
+    ...(/^(building|built|wishlist)$/.test(status) ? { status } : {}),
+    created: head.created || null,
+    updated: head.updated || null,
+    entries,
+  };
 }
 
 /* ---------- Scryfall lookups ---------- */
@@ -200,72 +186,32 @@ async function cheapestByName(name) {
 
 /* ---------- build ---------- */
 
-const raw = JSON.parse(await readFile(join(vault, "Machine", "Cards", "collection.json"), "utf8"));
-const decks = await readDecks();
-const tiers = await readTiers();
-
-console.log(`Collection: ${Object.keys(raw.cards).length} entries · decks: ${decks.length}`);
-
-const ids = [];
-for (const v of Object.values(raw.cards)) if (v.set && v.cn) ids.push(pk(v.set, v.cn));
-for (const v of Object.values(raw.wishlist || {})) if (v.set && v.cn) ids.push(pk(v.set, v.cn));
-for (const d of decks) for (const e of d.entries) if (e.set && e.cn) ids.push(pk(e.set, e.cn));
-await fetchPrintings(ids);
-
-function priceFor(card, finish) {
-  if (!card) return null;
-  const p = card.prices;
-  return (finish === "foil" ? p.usd_foil : finish === "etched" ? p.usd_etched : p.usd) ?? p.usd ?? p.usd_foil ?? p.usd_etched ?? null;
+const prev = JSON.parse(await readFile(OUT, "utf8"));
+Object.assign(cards, prev.cards || {});
+for (const [k, c] of Object.entries(cards)) {
+  byName[nameKey(c.name)] ??= k;
+  if (c.flavor_name) byName[nameKey(c.flavor_name)] ??= k;
 }
 
-// A name-only row uses a printing already in the collection when there is one.
-const known = (v) => v.set && v.cn && cards[pk(v.set, v.cn)];
-for (const v of Object.values(raw.cards)) if (known(v)) byName[nameKey(cards[pk(v.set, v.cn)].name)] ??= pk(v.set, v.cn);
-const loose = [];
-for (const v of Object.values(raw.wishlist || {})) if (!known(v)) loose.push(v.name);
-for (const d of decks) for (const e of d.entries) if (!known(e)) loose.push(e.name);
-await fetchNames(loose);
-for (const v of Object.values(raw.cards)) {
-  if (known(v)) continue;
-  const k = await cheapestByName(v.name);
-  if (k) byName[nameKey(v.name)] = k; else await fetchNames([v.name]);
-}
+const files = (await readdir(DECKS)).filter((f) => f.endsWith(".txt")).sort();
+const decks = [];
+for (const f of files) decks.push(parseDeckFile(await readFile(join(DECKS, f), "utf8"), basename(f, ".txt")));
 
-async function resolveEntry(v) {
-  if (known(v)) return { set: v.set, cn: v.cn, inferred: false };
-  const k = byName[nameKey(v.name)];
-  if (!k) { console.warn("  could not resolve:", v.name); return null; }
-  return { set: cards[k].set, cn: cards[k].cn, inferred: true };
-}
-
-const collection = {};
-for (const v of Object.values(raw.cards)) {
-  const r = await resolveEntry(v);
-  if (!r) continue;
-  const finish = v.finish || "nonfoil";
-  const key = `${r.set}:${r.cn}:${finish}`;
-  const card = cards[pk(r.set, r.cn)];
-  if (collection[key]) { collection[key].qty += v.qty; continue; }
-  collection[key] = { set: r.set, cn: r.cn, finish, qty: v.qty, added: v.added || raw.updated };
-  if (r.inferred || v.needs_printing) collection[key].printing_inferred = true;
-  if (priceFor(card, finish) == null && v.price_usd) collection[key].price_usd = v.price_usd;
-}
-
-const wishlist = {};
-for (const v of Object.values(raw.wishlist || {})) {
-  const r = await resolveEntry(v);
-  if (!r) continue;
-  const finish = v.finish || "nonfoil";
-  wishlist[`${r.set}:${r.cn}:${finish}`] = { set: r.set, cn: r.cn, finish, qty: v.qty, added: v.added || raw.updated };
-}
+await fetchPrintings(decks.flatMap((d) => d.entries.filter((e) => e.set && e.cn).map((e) => pk(e.set, e.cn))));
+const known = (e) => e.set && e.cn && cards[pk(e.set, e.cn)];
+await fetchNames(decks.flatMap((d) => d.entries.filter((e) => !known(e)).map((e) => e.name)));
 
 for (const d of decks) {
   const out = [];
   for (const e of d.entries) {
-    const r = await resolveEntry(e);
-    if (!r) { console.warn(`  [${d.name}] dropped: ${e.name}`); continue; }
-    const row = { set: r.set, cn: r.cn, finish: e.finish, qty: e.qty, section: e.section };
-    if (r.inferred) row.printing_inferred = true;
+    let set = e.set, cn = e.cn, inferred = !!e.guess;
+    if (!known(e)) {
+      const k = byName[nameKey(e.name)];
+      if (!k) { console.warn(`  [${d.name}] dropped: ${e.name}`); continue; }
+      set = cards[k].set; cn = cards[k].cn; inferred = true;
+    }
+    const row = { set, cn, finish: e.finish, qty: e.qty, section: e.section };
+    if (inferred) row.printing_inferred = true;
     if (e.note) row.note = e.note;
     out.push(row);
   }
@@ -273,24 +219,28 @@ for (const d of decks) {
   d.count = out.reduce((n, e) => n + e.qty, 0);
 }
 
+// Keep card records only for what the collection, wishlist and decks use.
+const used = new Set();
+for (const v of Object.values(prev.collection || {})) used.add(pk(v.set, v.cn));
+for (const v of Object.values(prev.wishlist || {})) used.add(pk(v.set, v.cn));
+for (const d of decks) for (const e of d.entries) used.add(pk(e.set, e.cn));
+const kept = {};
+for (const k of [...used].sort()) if (cards[k]) kept[k] = cards[k];
+
 const now = new Date();
-const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, "0"), String(now.getDate()).padStart(2, "0")].join("-"); // local date
+const pad = (n) => String(n).padStart(2, "0");
+const stamp = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}T${pad(now.getHours())}:${pad(now.getMinutes())}`;
 const seed = {
   app: "mtg",
-  seedVersion: today,
-  pricedAt: today,
-  config: { tiers },
-  collection,
-  wishlist,
+  seedVersion: stamp,
+  pricedAt: prev.pricedAt || stamp.slice(0, 10),
+  config: prev.config || { tiers: [2, 10, 40] },
+  collection: prev.collection || {},
+  wishlist: prev.wishlist || {},
   decks,
-  cards,
+  cards: kept,
 };
-
-await mkdir(dirname(OUT), { recursive: true });
 await writeFile(OUT, JSON.stringify(seed));
 
-const total = Object.values(collection).reduce((n, v) => n + v.qty, 0);
-const value = Object.values(collection).reduce((n, v) => n + v.qty * Number(priceFor(cards[pk(v.set, v.cn)], v.finish) ?? v.price_usd ?? 0), 0);
-console.log(`Wrote ${OUT}`);
-console.log(`  ${Object.keys(collection).length} printings · ${total} cards · $${value.toFixed(2)} · ${Object.keys(cards).length} card records`);
-for (const d of decks) console.log(`  deck: ${d.name} — ${d.count} cards`);
+console.log(`Wrote ${OUT} (${stamp}) · ${Object.keys(kept).length} card records`);
+for (const d of decks) console.log(`  deck: ${d.name} — ${d.count} cards${d.status ? " · " + d.status : ""}`);

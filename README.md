@@ -13,11 +13,15 @@ The Play tab runs your decks against an AI opponent with rules enforced (Command
 - `game/SPEC.md` and `game/SPEC-NOTES.md` document the design. Tests: `node --test game/test/*.test.js`; AI-vs-AI simulation: `node game/test/sim.js --games 5`.
 - Add new `game/` files to the list in `sw.js` so they work offline.
 
-## Refreshing the published collection
+## Publishing decks
 
-`data/seed.json` is what a new device loads on first launch. Rebuild it from the vault, then commit and push:
+Everything lives in this repo. Each published deck is a text file in `decks/` (the file name is the deck id): a few `key: value` lines (`name`, `format`, `commander`, `archetype`, `bracket`, `status`, `created`, `updated`), then the list, one card per line as `qty Name (set) number`, with optional `*F*` foil / `*E*` etched, `?` after the number for a guessed printing, and `// note` for what the card does in the deck. `# Section` lines start a section. `status` is `building` (In progress), `built` or `wishlist`.
 
-    node tools/build-seed.mjs /path/to/vault
+To add, change or retire a deck, edit or delete its file, then rebuild the seed and push:
+
+    node tools/build-seed.mjs
+
+That writes `data/seed.json`, which new devices load on first launch and every device syncs its published decks from. The collection, wishlist and price tiers in `data/seed.json` are kept as they are; cards added on your phone stay on your phone. Card data for new printings comes from Scryfall.
 
 Bump `VERSION` in `sw.js` whenever any app file changes.
 

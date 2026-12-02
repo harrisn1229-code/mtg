@@ -1,0 +1,112 @@
+name: Lord of the Nazgûl — Dimir
+format: commander
+commander: Lord of the Nazgûl
+archetype: spellslinger tokens / Ring-tempts counters
+bracket: 3
+status: built
+created: 2026-10-09
+updated: 2026-11-22
+
+# Commander
+1 Lord of the Nazgûl (ltc) 60 // Each instant or sorcery makes a 3/3 menace Wraith; Ring tempts from Nazgûl grow Wraiths, and nine Wraiths become 9/9.
+
+# Finishers
+1 Archfiend of Depravity (e01) 31 // Flying 5/4 that limits each opponent to two creatures at their end step.
+1 Witch-king, Bringer of Ruin (hoc) 21 // Flying Wraith that forces the defender to sacrifice a creature each attack, and counts toward Lord's nine Wraiths.
+
+# Card Draw
+1 Archmage Emeritus (soc) 188 // Draws a card whenever you cast or copy an instant or sorcery, alongside Lord's Wraith trigger.
+1 Gandalf, Friend of the Shire (ltr) 50 // Flash lets you cast sorceries at instant speed, and draws when the Ring tempts you with another Ring-bearer.
+1 Deadly Dispute (tdc) 177 // Sacrifices an artifact or creature, such as a Wraith token, to draw two cards and make a Treasure.
+1 Dig Through Time (soc) 195 // Delve instant that finds two cards and triggers Lord.
+1 Eviscerator's Insight (mh3) 93 // Sacrifices a creature or artifact to draw two cards, and flashback gives a second Lord trigger.
+1 Fact or Fiction (ltc) 190 // Instant that draws from a split of five cards and triggers Lord.
+1 Nasty End (ltr) 99 *F* // Sacrifices a creature for two cards, or three if legendary; Wraith tokens make easy fodder.
+1 Sauron's Ransom (ltr) 225 // Splits the top four of your library and tempts you at instant speed, triggering Lord.
+1 Village Rites (inr) 137 // Sacrifices a creature for two cards at one mana, using a Wraith token or Gollum as fodder.
+1 Night's Whisper (soc) 221 // Draws two cards for two mana and triggers Lord, at a life cost.
+1 Pirate's Prize (xln) 68 ? // Draws two and makes a Treasure; as a sorcery it also triggers Lord.
+
+# Token Support
+1 Gothmog, Morgul Lieutenant (ltr) 87 // Makes an Army and gives your creature tokens deathtouch, including Lord's Wraith tokens.
+1 Mirkwood Bats (ltr) 95 // Drains each opponent whenever you create or sacrifice a token, so Wraith tokens add damage.
+1 Grim Hireling (clb) 755 ? // Makes two Treasures each time your Wraiths connect; sacrificing Treasures gives a creature −X/−X.
+
+# Ring Tempters
+1 Elrond, Lord of Rivendell (ltr) 307 ? // Scries when creatures enter, and tempts you on the second trigger each turn, easy with Wraith tokens.
+1 Gollum, Patient Plotter (ltr) 84 *F* // Tempts the Ring when it leaves the battlefield, and returns to hand by sacrificing a creature.
+1 Nazgûl (ltr) 339 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
+1 Nazgûl (ltr) 334 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
+1 Nazgûl (ltr) 333 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
+2 Nazgûl (ltr) 100 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
+1 Nazgûl (ltr) 336 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
+1 Nazgûl (ltr) 332 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
+1 Witch-king of Angmar (ltr) 114 *F* // Flying Wraith that tempts the Ring and punishes creatures that deal combat damage to you.
+1 Ringsight (ltr) 220 // Tempts the Ring and tutors a card sharing a color with Lord, triggering Lord as a sorcery.
+1 Call of the Ring (ltr) 79 // Tempts the Ring each upkeep, growing Wraiths, and lets you pay 2 life to draw when choosing a Ring-bearer.
+
+# Removal
+1 Murderous Rider // Swift End (moc) 258 // Swift End is instant-speed removal that triggers Lord, then the lifelink Rider can be cast later.
+1 Bitter Triumph (tdc) 173 // Instant-speed removal for a creature or planeswalker that triggers Lord.
+1 Go for the Throat (2x2) 76 // Cheap instant removal for a nonartifact creature that triggers Lord.
+1 Hero's Downfall (fdn) 175 // Instant-speed removal for a creature or planeswalker that triggers Lord.
+1 Infernal Grasp (tdc) 182 // Cheap instant removal for any creature that triggers Lord.
+1 Sheoldred's Edict (one) 108 // Instant edict that makes opponents sacrifice a nontoken creature, token or planeswalker, triggering Lord.
+1 Claim the Precious (ltr) 81 // Destroys a creature and tempts the Ring, triggering Lord.
+1 Drown in Ichor (one) 91 // Gives -4/-4 and proliferates, adding +1/+1 counters to Nazgûl and other counters.
+1 Feed the Swarm (ltc) 200 // Cheap sorcery removal for a creature or enchantment that triggers Lord, with a life cost.
+1 Lash of the Balrog (ltr) 92 // Cheap sorcery removal, paid by sacrificing a creature such as a Wraith token or by paying {4}.
+
+# Tempo Tricks
+1 Soothing of Sméagol (ltr) 70 *F* // Bounces a nontoken creature and tempts the Ring; replaying a Nazgûl tempts again.
+
+# Recursion
+1 Ringwraiths (ltr) 284 // Shrinks a creature on entering, and returns to hand from the graveyard whenever the Ring tempts you.
+1 Sam's Desperate Rescue (ltr) 105 // Returns a creature card from the graveyard to your hand and tempts the Ring.
+
+# Copy and Flicker
+1 Spark Double (msc) 279 // Copies a creature you control as a nonlegendary copy, so it can double Lord's Wraith production.
+1 Cackling Counterpart (inr) 55 // Instant that copies a creature you control, such as a Nazgûl, and has flashback for another cast.
+1 Ghostly Flicker (cmm) 98 // Flickers two creatures or lands to retrigger enter-the-battlefield effects like Nazgûl's Ring tempt, and triggers Lord.
+1 Rite of Replication (fic) 270 // Copies a creature, or with kicker makes five copies; copying Nazgûl tempts the Ring each time.
+
+# Counterspells
+1 An Offer You Can't Refuse (fdn) 160 // Counters a noncreature spell cheaply as an instant that triggers Lord.
+1 Arcane Denial (soc) 187 // Counters any spell as an instant that triggers Lord, at the cost of giving cards.
+1 Counterspell (tmp) 57 // Counters any spell as an instant that triggers Lord.
+1 Spell Swindle (moc) 237 ? // Counters any spell and makes Treasures equal to its mana value; as an instant it also triggers Lord.
+1 Confusticate and Bebother (hob) 35 // Instant that triggers Lord for a Wraith: counter a spell unless they pay 4, or draw two and discard one.
+
+# Cantrips
+1 Brainstorm (plst) MKC-96 ? // Cheap instant that draws three and triggers Lord for one mana.
+1 Consider (tdc) 148 // One-mana instant that surveils and draws while triggering Lord.
+1 Frantic Search (tdc) 153 // Instant that digs two cards deep and untaps lands, so it often pays for itself.
+1 Opt (otc) 104 // One-mana instant that smooths draws and triggers Lord.
+1 Birthday Escape (ltr) 43 // One-mana sorcery that draws a card, tempts the Ring and triggers Lord.
+1 Flow State (sos) 49 // Finds a card from the top three, finding two if you have an instant and a sorcery in your graveyard.
+1 Preordain (who) 218 // Scry 2 and draw for one mana, triggering Lord.
+
+# Board Wipes
+1 Crippling Fear (scd) 72 ? // Choosing Wraith gives non-Wraith creatures -3/-3, sparing your Wraith tokens and Nazgûl.
+1 The Black Breath (ltr) 78 *F* // Gives opposing creatures -1/-1 and tempts the Ring, triggering Lord.
+
+# Ramp
+1 Arcane Signet (m3c) 283 // Taps for blue or black mana to cast the deck's spells.
+1 Inherited Envelope (ltr) 242 // Mana rock that tempts the Ring when it enters and taps for any color.
+1 Sol Ring (otc) 267 // Taps for two colorless mana to cast spells early.
+1 Talisman of Dominance (fic) 364 // Taps for blue or black, or colorless without damage.
+1 Black Market Connections (msc) 155 ? // A Treasure every turn for 1 life, plus an extra card or a 3/2 body when you want them.
+
+# Lands
+1 Bojuka Bog (soc) 363 // Enters tapped and exiles a graveyard, and taps for black mana.
+1 Choked Estuary (msc) 229 // Fixes blue and black mana.
+1 Command Tower (frc) 22 // Fixes blue and black mana.
+1 Darkslick Shores (otc) 281 // Fixes blue and black mana, entering untapped early.
+1 Drowned Catacomb (drc) 152 // Fixes blue and black mana.
+1 Path of Ancestry (soc) 393 // Taps for blue or black, and scries when spending mana on a Wraith creature spell.
+1 Shipwreck Marsh (fra) 189 // Fixes blue and black mana.
+1 Sunken Hollow (ltc) 335 // Fixes blue and black mana as an Island Swamp.
+1 Temple of Deceit (drc) 176 // Fixes blue and black mana and scries 1.
+1 Underground River (frc) 87 // Fixes blue and black mana, at the cost of 1 damage when tapped for color.
+14 Island (mdd) 294 ? // Basic Island that fixes blue mana for the deck.
+11 Swamp (mdd) 296 ? // Basic Swamp that fixes black mana for the deck.

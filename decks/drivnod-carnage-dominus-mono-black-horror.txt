@@ -1,0 +1,105 @@
+name: Drivnod, Carnage Dominus — Mono-Black Horror
+format: commander
+commander: Drivnod, Carnage Dominus
+archetype: aristocrats / doubled death triggers
+bracket: 3
+status: built
+created: 2026-10-09
+updated: 2026-11-22
+
+# Commander
+1 Drivnod, Carnage Dominus (one) 90 // Doubles death triggers from dying creatures, so drain, draw and token effects fire twice; exiles three creature cards for an indestructible counter.
+
+# Edict Effects
+1 Braids, Cabal Minion (mh2) 273 *F* // Forces each player to sacrifice every upkeep; sacrificing your own tokens and Spawn feeds death triggers, which Drivnod doubles.
+1 Fleshbag Marauder (drc) 92 // Enter-the-battlefield edict that lets you sacrifice a token or Spawn to trigger death payoffs.
+1 Merciless Executioner (ltc) 204 // Enter-the-battlefield edict that sacrifices your fodder and hits an opponent creature.
+1 Plaguecrafter (blc) 187 // Edict that makes each player sacrifice a creature or planeswalker, feeding death triggers.
+1 Tithing Blade // Consuming Sepulcher (lci) 128 // Enter-the-battlefield edict, and Craft turns it into Consuming Sepulcher, which drains each upkeep.
+1 Gaius van Baelsar (fin) 102 *F* // Choose a sacrifice effect on entering, hitting an opposing token, nontoken creature or enchantment.
+1 Goremand (cmm) 163 // Sacrifices a creature as a cost, then edicts each opponent; two death triggers with Drivnod.
+1 Voracious Fell Beast (ltr) 113 // Flying edict that makes every opponent sacrifice a creature, so each death drains twice through your payoffs; the Food it makes is extra sacrifice fodder.
+
+# Drain Payoffs
+1 Blood Artist (soc) 209 // Drains 1 for every creature that dies, and Drivnod makes each death drain twice.
+1 Zulaport Cutthroat (soc) 233 // Drains each opponent whenever one of your creatures dies, twice per death with Drivnod.
+1 Vengeful Bloodwitch (fdn) 76 // Drains a target opponent when your creatures die, doubled by Drivnod.
+1 Falkenrath Noble (dsc) 140 // Flying body that drains whenever any creature dies, twice per death with Drivnod.
+1 Syr Konrad, the Grim (dsc) 158 // Deals 1 damage to each opponent per creature death, doubled by Drivnod, and pings when creature cards hit the graveyard.
+1 Bastion of Remembrance (tdc) 171 // Drains whenever a creature you control dies, doubled by Drivnod, and brings a Human token as sacrifice fodder.
+
+# Finishers
+1 Butcher of Malakir (lcc) 187 // Each of your creature deaths makes opponents sacrifice a creature, twice per death with Drivnod.
+1 Gray Merchant of Asphodel (c14) 146 // Drains each opponent for your devotion to black, which Drivnod's mono-black cards help raise.
+1 Revel in Riches (xln) 117 ? // Each opposing creature that dies makes a Treasure, two with Drivnod; ten Treasures at your upkeep wins the game.
+
+# Ramp
+1 Pitiless Plunderer (pip) 187 // Creates a Treasure whenever another creature you control dies, two per death with Drivnod.
+1 Burnished Hart (fdn) 250 // Sacrifices itself to fetch two basics, ramping and giving an artifact creature to sacrifice.
+1 Sol Ring (blc) 129 // Taps for two colorless mana to speed up the deck.
+1 Arcane Signet (ltc) 273 // Taps for black mana to cast the deck's spells.
+1 Mind Stone (soc) 352 // Mana rock that can be sacrificed for a card, which also suits sacrifice effects for artifacts.
+1 Foreboding Statue // Forsaken Thresher (vow) 256 // Artifact creature that taps for any color, later transforming to add mana each turn.
+1 Black Market Connections (msc) 155 ? // A Treasure every turn for 1 life, plus an extra card or a 3/2 body when you want them.
+
+# Fodder
+1 Pawn of Ulamog (soc) 223 // Leaves a Spawn token when it or another nontoken creature of yours dies, two Spawn with Drivnod.
+1 Nested Shambler (mh2) 399 *F* // Death makes tapped Squirrels equal to its power, doubled by Drivnod, giving more bodies to sacrifice.
+1 Carrier Thrall (cmm) 142 // Leaves an Eldrazi Scion on death, two with Drivnod, adding fodder and a mana source.
+1 Ophiomancer (tdc) 193 // Makes a deathtouch Snake each upkeep when you have none, a steady supply of sacrifice fodder.
+1 Wurmcoil Larva (mh3) 112 // Death creates two Wurm tokens, four with Drivnod, so each sacrifice leaves more bodies.
+
+# Card Draw
+1 Midnight Reaper (fdn) 609 // Draws a card per nontoken creature death, twice with Drivnod, at 1 life each time.
+1 Grim Haruspex (clb) 754 // Draws whenever another nontoken creature of yours dies, two cards per death with Drivnod.
+1 Skullport Merchant (clb) 149 ? // Makes a Treasure on entry; {1}{B} and sacrificing a creature or a Treasure draws a card.
+1 Dread Presence (m20) 96 // Each Swamp entering draws a card or deals 2 damage, which suits the Swamp-heavy mana base.
+1 Nothic (clb) 138 // Death trigger rolls for cards, rolling twice with Drivnod.
+1 God-Eternal Bontu (eoc) 83 // Sacrifices other permanents to draw that many cards, triggering death payoffs on creatures.
+1 Deadly Dispute (tdc) 177 // Sacrifices an artifact or creature to draw two cards and make a Treasure.
+1 Massacre Girl, Known Killer (ecc) 79 // Gives your creatures wither; each opposing creature that dies with toughness below 1 draws you a card, two with Drivnod.
+
+# Sacrifice Outlets
+1 Viscera Seer (soc) 229 // Cheap free sacrifice outlet that scries, turning any creature into death triggers.
+1 Woe Strider (soc) 231 // Makes a Goat to sacrifice, scries on each sacrifice, and escapes from the graveyard for repeat value.
+1 Yahenni, Undying Partisan (soc) 232 // Sacrifices others for indestructible and gains counters when opponent creatures die, two per death with Drivnod.
+1 Umbral Collar Zealot (soc) 227 // Sacrifices creatures or artifacts to surveil, filling the graveyard for recursion and Drivnod's exile cost.
+1 Priest of Forgotten Gods (soc) 225 // Sacrifices two creatures for an edict, drain-style life loss, BB and a card, all while triggering death payoffs.
+1 Carrion Feeder (scg) 59 // Free sacrifice outlet and a Zombie, so Gravecrawler can be recast from the graveyard; sacrificing Gravecrawler over and over makes every death drain twice with Drivnod.
+1 Vampiric Rites (bfz) 124 // Cheap enchantment outlet that sacrifices a creature for life and a card.
+1 Chittering Witch (tdc) 175 // Makes a Rat on entering and sacrifices creatures for -2/-2, serving as both fodder and outlet.
+1 Gríma Wormtongue (ltr) 88 // Free sacrifice outlet that drains 1 each time, so every sacrifice is a doubled death with Drivnod; opponents can't gain life.
+
+# Recursion
+1 Reassembling Skeleton (tdc) 195 // Returns from the graveyard for {1}{B}, giving a repeatable sacrifice each turn for death triggers.
+1 Gravecrawler (inr) 114 // Recasts from the graveyard while you control a Zombie such as Midnight Reaper or Carrion Feeder, giving recurring fodder.
+1 Bloodghast (soc) 210 // Returns to the battlefield on landfall, giving recurring sacrifice fodder.
+1 Haunt of the Dead Marshes (ltr) 90 // Returns from the graveyard for {2}{B} while you control a legendary creature such as Drivnod, and scries on entering.
+1 Unseal the Necropolis (mom) 128 // Mills three cards per player and returns up to two creature cards from your graveyard to hand.
+1 Rewrite Regrets (fra) 62 // Reanimates a creature with mana value 6 or less from the graveyard.
+1 Ruthless Technomancer (j25) 484 ? // On entry, sacrifice a creature for Treasures equal to its power (a doubled death); later, sacrificing Treasures returns a creature from your graveyard.
+
+# Board Wipes
+1 Black Sun's Zenith (ecc) 71 // Puts X −1/−1 counters on every creature, then shuffles back into your library; at X of 2 or less Drivnod survives.
+1 Toxic Deluge (mh3) 277 // Flexible wipe that kills your creatures too, triggering death payoffs at once.
+1 Villainous Wrath (spm) 74 // Drains the opponent for each creature they control, then destroys every creature to trigger your death payoffs.
+
+# Removal
+1 Final Vengeance (dsk) 99 // Sacrifices a creature or enchantment to exile any creature for one mana, triggering death payoffs.
+1 Feed the Swarm (dsc) 78 // Cheap removal that destroys a creature or enchantment, at a life cost.
+1 Wither and Bloom (mh3) 111 // Instant -3/-3 removal; its graveyard ability later adds a +1/+1 counter to a creature.
+1 Gravkill (eoe) 103 // Instant exile for a creature or Spacecraft, removing threats without using the graveyard.
+1 Dubious Delicacy (eoe) 96 *F* // Flash -3/-3 on entering, then sacrifices as an artifact for life gain or loss, also feeding Ahriman.
+
+# Tutors
+1 Buried Alive (mh3) 273 // Puts three creature cards into the graveyard, setting up Rewrite Regrets and Drivnod's exile cost.
+1 Diabolic Tutor (cma) 54 // Searches for any card, finding the missing piece for combos or sacrifice engines.
+
+# Lands
+1 Castle Locthwain (clb) 884 // Draws cards late in the game for {1}{B}{B}, and enters untapped with a Swamp.
+1 Westvale Abbey // Ormendahl, Profane Prince (inr) 474 // Makes Human tokens for sacrifice fodder; sacrificing five creatures transforms it into a lifelink Demon.
+1 High Market (fic) 402 // Land that sacrifices a creature for 1 life, adding a free outlet.
+1 Evolving Wilds (inr) 278 // Fetches a basic Swamp, which also triggers Dread Presence and Bloodghast landfall.
+1 Myriad Landscape (moc) 416 // Fetches two Swamps, triggering Dread Presence and Bloodghast landfall twice.
+1 Shire Terrace (ltr) 261 // Fetches a basic Swamp, triggering Dread Presence and Bloodghast landfall.
+30 Swamp (mdd) 296 ? // Basic Swamp that powers the deck and triggers Dread Presence and Bloodghast.

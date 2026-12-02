@@ -1,0 +1,128 @@
+name: Muad'Dib, Prophet Foretold — Temur Deserts
+format: commander
+commander: Muad'Dib, Prophet Foretold
+archetype: Deserts / landfall / play from the top of the library
+bracket: 3
+status: building
+created: 2026-12-01
+updated: 2026-12-01
+
+# Commander
+1 Muad'Dib, Prophet Foretold (sld) 2918 *F* // See the top card any time; every land drop can mill a card, and once four card types sit in your graveyard you can play lands and cast spells straight off the top of your library.
+
+# Ramp
+1 Sol Ring (blc) 129 // Two colorless mana for one; gets the expensive Wurms and payoffs out early.
+1 Arcane Signet (ltc) 273 // Fixes all three colors on turn two; also an artifact type toward Muad'Dib's delirium.
+1 Cultivator's Caravan (sld) 2929 // Mana of any color, and crews into a 5/5 once the board is set; another artifact for delirium.
+1 Rampant Growth (trc) 468 // Two-mana land onto the battlefield: an early landfall trigger and a mill for Muad'Dib.
+1 Nature's Lore (trc) 467 // Fetches any Forest untapped (Stomping Ground, Breeding Pool, Ketria Triome) for an instant-speed landfall.
+1 Farseek (trc) 462 // Finds a Mountain or Island dual (shocks, Triome) to fix the blue and red.
+1 Three Visits (fic) 315 // Puts a Forest dual onto the battlefield at instant speed; landfall on the opponent's turn.
+1 Cultivate (trc) 460 // One basic to the battlefield, one to hand: two land drops' worth of landfall.
+1 Kodama's Reach (ecc) 113 // Same as Cultivate; redundancy keeps the land count climbing.
+1 Map the Frontier (otj) 170 // Fetches two basics or Deserts — pull Hashep Oasis or Ramunap Ruins to turn on Desert payoffs.
+1 Sakura-Tribe Elder (tdc) 266 // Sacrifice to put a basic onto the battlefield: a landfall trigger plus a creature in the graveyard for delirium.
+1 Wood Elves (hob) 142 // Puts a Forest dual onto the battlefield untapped with a body attached.
+1 Lotus Cobra (blc) 229 // Every land drop adds a mana, so fetches and extra land plays turn into big turns.
+1 Roiling Regrowth (eoc) 105 // Sacrifice a spent Desert or fetch to fetch two basics: three land movements, two landfall triggers.
+
+# Extra Land Drops
+1 Exploration (dmr) 159 // Play an extra land each turn — doubles Muad'Dib's mills and Chani's counters.
+1 Aesi, Tyrant of Gyre Strait (dsc) 210 // Extra land each turn and a card for every land that enters.
+
+# Land Recursion
+1 Ramunap Excavator (m3c) 241 // Play lands from your graveyard: replay Deserts you sacrificed (Hashep Oasis, Ipnu Rivulet, Ramunap Ruins) and lands Muad'Dib milled.
+1 Life from the Loam (tdc) 96 // Returns three lands from your graveyard to hand, then dredges itself back to fill the graveyard again — fuel for delirium and Desert sacrifices.
+1 Splendid Reclamation (eoc) 108 // Every land in your graveyard comes back at once — a huge landfall turn for Omnath, Avenger and Baloths.
+1 Titania, Protector of Argoth (otc) 210 // Returns a land on entering, then makes a 5/3 every time a land of yours hits the graveyard (fetches, Desert sacrifices).
+1 Desert Warfare (m3c) 116 // Sacrificed, cycled or milled Deserts come back at your end step; with five Deserts it makes a Sand Warrior army every combat.
+
+# Mill Enablers
+1 Dune Chanter (otc) 31 // Turns every land you have into a Desert that taps for any color, and mills two each turn for delirium.
+1 Hedge Shredder (sld) 2928 // Mills two on attack and puts milled lands straight onto the battlefield — free landfall from Muad'Dib's mills too.
+1 World Shaper (otc) 214 // Mills three on attack; when it dies every land in your graveyard returns.
+1 Traverse the Ulvenwald (inr) 422 // A basic early; with delirium it tutors any creature or land (Avenger, Shai-Hulud, a utility Desert).
+
+# Landfall Payoffs
+1 Chani, Blade of Sietch Tabr (sld) 2916 *F* // Extra land each turn; every land puts a +1/+1 counter on a creature, and a Desert also gives it hexproof and haste — protects Muad'Dib.
+1 Tatyova, Benthic Druid (m3c) 273 // Draw a card and gain 1 life for every land that enters.
+1 Omnath, Locus of Rage (otc) 236 // Every land makes a 5/5 Elemental, and each one that dies deals 3 damage.
+1 Avenger of Zendikar (tdc) 247 // A Plant for every land on entering, then each land drop grows the whole army.
+1 Rampaging Baloths (blc) 233 // A 4/4 Beast every time a land enters.
+1 Tireless Provisioner (ltc) 262 // Each land makes a Food or Treasure — Treasure fixes colors and adds an artifact type for delirium.
+1 Scute Swarm (m3c) 245 // Landfall Insects that start copying themselves at six lands.
+1 Moraug, Fury of Akoum (eoc) 89 // Each land that enters in your main phase gives an extra combat with your creatures untapped.
+1 Sandstorm Salvager (big) 19 // Brings a 3/3 Golem, then {2}: +1/+1 counter and trample on every token — Plants, Beasts, Elementals, Wurms.
+
+# Desert Payoffs
+1 Sand Strangler (hou) 107 // With a Desert out or in the graveyard, enters dealing 3 damage to a creature.
+1 Outcaster Greenblade (otj) 172 // Finds a basic or Desert, and gets +1/+1 for every Desert you control.
+1 Colossal Rattlewurm (otj) 159 // Flash 6/5 trampler with a Desert out; from the graveyard it exiles itself to fetch a Desert.
+1 Ramunap Hydra (hou) 130 // Reach, vigilance, trample; grows with a Desert on the battlefield and another in the graveyard.
+1 Spinewoods Armadillo (otj) 182 // Discard early to fetch a basic or Desert and gain 3 life; late it's a 7/7 reach blocker with ward.
+1 Shefet Monitor (akh) 186 // Cycle it to put a basic or Desert onto the battlefield; a creature card in the graveyard either way.
+1 Hour of Promise (m3c) 232 // Two lands onto the battlefield; with three Deserts (easy with Dune Chanter) you also get two 2/2 Zombies.
+
+# Card Draw
+1 Harmonize (trc) 464 // Three cards for four mana.
+1 Return of the Wildspeaker (ecc) 115 // Draw cards equal to your biggest non-Human's power, or give non-Humans +3/+3 for a lethal swing.
+1 Garruk's Uprising (ecc) 109 // Trample for the team and a card whenever a 4-power-or-bigger creature enters (Elementals, Beasts, Wurms).
+
+# Protection
+1 Reverend Mother Jessica (sld) 2913 *F* // Double prowess off your spells; on attack she taps and goads a smaller creature from each opponent, so their creatures attack each other instead of you.
+1 Heroic Intervention (ltc) 249 // Hexproof and indestructible for your whole board against a wipe.
+1 Lightning Greaves (trc) 496 // Free shroud and haste for Muad'Dib or a fresh Wurm.
+1 Swiftfoot Boots (trc) 501 // Hexproof and haste for the commander.
+1 Blackblade Reforged (sld) 2923 // Equips Muad'Dib or Chani for {3}: +1/+1 for every land you control — a commander-damage threat in this deck.
+
+# Removal
+1 Beast Within (trc) 459 // Destroys any permanent at instant speed.
+1 Chaos Warp (mbc) 72 // Shuffles any permanent into its owner's library.
+1 Abrade (trc) 449 // 3 damage to a creature or destroy an artifact.
+1 Krosan Grip (c21) 198 // Uncounterable artifact/enchantment removal.
+1 Cyclonic Rift (rvr) 40 // Bounce one thing early; overloaded late it clears every opponent's board before a big swing. (Game Changer)
+
+# Counterspells
+1 Counterspell (tmp) 57 // Hard counter for anything that would stop the engine.
+1 Arcane Denial (soc) 187 // Two-mana counter for any spell.
+1 Swan Song (ltc) 197 // One-mana answer to removal, wipes or combat tricks.
+1 Mystic Snake (a25) 208 // Flash counterspell that leaves a body behind.
+
+# Finishers
+1 Shai-Hulud (sld) 2920 // Indestructible 12/12 trampler; on entering it wipes every artifact and enchantment and fetches you a land for each player hit.
+1 Sandwurm Convergence (sld) 2922 // Fliers can't attack you, and a 5/5 Wurm arrives every end step.
+1 Primeval Titan (ima) 183 // Fetches two lands on entering and attacking — grab the utility Deserts.
+1 Quicksilver Amulet (sld) 2924 // The Thumper: {4} puts a creature from your hand onto the battlefield — calls Shai-Hulud or Avenger in at instant speed.
+
+# Lands
+1 Bristling Backwoods (otj) 253 // Red/green Desert that pings an opponent on entering.
+1 Eroded Canyon (otj) 256 // Blue/red Desert that pings an opponent on entering.
+1 Lush Oasis (m3c) 356 // Green/blue Desert that pings an opponent on entering.
+1 Desert of the Fervent (otc) 284 // Red Desert you can cycle — a Desert in the graveyard for Desert Warfare and the payoffs.
+1 Desert of the Indomitable (m3c) 336 // Green Desert you can cycle.
+1 Desert of the Mindful (m3c) 337 // Blue Desert you can cycle.
+1 Hashep Oasis (m3c) 347 // Green-producing Desert; sacrifice a Desert for +3/+3 (replay it with Ramunap Excavator).
+1 Ipnu Rivulet (j25) 767 // Blue-producing Desert; sacrifice a Desert to mill four — target yourself for delirium.
+1 Ramunap Ruins (otc) 311 // Red-producing Desert; sacrifice a Desert for 2 damage to each opponent, again and again with Excavator.
+1 Conduit Pylons (otj) 254 // Desert that surveils on entering and filters into any color.
+1 Painted Bluffs (otc) 309 // Desert that filters into any color.
+1 Mirage Mesa (otj) 262 // Desert that taps for the color you choose.
+1 Sunscorched Desert (akh) 249 // Desert that deals 1 damage on entering.
+1 Command Tower (frc) 22 // Any of your three colors.
+1 Exotic Orchard (ltc) 307 // Taps for colors your opponents' lands make.
+1 Ketria Triome (iko) 250 // All three colors; fetchable as a Forest, Island or Mountain, and cycles late.
+1 Frontier Bivouac (ecc) 150 // Green/blue/red tapland.
+1 Yavimaya Coast (tdc) 413 // Green/blue pain land.
+1 Shivan Reef (tdc) 393 // Blue/red pain land.
+1 Karplusan Forest (eoc) 164 // Red/green pain land.
+1 Stomping Ground (eoe) 258 // Red/green shock land; Forest and Mountain types for fetching.
+1 Breeding Pool (eoe) 251 // Green/blue shock land; Forest and Island types for fetching.
+1 Steam Vents (rvr) 288 // Blue/red shock land; Island and Mountain types for fetching.
+1 Evolving Wilds (inr) 278 // Two landfall triggers and a land in the graveyard.
+1 Terramorphic Expanse (trc) 571 // Two landfall triggers and a land in the graveyard.
+1 Fabled Passage (trc) 529 // Two landfall triggers and a land in the graveyard.
+1 Prismatic Vista (mh1) 244 // Untapped fetch for any basic: two landfall triggers.
+1 Myriad Landscape (moc) 416 // Sacrifice for two basics: three landfall triggers.
+5 Forest (mdd) 301
+2 Island (mdd) 294
+2 Mountain (hob) 192
