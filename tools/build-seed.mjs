@@ -132,7 +132,8 @@ async function readDecks() {
       commander: fm.commander || null,
       archetype: fm.archetype || null,
       bracket: fm.bracket ? Number(fm.bracket) : null,
-      ...(/^(owned|wishlist)$/i.test(fm.status || "") ? { status: fm.status.toLowerCase() } : {}),
+      // status: building ("in progress"), built (legacy "owned") or wishlist
+      ...(() => { const s = String(fm.status || "").toLowerCase().trim(); const v = s === "owned" ? "built" : /^in[ -]?progress$/.test(s) ? "building" : s; return /^(building|built|wishlist)$/.test(v) ? { status: v } : {}; })(),
       created: fm.created || null,
       updated: fm.updated || null,
       entries: parseDeckBlock(block[1]),

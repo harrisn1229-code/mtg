@@ -378,12 +378,16 @@
   .dart .pips{position:absolute;left:10px;bottom:10px;padding:3px 5px;border-radius:12px;background:rgb(10 10 12 / .6)}
   .dart .br{position:absolute;right:10px;top:10px;padding:2px 8px;border-radius:8px;background:rgb(10 10 12 / .7);color:#fff;font-size:12px;font-weight:700}
   .dart .st{position:absolute;left:10px;top:10px;padding:2px 8px;border-radius:8px;font-size:12px;font-weight:700;color:#fff;background:rgb(10 10 12 / .7)}
-  .dart .st.owned{background:#1f8a4c}
+  .dart .st.built,.dart .st.owned{background:#1f8a4c}
+  .dart .st.building{background:#b8620f}
   .dart .st.lib,.badge.lib{background:#5b4bb7;color:#fff}
   .libentry .chev{color:var(--faint);font-size:22px}
   .libnote{margin:6px 0 4px}
   .libacts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-  .badge.owned{background:#1f8a4c;color:#fff}
+  .badge.built,.badge.owned{background:#1f8a4c;color:#fff}
+  .badge.building{background:#b8620f;color:#fff}
+  .badge.busy{background:var(--warn-soft);color:var(--warn)}
+  .dtile .stats .buy b{color:var(--warn)}
   .dtile .body{padding:10px 14px 12px}
   .dtile .nm{font-weight:700;font-size:16px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .dtile .sub{font-size:13px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -419,6 +423,7 @@
   .om.alt{background:transparent;box-shadow:inset 0 0 0 2px var(--ok)}
   .om.miss{background:transparent;box-shadow:inset 0 0 0 2px var(--danger)}
   .om.basic{background:var(--faint)}
+  .om.busy{background:transparent;box-shadow:inset 0 0 0 2px var(--warn)}
   .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted);margin-top:8px}
   .legend span{display:inline-flex;align-items:center;gap:6px}
   .addbox{position:relative;margin-top:10px}
@@ -1327,7 +1332,7 @@
 
           '<div class="qrow"><div class="lbl">Quantity<small>' + esc(FINISH_LABEL[e.finish] || e.finish) + (e.printing_inferred ? " · printing guessed on import" : "") + "</small></div>" + stepper("dq", e.finish, e.qty, "Deck quantity") + "</div>" +
           '<div class="qrow"><div class="lbl">Section</div><select class="inp" data-change="dsec" aria-label="Section">' + secs.map((s) => '<option value="' + esc(s) + '"' + (s === e.section ? " selected" : "") + ">" + esc(s) + "</option>").join("") + '<option value="__new">New section…</option></select></div>' +
-          '<div class="qrow"><div class="lbl">' + deckOwnLabel(c, e) + '</div><button class="btn sm danger" data-act="drm">Remove</button></div></div>';
+          '<div class="qrow"><div class="lbl">' + deckOwnLabel(c, e, d) + '</div><button class="btn sm danger" data-act="drm">Remove</button></div></div>';
       }
     }
     // collection
@@ -1498,16 +1503,40 @@
     (cmd.length ? cmd : d.entries.map((e) => getCard(e.set + ":" + e.cn)).filter(Boolean)).forEach((c) => (c.color_identity || []).forEach((x) => set.add(x)));
     return Array.from(set);
   }
+  const toBuy = (d) => d.entries.reduce((a, e) => { const c = getCard(e.set + ":" + e.cn); const s = c ? ownState(c, e, d) : "miss"; return a + (s === "miss" || s === "busy" ? e.qty : 0); }, 0);
   const deckValue = (d) => d.entries.reduce((a, e) => a + (entryPrice(e) || 0) * e.qty, 0);
-  function ownState(c, e){
+  // Copies of this card (any printing) sitting in your Built decks other than d.
+  function inBuilt(c, d){
+    const out = { n: 0, decks: [] };
+    if (!c || !c.oracle_id) return out;
+    state.decks.forEach((x) => {
+      if (x === d || x.status !== "built") return;
+      let n = 0;
+      x.entries.forEach((e) => { const k = getCard(e.set + ":" + e.cn); if (k && k.oracle_id === c.oracle_id) n += e.qty; });
+      if (n){ out.n += n; out.decks.push(x.name); }
+    });
+    return out;
+  }
+  // In a deck that isn't Built, a card you own only counts if a copy is free: copies already in your Built decks
+  // are spoken for, so those show as "busy" (owned, but you need another for this deck).
+  function ownState(c, e, d){
     if (isBasic(c)) return "basic";
+    if (d && d.status !== "built" && ownedOracle(c) > 0){
+      const b = inBuilt(c, d);
+      if (b.n){
+        const need = d.entries.reduce((a, x) => { const k = getCard(x.set + ":" + x.cn); return a + (k && k.oracle_id === c.oracle_id ? x.qty : 0); }, 0);
+        if (ownedOracle(c) - b.n < need) return "busy";
+      }
+    }
     if (ownedPrint(e.set + ":" + e.cn) > 0) return "own";
     if (ownedOracle(c) > 0) return "alt";
     return "miss";
   }
-  function deckOwnLabel(c, e){
-    const s = ownState(c, e);
-    return s === "basic" ? '<span class="badge">Basic land</span>' : s === "own" ? '<span class="badge ok">Owned</span>' :
+  const busyWhere = (c, d) => { const b = inBuilt(c, d); return b.decks.map(shortDeck).join(", "); };
+  const shortDeck = (n) => String(n).split(/\s+[—–-]\s+/)[0].split(",")[0];
+  function deckOwnLabel(c, e, d){
+    const s = ownState(c, e, d);
+    return s === "busy" ? '<span class="badge busy">Owned · in ' + esc(busyWhere(c, d)) + ' · buy another</span>' : s === "basic" ? '<span class="badge">Basic land</span>' : s === "own" ? '<span class="badge ok">Owned</span>' :
       s === "alt" ? '<span class="badge ok">Owned · different printing</span>' : '<span class="badge bad">Missing</span>';
   }
   function deckTouched(d){ d.updated = today(); d.count = deckCount(d); touch(); save("decks"); }
@@ -1528,10 +1557,10 @@
         const art = cmd && cmd.img ? '<img src="' + esc(artCrop(cmd.img)) + '" alt="" loading="lazy" decoding="async">' : "";
         return '<a class="dtile" href="#/deck/' + encodeURIComponent(d.id) + '"><div class="dart">' + art + pipsHtml(deckIdentity(d)) + (d.bracket ? '<span class="br">Bracket ' + esc(d.bracket) + "</span>" : "") + (DECK_STATUS[d.status] ? '<span class="st ' + esc(d.status) + '">' + DECK_STATUS[d.status] + "</span>" : "") + "</div>" +
           '<div class="body"><div class="nm">' + esc(d.name) + "</div>" + '<div class="sub">' + esc(cap(d.format || "")) + (d.commander ? " · " + esc(d.commander) : "") + "</div>" +
-          '<div class="stats num"><span><b>' + deckCount(d) + "</b> cards</span><span><b>" + money(deckValue(d)) + "</b></span></div></div></a>";
+          '<div class="stats num"><span><b>' + deckCount(d) + "</b> cards</span><span><b>" + money(deckValue(d)) + "</b></span>" + (d.status === "building" ? '<span class="buy"><b>' + toBuy(d) + "</b> to buy</span>" : "") + "</div></div></a>";
       };
       const sorted = state.decks.slice().sort((a, b) => String(b.updated || "").localeCompare(String(a.updated || "")) || a.name.localeCompare(b.name));
-      const groups = [["owned", "Owned"], ["wishlist", "Wishlist"], ["", "Other decks"]].map((g) => [g[1], sorted.filter((d) => (DECK_STATUS[d.status] ? d.status : "") === g[0])]).filter((g) => g[1].length);
+      const groups = [["building", "In progress"], ["built", "Built"], ["wishlist", "Wishlist"], ["", "Other decks"]].map((g) => [g[1], sorted.filter((d) => (DECK_STATUS[d.status] ? d.status : "") === g[0])]).filter((g) => g[1].length);
       const tiles = groups.length > 1 || (groups[0] && groups[0][0] !== "Other decks")
         ? groups.map((g) => '<div class="sect"><h2>' + esc(g[0]) + '</h2><span class="r">' + g[1].length + '</span></div><div class="decks">' + g[1].map(tileOf).join("") + "</div>").join("")
         : '<div class="decks">' + sorted.map(tileOf).join("") + "</div>";
@@ -1541,7 +1570,7 @@
         '<button class="fab" data-act="newDeck">' + ICON.plus + "<span>New deck</span></button>";
     },
   };
-  const DECK_STATUS = { owned: "Owned", wishlist: "Wishlist" };
+  const DECK_STATUS = { building: "In progress", built: "Built", wishlist: "Wishlist" };
   const FORMATS = ["commander", "standard", "pioneer", "modern", "legacy", "vintage", "pauper", "brawl", "other"];
   function newDeckSheet(){
     openSheet(() => '<h2 id="sheetTitle">New deck</h2><form data-submit="newDeck">' +
@@ -1685,23 +1714,23 @@
       const n = idxs.reduce((a, i) => a + d.entries[i].qty, 0);
       if (prefs.deckView === "grid") return '<div class="dsec"><h3>' + esc(g) + '<span class="r num">' + n + '</span></h3><div class="grid dgrid">' + idxs.map((i) => {
         const e = d.entries[i], c = getCard(e.set + ":" + e.cn);
-        const os = c ? ownState(c, e) : "miss";
+        const os = c ? ownState(c, e, d) : "miss";
         const p = entryPrice(e);
-        const title = { own: "Owned", alt: "Owned in a different printing", miss: "Missing", basic: "Basic land" }[os];
+        const title = os === "busy" ? "Owned, but in " + busyWhere(c, d) + ". Buy another" : { own: "Owned", alt: "Owned in a different printing", miss: "Missing", basic: "Basic land" }[os];
         const badges = (e.qty > 1 ? '<span class="qty">×' + e.qty + "</span>" : "") + finBadge(e.finish);
         return '<button class="tile" data-act="deckCard" data-i="' + i + '" aria-label="' + esc(displayName(c) + ", " + title) + '">' + cimg(c, "normal", badges) +
           '<div class="meta"><span class="om ' + (os === "own" ? "" : os) + '" title="' + title + '"></span><span class="nm">' + esc(displayName(c)) + '</span><span class="p">' + money(p == null ? null : p * e.qty) + "</span></div></button>";
       }).join("") + "</div></div>";
       return '<div class="dsec"><h3>' + esc(g) + '<span class="r num">' + n + "</span></h3><div class=\"list\" style=\"margin-top:0\">" + idxs.map((i) => {
         const e = d.entries[i], c = getCard(e.set + ":" + e.cn);
-        const os = c ? ownState(c, e) : "miss";
+        const os = c ? ownState(c, e, d) : "miss";
         const p = entryPrice(e);
-        const title = { own: "Owned", alt: "Owned in a different printing", miss: "Missing", basic: "Basic land" }[os];
+        const title = os === "busy" ? "Owned, but in " + busyWhere(c, d) + ". Buy another" : { own: "Owned", alt: "Owned in a different printing", miss: "Missing", basic: "Basic land" }[os];
         return '<button class="drow" data-act="deckCard" data-i="' + i + '"><span class="thumb">' + cimg(c, "small") + '</span><span class="q">' + e.qty + '</span><span class="om ' + (os === "own" ? "" : os) + '" title="' + title + '" aria-label="' + title + '"></span>' +
           '<span class="n">' + esc(displayName(c)) + (e.finish !== "nonfoil" ? " " + finBadge(e.finish) : "") + "</span>" + (c ? manaHtml(c.mana_cost) : "") + '<span class="p">' + money(p == null ? null : p * e.qty) + "</span></button>";
       }).join("") + "</div></div>";
     }).join("") +
-    '<div class="legend"><span><i class="om"></i>Owned</span><span><i class="om alt"></i>Different printing owned</span><span><i class="om miss"></i>Missing</span><span><i class="om basic"></i>Basic land</span></div>';
+    '<div class="legend"><span><i class="om"></i>Owned</span><span><i class="om alt"></i>Different printing owned</span><span><i class="om miss"></i>Missing</span>' + (d.status !== "built" ? '<span><i class="om busy"></i>In a built deck · buy another</span>' : "") + '<span><i class="om basic"></i>Basic land</span></div>';
   }
   function deckStatsHtml(d){
     const rows = d.entries.map((e) => ({ e, c: getCard(e.set + ":" + e.cn) })).filter((r) => r.c);
@@ -1716,7 +1745,7 @@
     const types = {};
     rows.forEach((r) => { const t = mainType(r.c); types[t] = (types[t] || 0) + r.e.qty; });
     const maxT = Math.max(1, ...Object.values(types));
-    const missing = rows.filter((r) => ownState(r.c, r.e) === "miss");
+    const missing = rows.filter((r) => { const s = ownState(r.c, r.e, d); return s === "miss" || s === "busy"; });
     const missVal = missing.reduce((a, r) => a + (entryPrice(r.e) || 0) * r.e.qty, 0);
     const bar = (label, v, max, txt) => '<div class="bar"><span class="l">' + label + '</span><span class="t"><i style="width:' + (100 * v / max).toFixed(1) + '%"></i></span><span class="v num">' + txt + "</span></div>";
     let html = '<div class="kpis"><div class="kpi"><span>Total value</span><b>' + money(deckValue(d)) + '</b></div><div class="kpi"><span>Cost to complete</span><b>' + money(missVal) + "</b></div>" +
@@ -1726,8 +1755,8 @@
     html += '<div class="sect"><h2>Colour pips</h2></div><div class="panel pad"><div class="bars">' + Object.keys(pips).filter((k) => pips[k]).map((k) => bar(pip(k) + " " + ({ W: "White", U: "Blue", B: "Black", R: "Red", G: "Green", C: "Colorless" })[k], pips[k], maxP, pips[k])).join("") + (Object.values(pips).some(Boolean) ? "" : '<p class="note">No coloured pips.</p>') + "</div></div>";
     html += '<div class="sect"><h2>Types</h2></div><div class="panel pad"><div class="bars">' + TYPE_ORDER.concat(["Other"]).filter((t) => types[t]).map((t) => bar(esc(TYPE_SECTION[t]), types[t], maxT, types[t])).join("") + "</div></div>";
     if (d.format === "commander") html += '<div class="sect"><h2>Commander checks</h2></div><div class="panel pad">' + commanderChecks(d, rows) + "</div>";
-    html += '<div class="sect"><h2>Missing</h2><span class="r num">' + plural(missing.reduce((a, r) => a + r.e.qty, 0), "card") + " · " + money(missVal) + "</span></div>" +
-      '<div class="panel">' + (missing.length ? missing.sort((a, b) => (entryPrice(b.e) || 0) - (entryPrice(a.e) || 0)).map((r) => '<button class="row" data-act="deckCard" data-i="' + d.entries.indexOf(r.e) + '"><div class="main"><div class="t">' + esc(displayName(r.c)) + '</div><div class="s">' + esc(r.c.set.toUpperCase()) + " #" + esc(r.c.cn) + (r.e.qty > 1 ? " · ×" + r.e.qty : "") + '</div></div><span class="end num">' + money(entryPrice(r.e) == null ? null : entryPrice(r.e) * r.e.qty) + "</span></button>").join("") : '<div class="empty" style="padding:20px">You own everything in this deck.</div>') + "</div>";
+    html += '<div class="sect"><h2>To buy</h2><span class="r num">' + plural(missing.reduce((a, r) => a + r.e.qty, 0), "card") + " · " + money(missVal) + "</span></div>" +
+      '<div class="panel">' + (missing.length ? missing.sort((a, b) => (entryPrice(b.e) || 0) - (entryPrice(a.e) || 0)).map((r) => '<button class="row" data-act="deckCard" data-i="' + d.entries.indexOf(r.e) + '"><div class="main"><div class="t">' + esc(displayName(r.c)) + '</div><div class="s">' + esc(r.c.set.toUpperCase()) + " #" + esc(r.c.cn) + (r.e.qty > 1 ? " · ×" + r.e.qty : "") + (ownState(r.c, r.e, d) === "busy" ? ' · <span class="badge busy">Yours is in ' + esc(busyWhere(r.c, d)) + "</span>" : "") + '</div></div><span class="end num">' + money(entryPrice(r.e) == null ? null : entryPrice(r.e) * r.e.qty) + "</span></button>").join("") : '<div class="empty" style="padding:20px">You have a free copy of everything in this deck.</div>') + "</div>";
     return html;
   }
   function commanderChecks(d, rows){
@@ -2177,7 +2206,8 @@
     state.decks = Array.isArray(seed.decks) ? seed.decks : []; state.binders = Array.isArray(seed.binders) ? seed.binders : [];
     state.cards = seed.cards || {};
     state.meta = { seedVersion: seed.seedVersion || "", pricedAt: seed.pricedAt || seed.seedVersion || "", tiers: (seed.config && seed.config.tiers) || [2, 10, 40], loadedAt: new Date().toISOString(),
-      deckSeed: seed.seedVersion || "", pubDecks: state.decks.map((d) => d.id), pubColl: Object.keys(state.collection) };
+      deckSeed: seed.seedVersion || "", pubDecks: state.decks.map((d) => d.id), pubColl: Object.keys(state.collection),
+      pubStatus: Object.fromEntries(state.decks.filter((d) => d.status).map((d) => [d.id, d.status])) };
     normaliseState(); touch(); save();
   }
   // Published decks follow the published list on their own: on launch and when the app comes back
@@ -2187,7 +2217,7 @@
   // here is changed, and a published card you've removed here doesn't come back.
   // Bump SYNC_REV when this sync learns something new: the first launch of that app version then runs it right away
   // instead of waiting out the hourly check, and runs it even if an older version already saw the current list.
-  const SYNC_REV = "2";
+  const SYNC_REV = "3";
   async function syncPublishedDecks(force){
     const LS = "mtg-seed-checked", REV = "mtg-sync-rev";
     let newRev = false; try { newRev = localStorage.getItem(REV) !== SYNC_REV; } catch(e){}
@@ -2199,13 +2229,15 @@
     const pub = Array.isArray(seed.decks) ? seed.decks : [], pubIds = new Set(pub.map((d) => d.id));
     // Devices set up before this existed don't know which decks were published; those carry a bracket and archetype.
     const prev = new Set(meta.pubDecks || state.decks.filter((d) => d.bracket != null && d.archetype).map((d) => d.id));
-    const changed = [], removed = [];
+    const changed = [], removed = [], pubStatus = meta.pubStatus || {};
     state.decks = state.decks.filter((d) => { if (prev.has(d.id) && !pubIds.has(d.id)){ removed.push(d.name); return false; } return true; });
     pub.forEach((sd) => {
       const i = state.decks.findIndex((d) => d.id === sd.id);
       if (i < 0){ state.decks.push(sd); changed.push(sd.name); return; }
       const ld = state.decks[i];
-      if (sd.status && !ld.status){ ld.status = sd.status; changed.push(sd.name); }
+      // Status follows the published list unless you've changed it on this device since it was published.
+      const lst = ld.status === "owned" ? "built" : ld.status, was = pubStatus[ld.id];
+      if (sd.status && lst !== sd.status && (!lst || was === undefined || lst === was || (was === "owned" && lst === "built"))){ ld.status = sd.status; changed.push(sd.name); }
       if ((ld.updated || "") > (sd.updated || "") && prev.has(ld.id)) return;
       if (JSON.stringify(ld.entries) !== JSON.stringify(sd.entries) || ld.name !== sd.name){ state.decks[i] = sd; changed.push(sd.name); }
     });
@@ -2223,13 +2255,14 @@
     });
     meta.pubColl = Object.keys(seed.collection || {});
     meta.pubDecks = Array.from(pubIds); meta.deckSeed = seed.seedVersion || "";
+    meta.pubStatus = {}; pub.forEach((d) => { if (d.status) meta.pubStatus[d.id] = d.status; });
     normaliseState(); touch(); save();
     if (changed.length || removed.length || addedCards){
       refresh();
       const parts = [];
       if (addedCards) parts.push("Added " + plural(addedCards, "card") + " to your collection");
       if (changed.length) parts.push("updated " + (changed.length === 1 ? changed[0] : plural(changed.length, "published deck")));
-      else if (removed.length) parts.push("removed " + plural(removed.length, "retired deck"));
+      if (removed.length) parts.push("removed " + plural(removed.length, "retired deck"));
       const msg = parts.join(" and ");
       toast(msg.charAt(0).toUpperCase() + msg.slice(1) + ".");
     } else if (force) toast("Your published decks are up to date.");
@@ -2247,7 +2280,7 @@
     if (!state.cards || typeof state.cards !== "object") state.cards = {};
     if (!state.meta || typeof state.meta !== "object") state.meta = {};
     if (!Array.isArray(state.meta.tiers) || state.meta.tiers.length !== 3) state.meta.tiers = [2, 10, 40];
-    state.decks.forEach((d) => { if (!Array.isArray(d.entries)) d.entries = []; if (!d.format) d.format = "commander"; d.entries.forEach((e) => { if (!e.section) e.section = "Main"; if (!e.finish) e.finish = "nonfoil"; }); });
+    state.decks.forEach((d) => { if (d.status === "owned") d.status = "built"; if (!Array.isArray(d.entries)) d.entries = []; if (!d.format) d.format = "commander"; d.entries.forEach((e) => { if (!e.section) e.section = "Main"; if (!e.finish) e.finish = "nonfoil"; }); });
   }
 
   /* ============================ scanner ============================ */
@@ -2770,7 +2803,7 @@
     deckAdd: () => { if (dv.sug[0]) deckAddByName(dv.sug[0].name); else { const v = $("dAdd").value.trim(); if (v) deckAddByName(v); } },
     newDeck: (f) => {
       const name = f.elements.name.value.trim(); if (!name) return;
-      const d = { id: slug(name) + "-" + uid().slice(-5), name, format: f.elements.format.value, commander: "", archetype: "", bracket: null, created: today(), updated: today(), count: 0, entries: [] };
+      const d = { id: slug(name) + "-" + uid().slice(-5), name, format: f.elements.format.value, commander: "", archetype: "", bracket: null, status: "building", created: today(), updated: today(), count: 0, entries: [] };
       const list = f.elements.list.value;
       state.decks.push(d); save("decks");
       closeSheet(async () => {
