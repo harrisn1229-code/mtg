@@ -404,6 +404,8 @@
   .dlayout{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
   @media (min-width:1100px){.dlayout{grid-template-columns:minmax(0,1fr) 380px;align-items:start}.tabsw{display:none}.dlayout .stats-col{position:sticky;top:76px}}
   @media (max-width:1099.98px){.dlayout[data-tab="cards"] .stats-col,.dlayout[data-tab="stats"] .cards-col{display:none}}
+  .dfind{margin-top:4px}
+  .dhits{margin:10px 2px 0;font-size:13px;color:var(--muted)}
   .dsec{margin-top:14px}
   .dsec h3{display:flex;align-items:baseline;gap:8px;margin:0 0 6px;font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
   .dsec h3 .r{margin-left:auto;text-transform:none;letter-spacing:0;font-weight:600}
@@ -1664,9 +1666,10 @@
   }
 
   /* ============================ deck view ============================ */
-  const dv = { id: "", tab: "cards", sug: [], sugSeq: 0 };
+  const dv = { id: "", tab: "cards", sug: [], sugSeq: 0, q: "" };
   const deckScreen = {
     mount(id){
+      if (dv.id !== id) dv.q = "";
       dv.id = id; dv.sug = [];
       const d = deckById(id);
       if (!d){ $("screen").innerHTML = topbar({ title: "Deck", back: "#/decks", backLabel: "Decks" }) + '<div class="page">' + emptyHtml("Deck not found", "It may have been deleted.", '<br><a class="btn" href="#/decks">All decks</a>') + "</div>"; return; }
@@ -1690,23 +1693,40 @@
         '<button class="icon-btn" data-act="dView" aria-label="' + (prefs.deckView === "grid" ? "Show as list" : "Show as cards") + '">' + (prefs.deckView === "grid" ? ICON.list : ICON.grid) + "</button>" +
         '<span class="grow"></span>' +
         '<div class="seg tabsw" role="group" aria-label="Show"><button data-act="dTab" data-v="cards" aria-pressed="' + (dv.tab === "cards") + '">Cards</button><button data-act="dTab" data-v="stats" aria-pressed="' + (dv.tab === "stats") + '">Stats</button></div></div>' +
-        '<div class="dlayout" data-tab="' + dv.tab + '"><div class="cards-col">' + deckListHtml(d) + '</div><div class="stats-col">' + deckStatsHtml(d) + "</div></div>";
+        '<div class="dlayout" data-tab="' + dv.tab + '"><div class="cards-col">' + deckSearchHtml(d) + '<div id="dList">' + deckListHtml(d) + '</div></div><div class="stats-col">' + deckStatsHtml(d) + "</div></div>";
     },
   };
+  // Search inside a deck: every word must appear in the card's name, type, rules text or set,
+  // or in the deck's own note or section for it.
+  function deckSearchHtml(d){
+    if (!d.entries.length) return "";
+    return '<form class="search dfind" role="search" data-submit="noop">' + ICON.search + '<input id="dQ" type="search" placeholder="Search this deck" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" data-input="deckQ" value="' + esc(dv.q) + '" aria-label="Search cards in this deck by name, type, text or note"><button type="button" class="clr" data-act="clearDQ" aria-label="Clear search"' + (dv.q ? "" : " hidden") + ">" + ICON.close + "</button></form>";
+  }
+  function deckMatch(e, c, tokens){
+    if (!tokens.length) return true;
+    const hs = (c ? hay(c) : fold(e.set + " " + e.cn)) + " \u0001 " + fold((e.note || "") + " \u0001 " + (e.section || ""));
+    for (const t of tokens) if (hs.indexOf(t) < 0) return false;
+    return true;
+  }
   function deckListHtml(d){
     if (!d.entries.length) return emptyHtml("This deck is empty", "Add cards with the box above, or import a list from the ⋯ menu.");
+    const tokens = fold(dv.q).split(/\s+/).filter(Boolean);
     const groups = new Map();
     const add = (g, i) => { if (!groups.has(g)) groups.set(g, []); groups.get(g).push(i); };
+    let hits = 0;
     d.entries.forEach((e, i) => {
       const c = getCard(e.set + ":" + e.cn);
+      if (!deckMatch(e, c, tokens)) return;
+      hits += e.qty;
       if (isCmdSection(e.section)) add("Commander", i);
       else if (prefs.deckGroup === "type") add(TYPE_SECTION[c ? mainType(c) : "Other"], i);
       else add(e.section || "Main", i);
     });
+    if (tokens.length && !hits) return emptyHtml("No cards match “" + dv.q.trim() + "”", "Try a name, a type like “instant”, or words from the card's text or note.");
     let order = Array.from(groups.keys());
     if (prefs.deckGroup === "type") order = ["Commander"].concat(TYPE_ORDER.map((t) => TYPE_SECTION[t]), ["Other"]).filter((g) => groups.has(g));
     else order.sort((a, b) => (b === "Commander" ? 1 : 0) - (a === "Commander" ? 1 : 0));
-    return order.map((g) => {
+    return (tokens.length ? '<p class="dhits num">' + plural(hits, "card") + " of " + deckCount(d) + " match</p>" : "") + order.map((g) => {
       const idxs = groups.get(g).slice().sort((a, b) => {
         const ca = getCard(d.entries[a].set + ":" + d.entries[a].cn), cb = getCard(d.entries[b].set + ":" + d.entries[b].cn);
         return ((ca && ca.cmc) || 0) - ((cb && cb.cmc) || 0) || displayName(ca).localeCompare(displayName(cb));
@@ -1731,6 +1751,11 @@
       }).join("") + "</div></div>";
     }).join("") +
     '<div class="legend"><span><i class="om"></i>Owned</span><span><i class="om alt"></i>Different printing owned</span><span><i class="om miss"></i>Missing</span>' + (d.status !== "built" ? '<span><i class="om busy"></i>In a built deck · buy another</span>' : "") + '<span><i class="om basic"></i>Basic land</span></div>';
+  }
+  function deckListOnly(){
+    const d = deckById(dv.id), box = $("dList"); if (!d || !box) return;
+    box.innerHTML = deckListHtml(d);
+    const clr = document.querySelector("#screen .dfind .clr"); if (clr) clr.hidden = !dv.q;
   }
   function deckStatsHtml(d){
     const rows = d.entries.map((e) => ({ e, c: getCard(e.set + ":" + e.cn) })).filter((r) => r.c);
@@ -2658,6 +2683,7 @@
     toggleView: () => { prefs.view = prefs.view === "grid" ? "list" : "grid"; savePrefs(); coll.shownFn = null; collScreen.mount(coll.binder); },
     sortSheet: () => openSheet(sortSheetHtml),
     filterSheet: () => openSheet(filterSheetHtml),
+    clearDQ: () => { dv.q = ""; const i = $("dQ"); if (i){ i.value = ""; i.focus(); } deckListOnly(); },
     clearQ: () => { coll.q = ""; const i = $("cQ"); if (i){ i.value = ""; i.focus(); } coll.shownFn = null; collScreen.update(); },
     unfilter: (el) => { const g = el.dataset.g, v = el.dataset.v; if (g === "binder") coll.f.binder = ""; else coll.f[g] = coll.f[g].filter((x) => x !== v); coll.shownFn = null; collScreen.update(); },
     clearFilters: () => { coll.f = { colors: [], types: [], rarity: [], sets: [], tiers: [], finish: [], binder: "" }; coll.shownFn = null; collScreen.update(); rerenderSheet(); },
@@ -2794,6 +2820,7 @@
     collQ: debounce((el) => { coll.q = el.value; coll.shownFn = null; collScreen.update(); }, 90),
     searchQ: (el) => { srch.q = el.value; const clr = document.querySelector("#screen .clr"); if (clr) clr.hidden = !srch.q; debouncedSearch(srch.q); },
     deckAdd: (el) => deckSuggest(el.value),
+    deckQ: debounce((el) => { dv.q = el.value; deckListOnly(); }, 90),
   };
   const SUB = {
     scanName: () => scanByName(($("scName") || {}).value),
