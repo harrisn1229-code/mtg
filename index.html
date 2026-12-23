@@ -1296,6 +1296,15 @@
     d.entries.forEach((e) => { if (out.indexOf(e.section) < 0) out.push(e.section); });
     return out;
   }
+  // eBay search for a card: single cards only, Buy It Now, cheapest with shipping first; topRated keeps only eBay's Top Rated sellers.
+  // Cards with two parts search by the first name (how sellers title them); split cards and Rooms by both.
+  function ebayUrl(c, topRated){
+    const f = c.faces || [];
+    const split = f.length > 1 && !f[1].img && /^(Instant|Sorcery|Enchantment — Room)/.test(f[0].type_line || "");
+    const name = (f.length && !split ? f[0].name : c.name)
+      .replace(/\/\/|[()"+]|,(?=\s)/g, " ").replace(/\s+/g, " ").trim();
+    return "https://www.ebay.com/sch/183454/i.html?_nkw=" + encodeURIComponent("mtg " + name + " -proxy -custom" + (/\bToken\b/.test(c.type_line || "") ? "" : " -token")) + "&LH_BIN=1&_sop=15" + (topRated ? "&LH_TopRatedSellers=1" : "");
+  }
   function cardSheetHtml(){
     const k = CS.k, c = getCard(k);
     if (!c) return '<h2 id="sheetTitle">Card not found</h2><p class="lead">This printing isn\'t in the local card data.</p>';
@@ -1362,7 +1371,9 @@
     // actions
     html += '<div class="acts"><button class="btn" data-act="prints">' + ICON.prints + "Other printings</button>" +
       '<a class="btn" href="https://scryfall.com/card/' + encodeURIComponent(c.set) + "/" + encodeURIComponent(c.cn) + '" target="_blank" rel="noopener">' + ICON.ext + "Scryfall</a>" +
-      '<a class="btn wide" href="https://www.cardkingdom.com/catalog/search?search=header&amp;filter%5Bname%5D=' + encodeURIComponent((c.faces && c.faces.length ? c.faces[0].name : c.name)) + '" target="_blank" rel="noopener">' + ICON.ext + "Card Kingdom</a></div>" +
+      '<a class="btn wide" href="https://www.cardkingdom.com/catalog/search?search=header&amp;filter%5Bname%5D=' + encodeURIComponent((c.faces && c.faces.length ? c.faces[0].name : c.name)) + '" target="_blank" rel="noopener">' + ICON.ext + "Card Kingdom</a>" +
+      '<a class="btn" href="' + esc(ebayUrl(c, true)) + '" target="_blank" rel="noopener">' + ICON.ext + "eBay top-rated</a>" +
+      '<a class="btn" href="' + esc(ebayUrl(c, false)) + '" target="_blank" rel="noopener">' + ICON.ext + "eBay all sellers</a></div>" +
       (state.decks.length ? '<select class="inp" data-change="addToDeck" aria-label="Add to a deck"><option value="">Add to a deck…</option>' + state.decks.map((d) => '<option value="' + esc(d.id) + '">' + esc(d.name) + "</option>").join("") + "</select>" : "");
     html += printsHtml();
     html += "</div></div></div>";
