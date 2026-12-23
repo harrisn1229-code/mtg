@@ -1,0 +1,232 @@
+[
+ {
+  "id": "take",
+  "title": "Take for Muad'Dib",
+  "groups": [
+   {
+    "title": "Going in the deck",
+    "cards": [
+     {
+      "name": "Erinis, Gloom Stalker",
+      "set": "clb",
+      "cn": "230",
+      "img": "https://cards.scryfall.io/normal/front/b/6/b6a7d041-957a-4b19-9517-214689dadd45.jpg",
+      "replaces": "Sand Strangler"
+     },
+     {
+      "name": "Sparring Dummy",
+      "set": "tla",
+      "cn": "197",
+      "img": "https://cards.scryfall.io/normal/front/5/2/520f5a03-ff5a-43ed-8f15-cf24596d60cd.jpg",
+      "replaces": "Map the Frontier"
+     },
+     {
+      "name": "Monstrous Vortex",
+      "set": "mh3",
+      "cn": "162",
+      "img": "https://cards.scryfall.io/normal/front/1/6/162fcdec-bf3c-43ba-9ada-212f7dec5fbd.jpg",
+      "replaces": "Sandstorm Salvager"
+     },
+     {
+      "name": "Call Damage Control",
+      "set": "msh",
+      "cn": "162",
+      "img": "https://cards.scryfall.io/normal/front/d/e/de1ed886-c33b-4cfd-8442-944cec654a8b.jpg",
+      "replaces": "Outcaster Greenblade"
+     },
+     {
+      "name": "Cycle of Renewal",
+      "set": "tla",
+      "cn": "170",
+      "img": "https://cards.scryfall.io/normal/front/2/3/233f4a05-057b-48f4-8f56-8d4a060a40e4.jpg",
+      "replaces": "Roiling Regrowth"
+     },
+     {
+      "name": "Origin of Metalbending",
+      "set": "tla",
+      "cn": "187",
+      "img": "https://cards.scryfall.io/normal/front/2/5/25749f9a-260d-4bdc-bd28-429c12faa4a5.jpg",
+      "replaces": "Krosan Grip"
+     }
+    ]
+   },
+   {
+    "title": "Stand-ins until the real card turns up",
+    "cards": [
+     {
+      "name": "Malevolent Rumble",
+      "set": "mh3",
+      "cn": "161",
+      "img": "https://cards.scryfall.io/normal/front/a/1/a178cfe8-f9fa-4255-88d0-54a0bed079f5.jpg",
+      "until": "World Shaper"
+     },
+     {
+      "name": "Rapid Rescue",
+      "set": "msh",
+      "cn": "181",
+      "img": "https://cards.scryfall.io/normal/front/d/7/d739e636-681e-4423-84e3-91efd02b2c94.jpg",
+      "until": "Hedge Shredder"
+     },
+     {
+      "name": "Undercover Skrull",
+      "set": "msh",
+      "cn": "194",
+      "img": "https://cards.scryfall.io/normal/front/9/0/90b9a3c0-3fd6-403e-9d6c-201342fea0ad.jpg",
+      "until": "Lotus Cobra"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "future",
+  "title": "Take for future decks",
+  "groups": [
+   {
+    "title": "Mana",
+    "cards": [
+     {
+      "name": "Wose Pathfinder",
+      "set": "ltr",
+      "cn": "190",
+      "img": "https://cards.scryfall.io/normal/front/6/5/6589b339-9067-4e9b-bfdb-c49f8b3ef2d4.jpg",
+      "top": true
+     },
+     {
+      "name": "Generous Ent",
+      "set": "ltr",
+      "cn": "169",
+      "img": "https://cards.scryfall.io/normal/front/8/5/85d22d5d-3875-42ff-b51e-c6e21db201f5.jpg",
+      "top": true
+     },
+     {
+      "name": "Nightshade Dryad",
+      "set": "mh3",
+      "cn": "163",
+      "img": "https://cards.scryfall.io/normal/front/7/1/71f9252d-241f-45ea-9d80-663150963b59.jpg"
+     },
+     {
+      "name": "Guy in the Chair",
+      "set": "spm",
+      "cn": "102",
+      "img": "https://cards.scryfall.io/normal/front/6/5/65e97c06-55a6-4841-be0f-055c015df90a.jpg"
+     },
+     {
+      "name": "Wood Elves",
+      "set": "hob",
+      "cn": "142",
+      "img": "https://cards.scryfall.io/normal/front/2/4/2476e42b-b209-4207-8ed9-cb668f89b218.jpg",
+      "note": "Spare copy"
+     },
+     {
+      "name": "Cycle of Renewal",
+      "set": "tla",
+      "cn": "170",
+      "img": "https://cards.scryfall.io/normal/front/2/3/233f4a05-057b-48f4-8f56-8d4a060a40e4.jpg",
+      "note": "Second copy"
+     },
+     {
+      "name": "Karametra's Acolyte",
+      "set": "ths",
+      "cn": "160",
+      "img": "https://cards.scryfall.io/normal/front/3/7/374a1b7c-ce11-4734-aff2-b0bd00857fad.jpg",
+      "note": "For mono-green"
+     }
+    ]
+   },
+   {
+    "title": "Removal and protection",
+    "cards": [
+     {
+      "name": "Heritage Reclamation",
+      "set": "tdm",
+      "cn": "145",
+      "img": "https://cards.scryfall.io/normal/front/4/f/4f8fee37-a050-4329-8b10-46d150e7a95e.jpg",
+      "top": true,
+      "qty": 2
+     },
+     {
+      "name": "Snakeskin Veil",
+      "set": "otj",
+      "cn": "181",
+      "img": "https://cards.scryfall.io/normal/front/1/3/133fbdec-0d00-433f-9015-5eb091126e3a.jpg",
+      "top": true
+     },
+     {
+      "name": "Horrific Assault",
+      "set": "mh3",
+      "cn": "157",
+      "img": "https://cards.scryfall.io/normal/front/c/f/cfa6ed13-7bba-40c0-8e0e-4ffd3cea6241.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Getting cards back",
+    "cards": [
+     {
+      "name": "Skullwinder",
+      "set": "clb",
+      "cn": "256",
+      "img": "https://cards.scryfall.io/normal/front/9/4/94d406ed-bf60-4adc-9721-e64d1313f6b7.jpg",
+      "top": true
+     },
+     {
+      "name": "Revive the Shire",
+      "set": "ltr",
+      "cn": "185",
+      "img": "https://cards.scryfall.io/normal/front/4/6/46b7f493-1b57-4b07-8510-30703282f879.jpg"
+     },
+     {
+      "name": "Call Damage Control",
+      "set": "msh",
+      "cn": "162",
+      "img": "https://cards.scryfall.io/normal/front/d/e/de1ed886-c33b-4cfd-8442-944cec654a8b.jpg",
+      "note": "Second copy"
+     }
+    ]
+   },
+   {
+    "title": "Possible commanders",
+    "cards": [
+     {
+      "name": "Erinis, Gloom Stalker",
+      "set": "clb",
+      "cn": "515",
+      "img": "https://cards.scryfall.io/normal/front/0/7/07efa583-c8ef-4d02-a548-1b4186790470.jpg",
+      "note": "Second copy, lands deck"
+     },
+     {
+      "name": "Halsin, Emerald Archdruid",
+      "set": "clb",
+      "cn": "408",
+      "img": "https://cards.scryfall.io/normal/front/0/2/02cdc433-a41b-4f45-b40f-3618c399e196.jpg",
+      "note": "Token deck"
+     }
+    ]
+   },
+   {
+    "title": "Hobbits and Food",
+    "cards": [
+     {
+      "name": "Meriadoc Brandybuck",
+      "set": "ltr",
+      "cn": "177",
+      "img": "https://cards.scryfall.io/normal/front/8/8/885a3277-ef10-4dcf-ac63-eb8971cd627c.jpg"
+     },
+     {
+      "name": "Brandywine Farmer",
+      "set": "ltr",
+      "cn": "155",
+      "img": "https://cards.scryfall.io/normal/front/1/c/1c24b5fa-506d-4eaf-881b-bc282c74a16c.jpg"
+     },
+     {
+      "name": "Many Partings",
+      "set": "ltr",
+      "cn": "176",
+      "img": "https://cards.scryfall.io/normal/front/d/1/d179dbbe-9c79-4dbc-955a-5209a3e2745a.jpg"
+     }
+    ]
+   }
+  ]
+ }
+]

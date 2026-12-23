@@ -15,7 +15,7 @@ The Play tab runs your decks against an AI opponent with rules enforced (Command
 
 ## Wanted page
 
-`wanted.html` is a page to send to a friend: the commons and uncommons the In progress deck still needs, with pictures, by color and type. It works them out from `data/seed.json`, so it updates when a deck is republished.
+`wanted.html` is a page to send to a friend: the commons and uncommons the In progress deck still needs, with pictures, by color and type. It works them out from `data/seed.json`, so it updates when a deck is republished. The "Take" sections at the top are hand-picked cards listed in `data/picks.json`; set it to `[]` to hide them.
 
 ## Publishing decks
 
