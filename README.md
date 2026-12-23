@@ -13,6 +13,10 @@ The Play tab runs your decks against an AI opponent with rules enforced (Command
 - `game/SPEC.md` and `game/SPEC-NOTES.md` document the design. Tests: `node --test game/test/*.test.js`; AI-vs-AI simulation: `node game/test/sim.js --games 5`.
 - Add new `game/` files to the list in `sw.js` so they work offline.
 
+## Wanted page
+
+`wanted.html` is a page to send to a friend: the commons and uncommons the In progress deck still needs, with pictures, by color and type. It works them out from `data/seed.json`, so it updates when a deck is republished.
+
 ## Publishing decks
 
 Everything lives in this repo. Each published deck is a text file in `decks/` (the file name is the deck id): a few `key: value` lines (`name`, `format`, `commander`, `archetype`, `bracket`, `status`, `created`, `updated`), then the list, one card per line as `qty Name (set) number`, with optional `*F*` foil / `*E*` etched, `?` after the number for a guessed printing, and `// note` for what the card does in the deck. `# Section` lines start a section. `status` is `building` (In progress), `built` or `wishlist`.
