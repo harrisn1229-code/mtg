@@ -5,7 +5,7 @@ archetype: Deserts / landfall / play from the top of the library
 bracket: 3
 status: building
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-22
 
 # Commander
 1 Muad'Dib, Prophet Foretold (sld) 2918 *F* // See the top card any time; every land drop can mill a card, and once four card types sit in your graveyard you can play lands and cast spells straight off the top of your library.
@@ -14,7 +14,7 @@ updated: 2026-12-01
 1 Sol Ring (blc) 129 // Two colorless mana for one; gets the expensive Wurms and payoffs out early.
 1 Arcane Signet (ltc) 273 // Fixes all three colors on turn two; also an artifact type toward Muad'Dib's delirium.
 1 Cultivator's Caravan (sld) 2929 // Mana of any color, and crews into a 5/5 once the board is set; another artifact for delirium.
-1 Rampant Growth (trc) 468 // Two-mana land onto the battlefield: an early landfall trigger and a mill for Muad'Dib.
+1 Arboreal Grazer (tdc) 245 // Turn-one land drop from your hand: an early landfall and mill for Muad'Dib, and a 0/3 reach body that holds off fliers.
 1 Nature's Lore (trc) 467 // Fetches any Forest untapped (Stomping Ground, Breeding Pool, Ketria Triome) for an instant-speed landfall.
 1 Farseek (trc) 462 // Finds a Mountain or Island dual (shocks, Triome) to fix the blue and red.
 1 Three Visits (fic) 315 // Puts a Forest dual onto the battlefield at instant speed; landfall on the opponent's turn.
@@ -23,6 +23,7 @@ updated: 2026-12-01
 1 Map the Frontier (otj) 170 // Fetches two basics or Deserts — pull Hashep Oasis or Ramunap Ruins to turn on Desert payoffs.
 1 Sakura-Tribe Elder (tdc) 266 // Sacrifice to put a basic onto the battlefield: a landfall trigger plus a creature in the graveyard for delirium.
 1 Wood Elves (hob) 142 // Puts a Forest dual onto the battlefield untapped with a body attached.
+1 Coiling Oracle (blc) 250 // Puts the top card onto the battlefield if it's a land, or into your hand if not. Muad'Dib lets you see which it will be before you cast it.
 1 Lotus Cobra (blc) 229 // Every land drop adds a mana, so fetches and extra land plays turn into big turns.
 1 Roiling Regrowth (eoc) 105 // Sacrifice a spent Desert or fetch to fetch two basics: three land movements, two landfall triggers.
 
@@ -52,19 +53,18 @@ updated: 2026-12-01
 1 Tireless Provisioner (ltc) 262 // Each land makes a Food or Treasure — Treasure fixes colors and adds an artifact type for delirium.
 1 Scute Swarm (m3c) 245 // Landfall Insects that start copying themselves at six lands.
 1 Moraug, Fury of Akoum (eoc) 89 // Each land that enters in your main phase gives an extra combat with your creatures untapped.
+1 Mirkwood Pathmaker (hob) 129 // Three mana for a creature as big as your land count; draws with Garruk's Uprising and sizes up Return of the Wildspeaker.
 1 Sandstorm Salvager (big) 19 // Brings a 3/3 Golem, then {2}: +1/+1 counter and trample on every token — Plants, Beasts, Elementals, Wurms.
 
 # Desert Payoffs
 1 Sand Strangler (hou) 107 // With a Desert out or in the graveyard, enters dealing 3 damage to a creature.
 1 Outcaster Greenblade (otj) 172 // Finds a basic or Desert, and gets +1/+1 for every Desert you control.
 1 Colossal Rattlewurm (otj) 159 // Flash 6/5 trampler with a Desert out; from the graveyard it exiles itself to fetch a Desert.
-1 Ramunap Hydra (hou) 130 // Reach, vigilance, trample; grows with a Desert on the battlefield and another in the graveyard.
 1 Spinewoods Armadillo (otj) 182 // Discard early to fetch a basic or Desert and gain 3 life; late it's a 7/7 reach blocker with ward.
-1 Shefet Monitor (akh) 186 // Cycle it to put a basic or Desert onto the battlefield; a creature card in the graveyard either way.
 1 Hour of Promise (m3c) 232 // Two lands onto the battlefield; with three Deserts (easy with Dune Chanter) you also get two 2/2 Zombies.
 
 # Card Draw
-1 Harmonize (trc) 464 // Three cards for four mana.
+1 Compulsive Research (rvr) 38 // Three cards for three mana; discard a land and you can replay it with Ramunap Excavator, or bring it back with Splendid Reclamation.
 1 Return of the Wildspeaker (ecc) 115 // Draw cards equal to your biggest non-Human's power, or give non-Humans +3/+3 for a lethal swing.
 1 Garruk's Uprising (ecc) 109 // Trample for the team and a card whenever a 4-power-or-bigger creature enters (Elementals, Beasts, Wurms).
 
@@ -86,7 +86,7 @@ updated: 2026-12-01
 1 Counterspell (tmp) 57 // Hard counter for anything that would stop the engine.
 1 Arcane Denial (soc) 187 // Two-mana counter for any spell.
 1 Swan Song (ltc) 197 // One-mana answer to removal, wipes or combat tricks.
-1 Mystic Snake (a25) 208 // Flash counterspell that leaves a body behind.
+1 Sinister Sabotage (rvr) 61 // Counters any spell, then surveils: bin a land or a dead top card so Muad'Dib keeps you playing off the library.
 
 # Finishers
 1 Shai-Hulud (sld) 2920 // Indestructible 12/12 trampler; on entering it wipes every artifact and enchantment and fetches you a land for each player hit.
@@ -118,7 +118,7 @@ updated: 2026-12-01
 1 Stomping Ground (eoe) 258 // Red/green shock land; Forest and Mountain types for fetching.
 1 Breeding Pool (eoe) 251 // Green/blue shock land; Forest and Island types for fetching.
 1 Steam Vents (rvr) 288 // Blue/red shock land; Island and Mountain types for fetching.
-1 Evolving Wilds (inr) 278 // Two landfall triggers and a land in the graveyard.
+1 Evolving Wilds (ltc) 306 // Two landfall triggers and a land in the graveyard.
 1 Terramorphic Expanse (trc) 571 // Two landfall triggers and a land in the graveyard.
 1 Fabled Passage (trc) 529 // Two landfall triggers and a land in the graveyard.
 1 Prismatic Vista (mh1) 244 // Untapped fetch for any basic: two landfall triggers.

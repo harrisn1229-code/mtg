@@ -535,3 +535,72 @@ test("AI: picks the cheaper legal equip for Blackblade Reforged, on its best cre
   assert.equal(one(g, "Blackblade Reforged").attachedTo, one(g, "Muad'Dib, Prophet Foretold").id);
   healthy(g);
 });
+
+// ------------------------------------------------------------------ swaps from the collection (2026-12-22)
+test("Arboreal Grazer: may put a land from hand onto the battlefield tapped, without using the land drop; Muad'Dib mills for it", () => {
+  const g = setup({ p0: { hand: ["Arboreal Grazer", "Forest", "Sol Ring"], battlefield: ["Muad'Dib, Prophet Foretold"] } });
+  toMain(g);
+  mana(g, 0, "{G}");
+  act(g, "Cast Arboreal Grazer");
+  resolveUntilAsk(g);
+  assert.deepEqual(g.request.options.map((o) => o.label), ["Forest"], "only land cards are offered");
+  choose(g, "Forest");
+  settle(g);
+  assert.equal(one(g, "Forest", "battlefield", 0).tapped, true);
+  assert.equal(g.state.players[0].landsPlayed, 0);
+  assert.equal(g.state.players[0].graveyard.length, 1, "landfall milled a card");
+  healthy(g);
+});
+
+test("Arboreal Grazer: choosing none keeps the land in hand", () => {
+  const g = setup({ p0: { hand: ["Arboreal Grazer", "Forest"] } });
+  toMain(g);
+  mana(g, 0, "{G}");
+  act(g, "Cast Arboreal Grazer");
+  resolveUntilAsk(g);
+  chooseNone(g);
+  settle(g);
+  assert.equal(byName(g, "Forest", "hand", 0).length, 1);
+  healthy(g);
+});
+
+test("Coiling Oracle: a land on top enters the battlefield, anything else goes to hand", () => {
+  for (const [top, zone] of [["Forest", "battlefield"], ["Lightning Bolt", "hand"]]) {
+    const g = setup({ p0: { hand: ["Coiling Oracle"] } });
+    toMain(g);
+    place(g, 0, "library", top);
+    const id = g.state.players[0].library.at(-1);
+    assert.equal(g.obj(id).c.name, top, "set up on top");
+    mana(g, 0, "{G}{U}");
+    act(g, "Cast Coiling Oracle");
+    settle(g);
+    assert.equal(byName(g, top, zone, 0).length, 1, `${top} -> ${zone}`);
+    healthy(g);
+  }
+});
+
+test("Compulsive Research: draw three, then discard one land or any two cards", () => {
+  for (const land of [true, false]) {
+    const g = setup({ p0: { hand: ["Compulsive Research", "Forest", "Sol Ring", "Lightning Bolt"] } });
+    toMain(g);
+    mana(g, 0, "{2}{U}");
+    act(g, "Cast Compulsive Research");
+    choose(g, g.state.players[0].name);
+    const before = g.state.players[0].hand.length;
+    resolveUntilAsk(g);
+    confirm(g, land);
+    if (land) choose(g, "Forest"); else choose(g, "Sol Ring", "Lightning Bolt");
+    settle(g);
+    assert.equal(g.state.players[0].hand.length, before + 3 - (land ? 1 : 2));
+    assert.equal(byName(g, "Forest", "graveyard", 0).length, land ? 1 : 0);
+    healthy(g);
+  }
+});
+
+test("Mirkwood Pathmaker: as big as your land count", () => {
+  const g = setup({ p0: { battlefield: ["Mirkwood Pathmaker", "Forest", "Forest", "Forest"] } });
+  toMain(g);
+  const o = one(g, "Mirkwood Pathmaker");
+  assert.deepEqual([o.c.power, o.c.toughness], [3, 3]);
+  healthy(g);
+});

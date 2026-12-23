@@ -25,3 +25,9 @@ implementation is an equivalent rather than a literal transcription, and what th
 - **Quicksilver Amulet** — "you may" is a choose of 0..1 creature cards; it enters through the normal `moveTo$` (as-enters choices are asked).
 - **Voracious Fell Beast** (lib-ov/m3.js, not this deck's own override) — the parsed ability was left next to the scripted one, so the opponent sacrificed twice
   and a `manual` "Create a Food token..." event fired; the `fix()` helper now takes `dropAbility` to remove the parsed ability.
+
+Swapped in from the collection on 2026-12-22:
+
+- **Compulsive Research** — "discards two cards unless they discard a land card" is a yes/no question (only asked with a land in hand), then the pick. The AI always takes the
+  one-land option.
+- **Coiling Oracle**, **Arboreal Grazer** — literal; the Grazer's "you may" is a choose of 0..1 land cards.

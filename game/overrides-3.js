@@ -242,4 +242,56 @@ export default {
       }) });
     },
   },
+
+  // ------------------------------------------------------------------------------------------------ swaps from the collection (2026-12-22)
+  // "Then that player discards two cards unless they discard a land card." The player first says whether they discard a land, then picks it.
+  "Compulsive Research": {
+    patch(def) {
+      return out(def, { spell: { ...(def.spell || {}), targets: [{ what: "player" }], effects: [
+        { op: "draw", who: T(0), amount: 3 },
+        { op: "discardTwoOrLand", run: function* (g, ctx) {
+          const t = (ctx.targets[0] || [])[0];
+          if (typeof t !== "string" || !/^P\d+$/.test(t)) return;
+          const p = +t.slice(1), pl = g.state.players[p];
+          const hand = () => pl.hand.map((id) => g.obj(id)).filter(Boolean);
+          const src = ctx.source?.id;
+          const lands = hand().filter((o) => o.def.types.includes("land"));
+          if (lands.length && (yield* g.confirm$(p, "Compulsive Research — discard a land card instead of two cards?", src, { kind: "may", effects: [] }))) {
+            const [l] = yield* g.chooseObjects$(p, lands, { prompt: "Compulsive Research — discard a land card", min: 1, max: 1, reason: "discard", source: src });
+            if (l) { g.discardCard(l); return; }
+          }
+          const left = hand(), n = Math.min(2, left.length);
+          if (n) for (const o of yield* g.chooseObjects$(p, left, { prompt: "Compulsive Research — discard two cards", min: n, max: n, reason: "discard", source: src })) g.discardCard(o);
+        } },
+      ] } });
+    },
+  },
+
+  "Coiling Oracle": {
+    patch(def) {
+      return out(def, { abilities: plus(def, {
+        kind: "triggered", on: { event: "enters", who: "self" }, text: "When this creature enters, reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put that card into your hand.",
+        effects: [{ op: "oracleReveal", aiValue: 6, run: function* (g, ctx) {
+          const top = H.topCard(g, ctx.you);
+          if (!top) return;
+          g.emit({ t: "reveal", objs: [top.id], player: ctx.you, text: `${g.state.players[ctx.you].name} reveals ${top.c.name}` });
+          yield* g.moveTo$(top, top.def.types.includes("land") ? "battlefield" : "hand", { controller: ctx.you });
+        } }],
+      }) });
+    },
+  },
+
+  "Arboreal Grazer": {
+    patch(def) {
+      return out(def, { abilities: plus(def, {
+        kind: "triggered", on: { event: "enters", who: "self" }, text: "When this creature enters, you may put a land card from your hand onto the battlefield tapped.",
+        effects: [{ op: "grazerLand", aiValue: (ai) => (ai.hand().some((o) => o.def.types.includes("land")) ? 6 : 0), run: function* (g, ctx) {
+          const lands = g.state.players[ctx.you].hand.map((id) => g.obj(id)).filter((o) => o && o.def.types.includes("land"));
+          if (!lands.length) return;
+          const [l] = yield* g.chooseObjects$(ctx.you, lands, { prompt: "Put a land card from your hand onto the battlefield tapped (or none)", min: 0, max: 1, reason: "return", source: ctx.source?.id });
+          if (l) yield* g.moveTo$(l, "battlefield", { controller: ctx.you, tapped: true });
+        } }],
+      }) });
+    },
+  },
 };

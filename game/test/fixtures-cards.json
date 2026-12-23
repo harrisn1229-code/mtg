@@ -506,5 +506,4296 @@
    "usd_etched": null
   },
   "pt": "5/5"
+ },
+ "a25:208": {
+  "id": "2d4bacd1-b602-4bcc-9aea-1229949a7d20",
+  "oracle_id": "name:mystic snake",
+  "name": "Mystic Snake",
+  "set": "a25",
+  "set_name": "Masters 25",
+  "cn": "208",
+  "rarity": "rare",
+  "released": "",
+  "mana_cost": "{1}{G}{U}{U}",
+  "cmc": 4,
+  "type_line": "Creature — Snake",
+  "oracle_text": "Flash\nWhen this creature enters, counter target spell.",
+  "colors": [
+   "G",
+   "U"
+  ],
+  "color_identity": [
+   "G",
+   "U"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/2/d/2d4bacd1-b602-4bcc-9aea-1229949a7d20.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": null,
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "2/2"
+ },
+ "akh:186": {
+  "id": "2688ef62-875a-4735-9a63-6f3152d10d61",
+  "oracle_id": "name:shefet monitor",
+  "name": "Shefet Monitor",
+  "set": "akh",
+  "set_name": "Amonkhet",
+  "cn": "186",
+  "rarity": "uncommon",
+  "released": "",
+  "mana_cost": "{5}{G}",
+  "cmc": 6,
+  "type_line": "Creature — Lizard",
+  "oracle_text": "Cycling {3}{G} ({3}{G}, Discard this card: Draw a card.)\nWhen you cycle this card, you may search your library for a basic land card or a Desert card, put it onto the battlefield, then shuffle. (Do this before you draw.)",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/2/6/2688ef62-875a-4735-9a63-6f3152d10d61.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": null,
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "6/5"
+ },
+ "hou:130": {
+  "id": "953f3722-2126-4eb3-a3d8-cff4b0703a9c",
+  "oracle_id": "name:ramunap hydra",
+  "name": "Ramunap Hydra",
+  "set": "hou",
+  "set_name": "Hour of Devastation",
+  "cn": "130",
+  "rarity": "rare",
+  "released": "",
+  "mana_cost": "{3}{G}",
+  "cmc": 4,
+  "type_line": "Creature — Snake Hydra",
+  "oracle_text": "Reach, vigilance, trample\nThis creature gets +1/+1 as long as you control a Desert.\nThis creature gets +1/+1 as long as there is a Desert card in your graveyard.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/5/953f3722-2126-4eb3-a3d8-cff4b0703a9c.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": null,
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "3/3"
+ },
+ "trc:464": {
+  "id": "4e9c9e24-7f41-402c-b346-e553cee90c58",
+  "oracle_id": "7eff84f1-f772-497a-b350-bbc93d0230f7",
+  "name": "Harmonize",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "464",
+  "rarity": "uncommon",
+  "released": "2026-11-13",
+  "mana_cost": "{2}{G}{G}",
+  "cmc": 4,
+  "type_line": "Sorcery",
+  "oracle_text": "Draw three cards.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/e/4e9c9e24-7f41-402c-b346-e553cee90c58.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": null,
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:468": {
+  "id": "099c081d-06ae-4ca5-ab3b-f70d01509258",
+  "oracle_id": "8539f295-5d58-4436-a73a-b9277c4c7795",
+  "name": "Rampant Growth",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "468",
+  "rarity": "common",
+  "released": "2026-11-13",
+  "mana_cost": "{1}{G}",
+  "cmc": 2,
+  "type_line": "Sorcery",
+  "oracle_text": "Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/0/9/099c081d-06ae-4ca5-ab3b-f70d01509258.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.32",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "iko:275": {
+  "id": "9a0639a0-c898-4a07-975c-a02bdd53175b",
+  "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+  "name": "Zilortha, Strength Incarnate",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "cn": "275",
+  "rarity": "mythic",
+  "released": "2020-04-24",
+  "mana_cost": "{3}{R}{G}",
+  "cmc": 5,
+  "type_line": "Legendary Creature — Dinosaur",
+  "oracle_text": "Trample\nLethal damage dealt to creatures you control is determined by their power rather than their toughness.",
+  "colors": [
+   "G",
+   "R"
+  ],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/a/9a0639a0-c898-4a07-975c-a02bdd53175b.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "20.24",
+   "usd_foil": "20.30",
+   "usd_etched": null
+  },
+  "pt": "7/3",
+  "flavor_name": "Godzilla, King of the Monsters"
+ },
+ "iko:374": {
+  "id": "96e93bf3-94e8-408c-94ba-e83796077548",
+  "oracle_id": "56ba78c1-d1eb-4cc1-b70d-98c35d2972ba",
+  "name": "Everquill Phoenix",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "cn": "374",
+  "rarity": "rare",
+  "released": "2020-04-24",
+  "mana_cost": "{2}{R}{R}",
+  "cmc": 4,
+  "type_line": "Creature — Phoenix",
+  "oracle_text": "Mutate {3}{R} (If you cast this spell for its mutate cost, put it over or under target non-Human creature you own. They mutate into the creature on top plus all abilities from under it.)\nFlying\nWhenever this creature mutates, create a red artifact token named Feather with \"{1}, Sacrifice this token: Return target Phoenix card from your graveyard to the battlefield tapped.\"",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/6/96e93bf3-94e8-408c-94ba-e83796077548.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "6.29",
+   "usd_foil": "6.93",
+   "usd_etched": null
+  },
+  "pt": "4/4",
+  "flavor_name": "Destoroyah, Perfect Lifeform"
+ },
+ "iko:376": {
+  "id": "c811c0d4-e2fc-45eb-8a76-b89c38a95536",
+  "oracle_id": "3dfb0c0a-b68f-43b9-8475-28d0192fc4ed",
+  "name": "Gemrazer",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "cn": "376",
+  "rarity": "rare",
+  "released": "2020-04-24",
+  "mana_cost": "{3}{G}",
+  "cmc": 4,
+  "type_line": "Creature — Beast",
+  "oracle_text": "Mutate {1}{G}{G} (If you cast this spell for its mutate cost, put it over or under target non-Human creature you own. They mutate into the creature on top plus all abilities from under it.)\nReach, trample\nWhenever this creature mutates, destroy target artifact or enchantment an opponent controls.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/8/c811c0d4-e2fc-45eb-8a76-b89c38a95536.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "5.39",
+   "usd_foil": "6.80",
+   "usd_etched": null
+  },
+  "pt": "4/4",
+  "flavor_name": "Anguirus, Armored Killer"
+ },
+ "iko:377": {
+  "id": "b4817b86-d55a-4334-82ee-603f8c4b3e93",
+  "oracle_id": "8656a32b-eb95-402b-9daf-0b6d876b4b13",
+  "name": "Titanoth Rex",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "cn": "377",
+  "rarity": "uncommon",
+  "released": "2020-04-24",
+  "mana_cost": "{7}{G}{G}",
+  "cmc": 9,
+  "type_line": "Creature — Dinosaur Beast",
+  "oracle_text": "Trample\nCycling {1}{G} ({1}{G}, Discard this card: Draw a card.)\nWhen you cycle this card, put a trample counter on target creature you control.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/4/b4817b86-d55a-4334-82ee-603f8c4b3e93.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "11.93",
+   "usd_foil": "13.56",
+   "usd_etched": null
+  },
+  "pt": "11/11",
+  "flavor_name": "Godzilla, Primeval Champion"
+ },
+ "iko:375": {
+  "id": "8bb6b4c7-4f18-4bea-b927-916c7bb987ee",
+  "oracle_id": "6c0e22f2-f0f3-43e6-87c5-c543032112d8",
+  "name": "Yidaro, Wandering Monster",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "cn": "375",
+  "rarity": "rare",
+  "released": "2020-04-24",
+  "mana_cost": "{5}{R}{R}",
+  "cmc": 7,
+  "type_line": "Legendary Creature — Dinosaur Turtle",
+  "oracle_text": "Trample, haste\nCycling {1}{R}\nWhen you cycle this card, shuffle it into your library from your graveyard. If you've cycled a card named Yidaro, Wandering Monster four or more times this game, put it onto the battlefield from your graveyard instead. (Do this before you draw.)",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/b/8bb6b4c7-4f18-4bea-b927-916c7bb987ee.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "25.49",
+   "usd_foil": "33.82",
+   "usd_etched": null
+  },
+  "pt": "8/8",
+  "flavor_name": "Godzilla, Doom Inevitable"
+ },
+ "fdn:754": {
+  "id": "670a36cc-34e1-4d11-808e-1b6bc88eb5d8",
+  "oracle_id": "93cf50cf-0ecc-4d3e-abea-778c1ebacec4",
+  "name": "Massacre Wurm",
+  "set": "fdn",
+  "set_name": "Foundations",
+  "cn": "754",
+  "rarity": "mythic",
+  "released": "2026-04-24",
+  "mana_cost": "{3}{B}{B}{B}",
+  "cmc": 6,
+  "type_line": "Creature — Phyrexian Wurm",
+  "oracle_text": "When this creature enters, creatures your opponents control get -2/-2 until end of turn.\nWhenever a creature an opponent controls dies, that player loses 2 life.",
+  "colors": [
+   "B"
+  ],
+  "color_identity": [
+   "B"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/7/670a36cc-34e1-4d11-808e-1b6bc88eb5d8.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "2.78",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "6/5"
+ },
+ "dsc:146": {
+  "id": "59957c45-4672-4650-80b1-70e4a60b429e",
+  "oracle_id": "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+  "name": "Massacre Girl",
+  "set": "dsc",
+  "set_name": "Duskmourn: House of Horror Commander",
+  "cn": "146",
+  "rarity": "rare",
+  "released": "2024-09-27",
+  "mana_cost": "{3}{B}{B}",
+  "cmc": 5,
+  "type_line": "Legendary Creature — Human Assassin",
+  "oracle_text": "Menace\nWhen Massacre Girl enters, each other creature gets -1/-1 until end of turn. Whenever a creature dies this turn, each creature other than Massacre Girl gets -1/-1 until end of turn.",
+  "colors": [
+   "B"
+  ],
+  "color_identity": [
+   "B"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/5/9/59957c45-4672-4650-80b1-70e4a60b429e.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.50",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/4"
+ },
+ "clb:781": {
+  "id": "b5b71cd2-de35-451f-b16e-2e3936169407",
+  "oracle_id": "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+  "name": "Bonecrusher Giant // Stomp",
+  "set": "clb",
+  "set_name": "Commander Legends: Battle for Baldur's Gate",
+  "cn": "781",
+  "rarity": "rare",
+  "released": "2022-06-10",
+  "mana_cost": "{2}{R} // {1}{R}",
+  "cmc": 3,
+  "type_line": "Creature — Giant // Instant — Adventure",
+  "oracle_text": "",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/5/b5b71cd2-de35-451f-b16e-2e3936169407.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.37",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/3",
+  "faces": [
+   {
+    "name": "Bonecrusher Giant",
+    "mana_cost": "{2}{R}",
+    "type_line": "Creature — Giant",
+    "oracle_text": "Whenever this creature becomes the target of a spell, this creature deals 2 damage to that spell's controller.",
+    "pt": "4/3"
+   },
+   {
+    "name": "Stomp",
+    "mana_cost": "{1}{R}",
+    "type_line": "Instant — Adventure",
+    "oracle_text": "Damage can't be prevented this turn. Stomp deals 2 damage to any target."
+   }
+  ]
+ },
+ "m21:179": {
+  "id": "d51269cf-a333-4a64-94cd-245798d840d2",
+  "oracle_id": "397b9dcf-690a-4a58-8637-bb9baab7cc2f",
+  "name": "Elder Gargaroth",
+  "set": "m21",
+  "set_name": "Core Set 2021",
+  "cn": "179",
+  "rarity": "mythic",
+  "released": "2020-07-03",
+  "mana_cost": "{3}{G}{G}",
+  "cmc": 5,
+  "type_line": "Creature — Beast",
+  "oracle_text": "Reach, vigilance, trample\nWhenever this creature attacks or blocks, choose one —\n• Create a 3/3 green Beast creature token.\n• You gain 3 life.\n• Draw a card.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/d/5/d51269cf-a333-4a64-94cd-245798d840d2.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "2.50",
+   "usd_foil": "5.88",
+   "usd_etched": null
+  },
+  "pt": "6/6"
+ },
+ "hoc:205": {
+  "id": "08b9a296-3b76-4f8f-9d71-7c9af92bb3b4",
+  "oracle_id": "3f3b2c10-21f8-4e13-be83-4ef3fa36e123",
+  "name": "Elvish Mystic",
+  "set": "hoc",
+  "set_name": "The Hobbit Eternal",
+  "cn": "205",
+  "rarity": "common",
+  "released": "2026-08-14",
+  "mana_cost": "{G}",
+  "cmc": 1,
+  "type_line": "Creature — Elf Druid",
+  "oracle_text": "{T}: Add {G}.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/0/8/08b9a296-3b76-4f8f-9d71-7c9af92bb3b4.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "5.30",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "1/1"
+ },
+ "fdn:194": {
+  "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a",
+  "oracle_id": "078def07-ae5d-4591-8db6-d156834aab97",
+  "name": "Etali, Primal Storm",
+  "set": "fdn",
+  "set_name": "Foundations",
+  "cn": "194",
+  "rarity": "rare",
+  "released": "2024-11-15",
+  "mana_cost": "{4}{R}{R}",
+  "cmc": 6,
+  "type_line": "Legendary Creature — Elder Dinosaur",
+  "oracle_text": "Whenever Etali attacks, exile the top card of each player's library, then you may cast any number of spells from among those cards without paying their mana costs.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/6/b6af9894-95b5-4c8e-902f-a9ba70f02e4a.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.61",
+   "usd_foil": "0.79",
+   "usd_etched": null
+  },
+  "pt": "6/6"
+ },
+ "dmr:120": {
+  "id": "1b3a5139-3341-409e-be33-184897c7398e",
+  "oracle_id": "b215196a-3716-451f-bdbd-d16c05ace5b4",
+  "name": "Flametongue Kavu",
+  "set": "dmr",
+  "set_name": "Dominaria Remastered",
+  "cn": "120",
+  "rarity": "uncommon",
+  "released": "2023-01-13",
+  "mana_cost": "{3}{R}",
+  "cmc": 4,
+  "type_line": "Creature — Kavu",
+  "oracle_text": "When this creature enters, it deals 4 damage to target creature.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/1/b/1b3a5139-3341-409e-be33-184897c7398e.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.26",
+   "usd_foil": "0.20",
+   "usd_etched": null
+  },
+  "pt": "4/2"
+ },
+ "j25:660": {
+  "id": "8054d748-c0e0-4715-9d1e-2cdfd4cf56e5",
+  "oracle_id": "13279222-422d-4447-9451-2463b0c714c6",
+  "name": "Garruk's Packleader",
+  "set": "j25",
+  "set_name": "Foundations Jumpstart",
+  "cn": "660",
+  "rarity": "uncommon",
+  "released": "2024-11-15",
+  "mana_cost": "{4}{G}",
+  "cmc": 5,
+  "type_line": "Creature — Beast",
+  "oracle_text": "Whenever another creature you control with power 3 or greater enters, you may draw a card.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/0/8054d748-c0e0-4715-9d1e-2cdfd4cf56e5.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.25",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/4"
+ },
+ "fdn:222": {
+  "id": "6a9c39e4-a8cf-42dd-8d0e-45634b335546",
+  "oracle_id": "b0b6be0c-41cf-4757-9f0e-87227b6ba6b3",
+  "name": "Ghalta, Primal Hunger",
+  "set": "fdn",
+  "set_name": "Foundations",
+  "cn": "222",
+  "rarity": "rare",
+  "released": "2024-11-15",
+  "mana_cost": "{10}{G}{G}",
+  "cmc": 12,
+  "type_line": "Legendary Creature — Elder Dinosaur",
+  "oracle_text": "This spell costs {X} less to cast, where X is the total power of creatures you control.\nTrample (This creature can deal excess combat damage to the player or planeswalker it's attacking.)",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/a/6a9c39e4-a8cf-42dd-8d0e-45634b335546.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "1.03",
+   "usd_foil": "1.21",
+   "usd_etched": null
+  },
+  "pt": "12/12"
+ },
+ "m19:185": {
+  "id": "c1db84d8-d426-4c0d-b44e-5be7b0f5f5bf",
+  "oracle_id": "e666bae7-dd51-4921-8b89-7e8d423caba0",
+  "name": "Gigantosaurus",
+  "set": "m19",
+  "set_name": "Core Set 2019",
+  "cn": "185",
+  "rarity": "rare",
+  "released": "2018-07-13",
+  "mana_cost": "{G}{G}{G}{G}{G}",
+  "cmc": 5,
+  "type_line": "Creature — Dinosaur",
+  "oracle_text": "",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/1/c1db84d8-d426-4c0d-b44e-5be7b0f5f5bf.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "2.95",
+   "usd_foil": "3.22",
+   "usd_etched": null
+  },
+  "pt": "10/10"
+ },
+ "cmm:293": {
+  "id": "ee47f23a-3ba9-4615-b170-c89d8ab99d78",
+  "oracle_id": "befb211f-37ca-4083-98d4-9ff1f28be3f2",
+  "name": "Goreclaw, Terror of Qal Sisma",
+  "set": "cmm",
+  "set_name": "Commander Masters",
+  "cn": "293",
+  "rarity": "uncommon",
+  "released": "2023-08-04",
+  "mana_cost": "{3}{G}",
+  "cmc": 4,
+  "type_line": "Legendary Creature — Bear",
+  "oracle_text": "Creature spells you cast with power 4 or greater cost {2} less to cast.\nWhenever Goreclaw attacks, each creature you control with power 4 or greater gets +1/+1 and gains trample until end of turn.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/e/e/ee47f23a-3ba9-4615-b170-c89d8ab99d78.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "2.31",
+   "usd_foil": "3.23",
+   "usd_etched": null
+  },
+  "pt": "4/3"
+ },
+ "lci:191": {
+  "id": "45f763af-5a6a-404c-8e8c-4dbed71277bc",
+  "oracle_id": "9f2e7533-cfc1-4dd8-a9b8-09cdc712ef2f",
+  "name": "Hulking Raptor",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "cn": "191",
+  "rarity": "rare",
+  "released": "2023-11-17",
+  "mana_cost": "{2}{G}{G}",
+  "cmc": 4,
+  "type_line": "Creature — Dinosaur",
+  "oracle_text": "Ward {2}\nAt the beginning of your first main phase, add {G}{G}.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/5/45f763af-5a6a-404c-8e8c-4dbed71277bc.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "2.11",
+   "usd_foil": "3.29",
+   "usd_etched": null
+  },
+  "pt": "5/3"
+ },
+ "cmm:297": {
+  "id": "3db65137-c9d6-4352-b7a0-f3968b167233",
+  "oracle_id": "5f2be3c2-060a-43e1-b63b-9cd3c78ffcb0",
+  "name": "Ilysian Caryatid",
+  "set": "cmm",
+  "set_name": "Commander Masters",
+  "cn": "297",
+  "rarity": "common",
+  "released": "2023-08-04",
+  "mana_cost": "{1}{G}",
+  "cmc": 2,
+  "type_line": "Creature — Plant",
+  "oracle_text": "{T}: Add one mana of any color. If you control a creature with power 4 or greater, add two mana of any one color instead.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/d/3db65137-c9d6-4352-b7a0-f3968b167233.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.27",
+   "usd_foil": "0.35",
+   "usd_etched": null
+  },
+  "pt": "1/1"
+ },
+ "hoc:198": {
+  "id": "f839aadb-084e-4ddc-ba62-d654a695cc6b",
+  "oracle_id": "0ce47c8b-1e1f-463f-94f0-35ca00be89e6",
+  "name": "Inferno Titan",
+  "set": "hoc",
+  "set_name": "The Hobbit Eternal",
+  "cn": "198",
+  "rarity": "mythic",
+  "released": "2026-08-14",
+  "mana_cost": "{4}{R}{R}",
+  "cmc": 6,
+  "type_line": "Creature — Giant",
+  "oracle_text": "{R}: This creature gets +1/+0 until end of turn.\nWhenever this creature enters or attacks, it deals 3 damage divided as you choose among one, two, or three targets.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/f/8/f839aadb-084e-4ddc-ba62-d654a695cc6b.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "8.56",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "6/6"
+ },
+ "iko:162": {
+  "id": "3c35ca79-eb72-427a-a8ed-404b2214389a",
+  "oracle_id": "8b21062e-97b0-4967-96df-30e8309f4fba",
+  "name": "Kogla, the Titan Ape",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "cn": "162",
+  "rarity": "rare",
+  "released": "2020-04-24",
+  "mana_cost": "{3}{G}{G}{G}",
+  "cmc": 6,
+  "type_line": "Legendary Creature — Ape",
+  "oracle_text": "When Kogla enters, it fights up to one target creature you don't control.\nWhenever Kogla attacks, destroy target artifact or enchantment defending player controls.\n{1}{G}: Return target Human you control to its owner's hand. Kogla gains indestructible until end of turn.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/c/3c35ca79-eb72-427a-a8ed-404b2214389a.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "3.51",
+   "usd_foil": "2.97",
+   "usd_etched": null
+  },
+  "pt": "7/6"
+ },
+ "fdn:227": {
+  "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd",
+  "oracle_id": "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+  "name": "Llanowar Elves",
+  "set": "fdn",
+  "set_name": "Foundations",
+  "cn": "227",
+  "rarity": "common",
+  "released": "2024-11-15",
+  "mana_cost": "{G}",
+  "cmc": 1,
+  "type_line": "Creature — Elf Druid",
+  "oracle_text": "{T}: Add {G}.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/a/6a0b230b-d391-4998-a3f7-7b158a0ec2cd.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.36",
+   "usd_foil": "0.73",
+   "usd_etched": null
+  },
+  "pt": "1/1"
+ },
+ "lcc:281": {
+  "id": "d39e00aa-9af9-4e53-8540-3fb56009c9b4",
+  "oracle_id": "178a79e2-64fd-4777-95fe-98b7834a642a",
+  "name": "Quartzwood Crasher",
+  "set": "lcc",
+  "set_name": "The Lost Caverns of Ixalan Commander",
+  "cn": "281",
+  "rarity": "rare",
+  "released": "2023-11-17",
+  "mana_cost": "{2}{R}{R}{G}",
+  "cmc": 5,
+  "type_line": "Creature — Dinosaur Beast",
+  "oracle_text": "Trample\nWhenever one or more creatures you control with trample deal combat damage to a player, create an X/X green Dinosaur Beast creature token with trample, where X is the amount of damage those creatures dealt to that player.",
+  "colors": [
+   "G",
+   "R"
+  ],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/d/3/d39e00aa-9af9-4e53-8540-3fb56009c9b4.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "1.75",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "6/6"
+ },
+ "lcc:249": {
+  "id": "7d4f04bc-30ee-4948-9905-774f532ac811",
+  "oracle_id": "2a86b70b-34ca-45df-8aa1-c3fb2da72dc3",
+  "name": "Ranging Raptors",
+  "set": "lcc",
+  "set_name": "The Lost Caverns of Ixalan Commander",
+  "cn": "249",
+  "rarity": "uncommon",
+  "released": "2023-11-17",
+  "mana_cost": "{2}{G}",
+  "cmc": 3,
+  "type_line": "Creature — Dinosaur",
+  "oracle_text": "Enrage — Whenever this creature is dealt damage, you may search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/d/7d4f04bc-30ee-4948-9905-774f532ac811.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.61",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "2/3"
+ },
+ "lcc:286": {
+  "id": "2a3c6780-8ac2-489c-a347-19dbe977df43",
+  "oracle_id": "0673f4e0-66ff-458c-b4ba-eb067e560cce",
+  "name": "Regisaur Alpha",
+  "set": "lcc",
+  "set_name": "The Lost Caverns of Ixalan Commander",
+  "cn": "286",
+  "rarity": "rare",
+  "released": "2023-11-17",
+  "mana_cost": "{3}{R}{G}",
+  "cmc": 5,
+  "type_line": "Creature — Dinosaur",
+  "oracle_text": "Other Dinosaurs you control have haste.\nWhen this creature enters, create a 3/3 green Dinosaur creature token with trample.",
+  "colors": [
+   "G",
+   "R"
+  ],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/2/a/2a3c6780-8ac2-489c-a347-19dbe977df43.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "2.08",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/4"
+ },
+ "lcc:253": {
+  "id": "ec01de20-8f78-47dd-8735-5e3981013708",
+  "oracle_id": "80bb9ce4-1f3c-42ca-b75f-9a6b2f42073b",
+  "name": "Ripjaw Raptor",
+  "set": "lcc",
+  "set_name": "The Lost Caverns of Ixalan Commander",
+  "cn": "253",
+  "rarity": "rare",
+  "released": "2023-11-17",
+  "mana_cost": "{2}{G}{G}",
+  "cmc": 4,
+  "type_line": "Creature — Dinosaur",
+  "oracle_text": "Enrage — Whenever this creature is dealt damage, draw a card.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/e/c/ec01de20-8f78-47dd-8735-5e3981013708.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "2.03",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/5"
+ },
+ "lcc:88": {
+  "id": "49243e92-93e3-4090-b4f7-86fa4ca2fef5",
+  "oracle_id": "1ba92b64-d821-4c24-aed6-fc90d0c63c10",
+  "name": "Wrathful Raptors",
+  "set": "lcc",
+  "set_name": "The Lost Caverns of Ixalan Commander",
+  "cn": "88",
+  "rarity": "rare",
+  "released": "2023-11-17",
+  "mana_cost": "{4}{R}",
+  "cmc": 5,
+  "type_line": "Creature — Dinosaur",
+  "oracle_text": "Trample\nWhenever a Dinosaur you control is dealt damage, it deals that much damage to any target that isn't a Dinosaur.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/9/49243e92-93e3-4090-b4f7-86fa4ca2fef5.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "6.97",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "5/5"
+ },
+ "2x2:102": {
+  "id": "f92088c2-74c2-4e63-8a54-83d39f9d6ad6",
+  "oracle_id": "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+  "name": "Anger of the Gods",
+  "set": "2x2",
+  "set_name": "Double Masters 2022",
+  "cn": "102",
+  "rarity": "rare",
+  "released": "2022-07-08",
+  "mana_cost": "{1}{R}{R}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "Anger of the Gods deals 3 damage to each creature. If a creature dealt damage this way would die this turn, exile it instead.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/f/9/f92088c2-74c2-4e63-8a54-83d39f9d6ad6.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.40",
+   "usd_foil": "0.55",
+   "usd_etched": null
+  }
+ },
+ "lcc:220": {
+  "id": "960f45a3-f9cf-41e6-b813-f3dee620a944",
+  "oracle_id": "f61680da-606e-4d16-b0a0-361aa5210901",
+  "name": "Chandra's Ignition",
+  "set": "lcc",
+  "set_name": "The Lost Caverns of Ixalan Commander",
+  "cn": "220",
+  "rarity": "rare",
+  "released": "2023-11-17",
+  "mana_cost": "{3}{R}{R}",
+  "cmc": 5,
+  "type_line": "Sorcery",
+  "oracle_text": "Target creature you control deals damage equal to its power to each other creature and each opponent.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/6/960f45a3-f9cf-41e6-b813-f3dee620a944.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "5.68",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "clb:803": {
+  "id": "544b2931-0af1-4743-b7c1-91e1dc9294d5",
+  "oracle_id": "48ddba1e-2ad7-463f-9307-d2379a800e51",
+  "name": "Mizzium Mortars",
+  "set": "clb",
+  "set_name": "Commander Legends: Battle for Baldur's Gate",
+  "cn": "803",
+  "rarity": "rare",
+  "released": "2022-06-10",
+  "mana_cost": "{1}{R}",
+  "cmc": 2,
+  "type_line": "Sorcery",
+  "oracle_text": "Mizzium Mortars deals 4 damage to target creature you don't control.\nOverload {3}{R}{R}{R} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/5/4/544b2931-0af1-4743-b7c1-91e1dc9294d5.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.54",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "msc:178": {
+  "id": "6996b9c4-e78c-4970-91c7-9025a0a4f670",
+  "oracle_id": "e1e96802-fd0c-41f1-aa21-3287d75a0e88",
+  "name": "Overwhelming Stampede",
+  "set": "msc",
+  "set_name": "Marvel Super Heroes Commander",
+  "cn": "178",
+  "rarity": "rare",
+  "released": "2026-06-26",
+  "mana_cost": "{3}{G}{G}",
+  "cmc": 5,
+  "type_line": "Sorcery",
+  "oracle_text": "Until end of turn, creatures you control gain trample and get +X/+X, where X is the greatest power among creatures you control.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/9/6996b9c4-e78c-4970-91c7-9025a0a4f670.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "1.46",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "fdn:766": {
+  "id": "69b3f7b9-9499-4883-b5c5-c5474e470b21",
+  "oracle_id": "58d7b8b3-ac47-4805-8259-4ba8e70d7dc3",
+  "name": "Primal Might",
+  "set": "fdn",
+  "set_name": "Foundations",
+  "cn": "766",
+  "rarity": "rare",
+  "released": "2026-04-24",
+  "mana_cost": "{X}{G}",
+  "cmc": 1,
+  "type_line": "Sorcery",
+  "oracle_text": "Target creature you control gets +X/+X until end of turn. Then it fights up to one target creature you don't control. (Each deals damage equal to its power to the other.)",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/9/69b3f7b9-9499-4883-b5c5-c5474e470b21.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.09",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "ncc:311": {
+  "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf",
+  "oracle_id": "d1d171de-1c6d-4fb9-817a-9c689c709f3d",
+  "name": "Shamanic Revelation",
+  "set": "ncc",
+  "set_name": "New Capenna Commander",
+  "cn": "311",
+  "rarity": "rare",
+  "released": "2022-04-29",
+  "mana_cost": "{3}{G}{G}",
+  "cmc": 5,
+  "type_line": "Sorcery",
+  "oracle_text": "Draw a card for each creature you control.\nFerocious — You gain 4 life for each creature you control with power 4 or greater.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/3/b3784eff-ab7b-4fd4-9a07-fbc852d116bf.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "1.76",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "tdc:236": {
+  "id": "6d064aff-711f-4670-b786-a74265bdf44a",
+  "oracle_id": "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+  "name": "Storm's Wrath",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "236",
+  "rarity": "rare",
+  "released": "2025-04-11",
+  "mana_cost": "{2}{R}{R}",
+  "cmc": 4,
+  "type_line": "Sorcery",
+  "oracle_text": "Storm's Wrath deals 4 damage to each creature and each planeswalker.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/d/6d064aff-711f-4670-b786-a74265bdf44a.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.25",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "cmm:314": {
+  "id": "44063a90-e4cf-4bcd-a128-792de15371a7",
+  "oracle_id": "4b1befff-48fa-47a3-832e-bdaf43495c02",
+  "name": "Ram Through",
+  "set": "cmm",
+  "set_name": "Commander Masters",
+  "cn": "314",
+  "rarity": "common",
+  "released": "2023-08-04",
+  "mana_cost": "{1}{G}",
+  "cmc": 2,
+  "type_line": "Instant",
+  "oracle_text": "Target creature you control deals damage equal to its power to target creature you don't control. If the creature you control has trample, excess damage is dealt to that creature's controller instead.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/4/44063a90-e4cf-4bcd-a128-792de15371a7.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.45",
+   "usd_foil": "3.58",
+   "usd_etched": null
+  }
+ },
+ "tdm:159": {
+  "id": "a3d2c692-7566-468e-9c86-47a9f768fde2",
+  "oracle_id": "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+  "name": "Snakeskin Veil",
+  "set": "tdm",
+  "set_name": "Tarkir: Dragonstorm",
+  "cn": "159",
+  "rarity": "common",
+  "released": "2025-04-11",
+  "mana_cost": "{G}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Put a +1/+1 counter on target creature you control. It gains hexproof until end of turn. (It can't be the target of spells or abilities your opponents control.)",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/3/a3d2c692-7566-468e-9c86-47a9f768fde2.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.29",
+   "usd_foil": "0.34",
+   "usd_etched": null
+  }
+ },
+ "soc:291": {
+  "id": "b6ab0855-782a-498c-a885-b3ab3d1bb362",
+  "oracle_id": "4247b667-a0a8-4995-97c7-622d20132f7d",
+  "name": "Tyvar's Stand",
+  "set": "soc",
+  "set_name": "Secrets of Strixhaven Commander",
+  "cn": "291",
+  "rarity": "uncommon",
+  "released": "2026-04-24",
+  "mana_cost": "{X}{G}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Target creature you control gets +X/+X and gains hexproof and indestructible until end of turn. (It can't be the target of spells or abilities your opponents control. Damage and effects that say \"destroy\" don't destroy it.)",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/6/b6ab0855-782a-498c-a885-b3ab3d1bb362.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "1.38",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "clu:160": {
+  "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f",
+  "oracle_id": "cac95494-0db0-4bec-8665-998431a6f76b",
+  "name": "Colossal Majesty",
+  "set": "clu",
+  "set_name": "Ravnica: Clue Edition",
+  "cn": "160",
+  "rarity": "uncommon",
+  "released": "2024-02-23",
+  "mana_cost": "{2}{G}",
+  "cmc": 3,
+  "type_line": "Enchantment",
+  "oracle_text": "At the beginning of your upkeep, if you control a creature with power 4 or greater, draw a card.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/d/b/db1cadc7-f79e-4cc9-855b-68cb1ef25d5f.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "1.10",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "tdc:254": {
+  "id": "8efbc925-54ac-4dda-82af-9091b1cf2fda",
+  "oracle_id": "d9a7e5a6-3e41-4fc6-987a-18fe1b9d67dd",
+  "name": "Elemental Bond",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "254",
+  "rarity": "uncommon",
+  "released": "2025-04-11",
+  "mana_cost": "{2}{G}",
+  "cmc": 3,
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever a creature you control with power 3 or greater enters, draw a card.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/e/8efbc925-54ac-4dda-82af-9091b1cf2fda.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "4.01",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "msc:174": {
+  "id": "9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9",
+  "oracle_id": "dc0593c2-ccb4-4648-a592-c5bcd121dc72",
+  "name": "Greater Good",
+  "set": "msc",
+  "set_name": "Marvel Super Heroes Commander",
+  "cn": "174",
+  "rarity": "rare",
+  "released": "2026-06-26",
+  "mana_cost": "{2}{G}{G}",
+  "cmc": 4,
+  "type_line": "Enchantment",
+  "oracle_text": "Sacrifice a creature: Draw cards equal to the sacrificed creature's power, then discard three cards.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/d/9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "2.43",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "cma:86": {
+  "id": "ad840567-c3ac-4e14-b398-0d11c88931bc",
+  "oracle_id": "9ac57a10-3402-4656-9079-f713884cde35",
+  "name": "Pyrohemia",
+  "set": "cma",
+  "set_name": "Commander Anthology",
+  "cn": "86",
+  "rarity": "uncommon",
+  "released": "2017-06-09",
+  "mana_cost": "{2}{R}{R}",
+  "cmc": 4,
+  "type_line": "Enchantment",
+  "oracle_text": "At the beginning of the end step, if no creatures are on the battlefield, sacrifice this enchantment.\n{R}: This enchantment deals 1 damage to each creature and each player.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/d/ad840567-c3ac-4e14-b398-0d11c88931bc.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "14.04",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "clb:815": {
+  "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493",
+  "oracle_id": "42fb1a1c-ab3d-4cdc-a6ff-a591f7481583",
+  "name": "Warstorm Surge",
+  "set": "clb",
+  "set_name": "Commander Legends: Battle for Baldur's Gate",
+  "cn": "815",
+  "rarity": "rare",
+  "released": "2022-06-10",
+  "mana_cost": "{5}{R}",
+  "cmc": 6,
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever a creature you control enters, it deals damage equal to its power to any target.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/d/b/dbe1bfe0-0be7-496d-94db-e8028d4d9493.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "1.47",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "tdc:332": {
+  "id": "5135919f-7b10-4a2e-a98a-83ed1347ad36",
+  "oracle_id": "f2ccc9e8-8e92-4f8c-8728-8c748630e0dd",
+  "name": "Talisman of Impulse",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "332",
+  "rarity": "uncommon",
+  "released": "2025-04-11",
+  "mana_cost": "{2}",
+  "cmc": 2,
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {R} or {G}. This artifact deals 1 damage to you.",
+  "colors": [],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/5/1/5135919f-7b10-4a2e-a98a-83ed1347ad36.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.40",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "msc:230": {
+  "id": "ec93087a-5728-40e8-8625-a1d175d5252c",
+  "oracle_id": "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+  "name": "Cinder Glade",
+  "set": "msc",
+  "set_name": "Marvel Super Heroes Commander",
+  "cn": "230",
+  "rarity": "rare",
+  "released": "2026-06-26",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land — Mountain Forest",
+  "oracle_text": "({T}: Add {R} or {G}.)\nThis land enters tapped unless you control two or more basic lands.",
+  "colors": [],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/e/c/ec93087a-5728-40e8-8625-a1d175d5252c.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.28",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "mkc:264": {
+  "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8",
+  "oracle_id": "00de57d2-7cb6-4337-9bc6-f6711e4dfabf",
+  "name": "Game Trail",
+  "set": "mkc",
+  "set_name": "Murders at Karlov Manor Commander",
+  "cn": "264",
+  "rarity": "rare",
+  "released": "2024-02-09",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "As this land enters, you may reveal a Mountain or Forest card from your hand. If you don't, this land enters tapped.\n{T}: Add {R} or {G}.",
+  "colors": [],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/2/a/2a84a604-7b05-4716-bcd8-40d2acdb76e8.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.29",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "tdc:375": {
+  "id": "32da0d6c-64dd-4aec-b63e-953e96164603",
+  "oracle_id": "c6911265-54ef-4c16-bcf2-1ffb24b7d426",
+  "name": "Kessig Wolf Run",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "375",
+  "rarity": "rare",
+  "released": "2025-04-11",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\n{X}{R}{G}, {T}: Target creature gets +X/+0 and gains trample until end of turn.",
+  "colors": [],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/2/32da0d6c-64dd-4aec-b63e-953e96164603.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.35",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:541": {
+  "id": "fbf2148a-e8d8-453f-9901-2941bf0d15d4",
+  "oracle_id": "7cb9e29f-835f-4155-a2a5-4b778866c773",
+  "name": "Mosswort Bridge",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "541",
+  "rarity": "rare",
+  "released": "2026-11-13",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "Hideaway 4 (When this land enters, look at the top four cards of your library, exile one face down, then put the rest on the bottom in a random order.)\nThis land enters tapped.\n{T}: Add {G}.\n{G}, {T}: You may play the exiled card without paying its mana cost if creatures you control have total power 10 or greater.",
+  "colors": [],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/f/b/fbf2148a-e8d8-453f-9901-2941bf0d15d4.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.59",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:552": {
+  "id": "c84f49bb-3780-4f92-8db2-b27605ceefed",
+  "oracle_id": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+  "name": "Rogue's Passage",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "552",
+  "rarity": "uncommon",
+  "released": "2026-11-13",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\n{4}, {T}: Target creature can't be blocked this turn.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/8/c84f49bb-3780-4f92-8db2-b27605ceefed.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.48",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "msc:261": {
+  "id": "42d174e5-b8c2-45eb-8e08-1b94fc27cbee",
+  "oracle_id": "9516c4c1-d72d-434f-97e1-6a862434a169",
+  "name": "Rootbound Crag",
+  "set": "msc",
+  "set_name": "Marvel Super Heroes Commander",
+  "cn": "261",
+  "rarity": "rare",
+  "released": "2026-06-26",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you control a Mountain or a Forest.\n{T}: Add {R} or {G}.",
+  "colors": [],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/2/42d174e5-b8c2-45eb-8e08-1b94fc27cbee.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.30",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "tdm:265": {
+  "id": "31261eca-28ad-407c-84ef-0c124d0d7451",
+  "oracle_id": "6c922206-6e68-4dcd-9559-88da1074f2c4",
+  "name": "Rugged Highlands",
+  "set": "tdm",
+  "set_name": "Tarkir: Dragonstorm",
+  "cn": "265",
+  "rarity": "common",
+  "released": "2025-04-11",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {R} or {G}.",
+  "colors": [],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/1/31261eca-28ad-407c-84ef-0c124d0d7451.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.16",
+   "usd_foil": "0.25",
+   "usd_etched": null
+  }
+ },
+ "ecc:167": {
+  "id": "ad7f87dd-1c43-4b6f-9d68-cc09ef76dbc2",
+  "oracle_id": "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
+  "name": "Sheltered Thicket",
+  "set": "ecc",
+  "set_name": "Lorwyn Eclipsed Commander",
+  "cn": "167",
+  "rarity": "rare",
+  "released": "2026-01-23",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land — Mountain Forest",
+  "oracle_text": "({T}: Add {R} or {G}.)\nThis land enters tapped.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+  "colors": [],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/d/ad7f87dd-1c43-4b6f-9d68-cc09ef76dbc2.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.24",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "tdc:400": {
+  "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162",
+  "oracle_id": "3baa8e38-ef93-435d-b63e-f781d5bfcc68",
+  "name": "Temple of Abandon",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "400",
+  "rarity": "rare",
+  "released": "2025-04-11",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {R} or {G}.",
+  "colors": [],
+  "color_identity": [
+   "G",
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/d/2/d2ce0759-6b24-41a6-8a24-16cf44dfc162.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.26",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "sld:1450": {
+  "id": "10cf891b-efa0-465f-8029-245f09b6b1b2",
+  "oracle_id": "b816b3cc-ae4b-4fb7-8b1a-e01ab83459a3",
+  "name": "Brion Stoutarm",
+  "set": "sld",
+  "set_name": "Secret Lair Drop",
+  "cn": "1450",
+  "rarity": "rare",
+  "released": "2023-10-02",
+  "mana_cost": "{2}{R}{W}",
+  "cmc": 4,
+  "type_line": "Legendary Creature — Giant Warrior",
+  "oracle_text": "Lifelink\n{R}, {T}, Sacrifice another creature: Brion Stoutarm deals damage equal to the sacrificed creature's power to target player or planeswalker.",
+  "colors": [
+   "R",
+   "W"
+  ],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/1/0/10cf891b-efa0-465f-8029-245f09b6b1b2.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "17.59",
+   "usd_foil": "18.19",
+   "usd_etched": null
+  },
+  "pt": "4/4",
+  "flavor_name": "Fezzik, Rhyming Giant"
+ },
+ "cmm:57": {
+  "id": "861b5889-0183-4bee-afeb-a4b2aa700a8e",
+  "oracle_id": "153376c9-dffd-458c-8ce3-a4c8269bc4e9",
+  "name": "Smothering Tithe",
+  "set": "cmm",
+  "set_name": "Commander Masters",
+  "cn": "57",
+  "rarity": "mythic",
+  "released": "2023-08-04",
+  "mana_cost": "{3}{W}",
+  "cmc": 4,
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "61.08",
+   "usd_foil": "65.23",
+   "usd_etched": null
+  },
+  "game_changer": true
+ },
+ "mkc:156": {
+  "id": "99e0c371-1024-4432-9fd9-3bc29c8d38e4",
+  "oracle_id": "0fd114c4-092b-4e28-b0dc-ef529f3bc73e",
+  "name": "Jeska's Will",
+  "set": "mkc",
+  "set_name": "Murders at Karlov Manor Commander",
+  "cn": "156",
+  "rarity": "rare",
+  "released": "2024-02-09",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Add {R} for each card in target opponent's hand.\n• Exile the top three cards of your library. You may play them this turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "39.48",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "game_changer": true
+ },
+ "2x2:32": {
+  "id": "483fa1cb-1e35-44f2-a143-98c0f107f5ca",
+  "oracle_id": "0d4ecdb1-ec90-497f-a7a4-1c68092b8757",
+  "name": "Teferi's Protection",
+  "set": "2x2",
+  "set_name": "Double Masters 2022",
+  "cn": "32",
+  "rarity": "rare",
+  "released": "2022-07-08",
+  "mana_cost": "{2}{W}",
+  "cmc": 3,
+  "type_line": "Instant",
+  "oracle_text": "Until your next turn, your life total can't change and you gain protection from everything. All permanents you control phase out. (While they're phased out, they're treated as though they don't exist. They phase in before you untap during your untap step.)\nExile Teferi's Protection.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "47.55",
+   "usd_foil": "54.72",
+   "usd_etched": null
+  },
+  "game_changer": true
+ },
+ "rvr:99": {
+  "id": "a1a9d323-fb40-411b-a0e7-64024bc6ba58",
+  "oracle_id": "9d08af23-9f4a-4097-9abc-3b17475ab744",
+  "name": "Act of Treason",
+  "set": "rvr",
+  "set_name": "Ravnica Remastered",
+  "cn": "99",
+  "rarity": "common",
+  "released": "2024-01-12",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. (It can attack and {T} this turn.)",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/1/a1a9d323-fb40-411b-a0e7-64024bc6ba58.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.33",
+   "usd_foil": "0.29",
+   "usd_etched": null
+  }
+ },
+ "10e:242": {
+  "id": "57d467d4-f7d2-403c-9b70-1b054b2c82bc",
+  "oracle_id": "3dc8d15a-3ca7-4d1f-a819-c1b7f947a59e",
+  "name": "Threaten",
+  "set": "10e",
+  "set_name": "Tenth Edition",
+  "cn": "242",
+  "rarity": "uncommon",
+  "released": "2007-07-13",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "Untap target creature and gain control of it until end of turn. That creature gains haste until end of turn. (It can attack and {T} this turn.)",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/5/7/57d467d4-f7d2-403c-9b70-1b054b2c82bc.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.28",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "eld:118": {
+  "id": "feaf1e6c-c7d9-4ac7-9aeb-c4b5d61548ec",
+  "oracle_id": "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+  "name": "Claim the Firstborn",
+  "set": "eld",
+  "set_name": "Throne of Eldraine",
+  "cn": "118",
+  "rarity": "uncommon",
+  "released": "2019-10-04",
+  "mana_cost": "{R}",
+  "cmc": 1,
+  "type_line": "Sorcery",
+  "oracle_text": "Gain control of target creature with mana value 3 or less until end of turn. Untap that creature. It gains haste until end of turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/f/e/feaf1e6c-c7d9-4ac7-9aeb-c4b5d61548ec.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.25",
+   "usd_foil": "0.36",
+   "usd_etched": null
+  }
+ },
+ "aer:88": {
+  "id": "ab5c7400-6307-4c51-88b8-9c0232110714",
+  "oracle_id": "e0de0121-6185-45c5-9d88-a415b07347e0",
+  "name": "Kari Zev's Expertise",
+  "set": "aer",
+  "set_name": "Aether Revolt",
+  "cn": "88",
+  "rarity": "rare",
+  "released": "2017-01-20",
+  "mana_cost": "{1}{R}{R}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "Gain control of target creature or Vehicle until end of turn. Untap it. It gains haste until end of turn.\nYou may cast a spell with mana value 2 or less from your hand without paying its mana cost.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/b/ab5c7400-6307-4c51-88b8-9c0232110714.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "1.24",
+   "usd_foil": "2.61",
+   "usd_etched": null
+  }
+ },
+ "inr:183": {
+  "id": "b5ca6c08-bfe0-4021-b6ad-e235c8905661",
+  "oracle_id": "1dae6f39-2cbd-485c-b190-017a26401fd4",
+  "name": "Zealous Conscripts",
+  "set": "inr",
+  "set_name": "Innistrad Remastered",
+  "cn": "183",
+  "rarity": "rare",
+  "released": "2025-01-24",
+  "mana_cost": "{4}{R}",
+  "cmc": 5,
+  "type_line": "Creature — Human Warrior",
+  "oracle_text": "Haste\nWhen this creature enters, gain control of target permanent until end of turn. Untap that permanent. It gains haste until end of turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/5/b5ca6c08-bfe0-4021-b6ad-e235c8905661.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.34",
+   "usd_foil": "0.38",
+   "usd_etched": null
+  },
+  "pt": "3/3"
+ },
+ "otc:159": {
+  "id": "13710c49-496d-41f9-87a4-5794dea9145d",
+  "oracle_id": "1049bc06-83de-4ed6-ae38-f259e5038a95",
+  "name": "Captivating Crew",
+  "set": "otc",
+  "set_name": "Outlaws of Thunder Junction Commander",
+  "cn": "159",
+  "rarity": "rare",
+  "released": "2024-04-19",
+  "mana_cost": "{3}{R}",
+  "cmc": 4,
+  "type_line": "Creature — Human Pirate",
+  "oracle_text": "{3}{R}: Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn. Activate only as a sorcery.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/1/3/13710c49-496d-41f9-87a4-5794dea9145d.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.36",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/3"
+ },
+ "voc:147": {
+  "id": "8b04c928-9ee5-4e39-962e-4686e25b5c33",
+  "oracle_id": "acca2128-6ebb-48a5-a6a2-1bc5e4aa86ce",
+  "name": "Mob Rule",
+  "set": "voc",
+  "set_name": "Crimson Vow Commander",
+  "cn": "147",
+  "rarity": "rare",
+  "released": "2021-11-19",
+  "mana_cost": "{4}{R}{R}",
+  "cmc": 6,
+  "type_line": "Sorcery",
+  "oracle_text": "Choose one —\n• Gain control of all creatures with power 4 or greater until end of turn. Untap those creatures. They gain haste until end of turn.\n• Gain control of all creatures with power 3 or less until end of turn. Untap those creatures. They gain haste until end of turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/b/8b04c928-9ee5-4e39-962e-4686e25b5c33.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "2.54",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "cmm:236": {
+  "id": "df8a0a8c-1953-46e6-9da5-b4c20909ce1c",
+  "oracle_id": "7f7c204f-be1a-47e4-91c6-ba6f906d9012",
+  "name": "Insurrection",
+  "set": "cmm",
+  "set_name": "Commander Masters",
+  "cn": "236",
+  "rarity": "mythic",
+  "released": "2023-08-04",
+  "mana_cost": "{5}{R}{R}{R}",
+  "cmc": 8,
+  "type_line": "Sorcery",
+  "oracle_text": "Untap all creatures and gain control of them until end of turn. They gain haste until end of turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/d/f/df8a0a8c-1953-46e6-9da5-b4c20909ce1c.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "15.50",
+   "usd_foil": "12.27",
+   "usd_etched": null
+  }
+ },
+ "2xm:308": {
+  "id": "5d275f04-cc60-4e3f-95cc-3d02bc916b82",
+  "oracle_id": "d1a60f44-7696-49ee-91fb-cab5b3102962",
+  "name": "Wurmcoil Engine",
+  "set": "2xm",
+  "set_name": "Double Masters",
+  "cn": "308",
+  "rarity": "mythic",
+  "released": "2020-08-07",
+  "mana_cost": "{6}",
+  "cmc": 6,
+  "type_line": "Artifact Creature — Phyrexian Wurm",
+  "oracle_text": "Deathtouch, lifelink\nWhen this creature dies, create a 3/3 colorless Phyrexian Wurm artifact creature token with deathtouch and a 3/3 colorless Phyrexian Wurm artifact creature token with lifelink.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/5/d/5d275f04-cc60-4e3f-95cc-3d02bc916b82.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "11.22",
+   "usd_foil": "11.50",
+   "usd_etched": null
+  },
+  "pt": "6/6"
+ },
+ "tdc:322": {
+  "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d",
+  "oracle_id": "c53ba31a-ba27-4e17-9a92-311acb1cab29",
+  "name": "Myr Battlesphere",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "322",
+  "rarity": "rare",
+  "released": "2025-04-11",
+  "mana_cost": "{7}",
+  "cmc": 7,
+  "type_line": "Artifact Creature — Myr Construct",
+  "oracle_text": "When this creature enters, create four 1/1 colorless Myr artifact creature tokens.\nWhenever this creature attacks, you may tap X untapped Myr you control. If you do, this creature gets +X/+0 until end of turn and deals X damage to the player or planeswalker it's attacking.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/1/71e7ef4a-2032-4571-afc6-5207d4b40c3d.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.36",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/7"
+ },
+ "c19:144": {
+  "id": "620e8ec3-aeea-498b-a54a-acd922c4bb60",
+  "oracle_id": "ba9f3c5d-556f-48d1-8d87-723f7893cfcd",
+  "name": "Flayer of the Hatebound",
+  "set": "c19",
+  "set_name": "Commander 2019",
+  "cn": "144",
+  "rarity": "rare",
+  "released": "2019-08-23",
+  "mana_cost": "{5}{R}",
+  "cmc": 6,
+  "type_line": "Creature — Devil",
+  "oracle_text": "Undying (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)\nWhenever this creature or another creature enters from your graveyard, that creature deals damage equal to its power to any target.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/2/620e8ec3-aeea-498b-a54a-acd922c4bb60.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.30",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/2"
+ },
+ "mkc:211": {
+  "id": "900b8908-ba51-472e-ab7a-43bd07f90577",
+  "oracle_id": "66f9f325-5e8e-4ebf-b5b3-c6410d80f2c5",
+  "name": "Gisela, Blade of Goldnight",
+  "set": "mkc",
+  "set_name": "Murders at Karlov Manor Commander",
+  "cn": "211",
+  "rarity": "mythic",
+  "released": "2024-02-09",
+  "mana_cost": "{4}{R}{W}{W}",
+  "cmc": 7,
+  "type_line": "Legendary Creature — Angel",
+  "oracle_text": "Flying, first strike\nIf a source would deal damage to an opponent or a permanent an opponent controls, that source deals double that damage to that player or permanent instead.\nIf a source would deal damage to you or a permanent you control, prevent half that damage, rounded up.",
+  "colors": [
+   "R",
+   "W"
+  ],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "6.12",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "5/5"
+ },
+ "eld:147": {
+  "id": "79f591cd-d277-4ba5-b1bf-1c09cac9cb8a",
+  "oracle_id": "8c3495bf-02e7-4ad9-949d-92eb3d2b662a",
+  "name": "Torbran, Thane of Red Fell",
+  "set": "eld",
+  "set_name": "Throne of Eldraine",
+  "cn": "147",
+  "rarity": "rare",
+  "released": "2019-10-04",
+  "mana_cost": "{1}{R}{R}{R}",
+  "cmc": 4,
+  "type_line": "Legendary Creature — Dwarf Noble",
+  "oracle_text": "If a red source you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 2 instead.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/9/79f591cd-d277-4ba5-b1bf-1c09cac9cb8a.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "3.70",
+   "usd_foil": "6.97",
+   "usd_etched": null
+  },
+  "pt": "2/4"
+ },
+ "m21:143": {
+  "id": "0b12e4b7-2c45-4795-94d3-901f89b8f290",
+  "oracle_id": "52159875-354c-47f9-bb1c-cd65395fcc68",
+  "name": "Fiery Emancipation",
+  "set": "m21",
+  "set_name": "Core Set 2021",
+  "cn": "143",
+  "rarity": "mythic",
+  "released": "2020-07-03",
+  "mana_cost": "{3}{R}{R}{R}",
+  "cmc": 6,
+  "type_line": "Enchantment",
+  "oracle_text": "If a source you control would deal damage to a permanent or player, it deals triple that damage to that permanent or player instead.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/0/b/0b12e4b7-2c45-4795-94d3-901f89b8f290.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "12.32",
+   "usd_foil": "16.87",
+   "usd_etched": null
+  }
+ },
+ "c21:271": {
+  "id": "95c2d832-5244-4236-81d5-2920aa2e281e",
+  "oracle_id": "4dc5726e-2f7e-4c2b-9616-c3301d212f78",
+  "name": "Thousand-Year Elixir",
+  "set": "c21",
+  "set_name": "Commander 2021",
+  "cn": "271",
+  "rarity": "rare",
+  "released": "2021-04-23",
+  "mana_cost": "{3}",
+  "cmc": 3,
+  "type_line": "Artifact",
+  "oracle_text": "You may activate abilities of creatures you control as though those creatures had haste.\n{1}, {T}: Untap target creature.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/5/95c2d832-5244-4236-81d5-2920aa2e281e.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "17.87",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "eoc:88": {
+  "id": "900de725-741b-4b25-8e40-78ed7575a83f",
+  "oracle_id": "212d058b-69c6-4dc2-8c93-bdfe26dc2ffe",
+  "name": "Hammer of Purphoros",
+  "set": "eoc",
+  "set_name": "Edge of Eternities Commander",
+  "cn": "88",
+  "rarity": "rare",
+  "released": "2025-08-01",
+  "mana_cost": "{1}{R}{R}",
+  "cmc": 3,
+  "type_line": "Legendary Enchantment Artifact",
+  "oracle_text": "Creatures you control have haste.\n{2}{R}, {T}, Sacrifice a land: Create a 3/3 colorless Golem enchantment artifact creature token.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/0/900de725-741b-4b25-8e40-78ed7575a83f.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.37",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "rvr:260": {
+  "id": "9dd8d940-a973-4469-bf78-90318d98f3ab",
+  "oracle_id": "1d1d78af-7982-419d-b9be-2bf4c149d97d",
+  "name": "Illusionist's Bracers",
+  "set": "rvr",
+  "set_name": "Ravnica Remastered",
+  "cn": "260",
+  "rarity": "rare",
+  "released": "2024-01-12",
+  "mana_cost": "{2}",
+  "cmc": 2,
+  "type_line": "Artifact — Equipment",
+  "oracle_text": "Whenever an ability of equipped creature is activated, if it isn't a mana ability, copy that ability. You may choose new targets for the copy.\nEquip {3}",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/d/9dd8d940-a973-4469-bf78-90318d98f3ab.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "6.15",
+   "usd_foil": "6.33",
+   "usd_etched": null
+  }
+ },
+ "cmr:335": {
+  "id": "838ffc87-517a-4d94-8ce0-bc9ed01ecc52",
+  "oracle_id": "bbf9494c-c4bb-4d36-98fe-8387846b342e",
+  "name": "Rings of Brighthearth",
+  "set": "cmr",
+  "set_name": "Commander Legends",
+  "cn": "335",
+  "rarity": "rare",
+  "released": "2020-11-20",
+  "mana_cost": "{3}",
+  "cmc": 3,
+  "type_line": "Artifact",
+  "oracle_text": "Whenever you activate an ability, if it isn't a mana ability, you may pay {2}. If you do, copy that ability. You may choose new targets for the copy.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/3/838ffc87-517a-4d94-8ce0-bc9ed01ecc52.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "6.52",
+   "usd_foil": "6.82",
+   "usd_etched": null
+  }
+ },
+ "j25:553": {
+  "id": "a8beb929-b502-4ed5-940a-d6de233c09a6",
+  "oracle_id": "24227761-b50e-4b9e-93a2-e82d053b3e3d",
+  "name": "Fling",
+  "set": "j25",
+  "set_name": "Foundations Jumpstart",
+  "cn": "553",
+  "rarity": "common",
+  "released": "2024-11-15",
+  "mana_cost": "{1}{R}",
+  "cmc": 2,
+  "type_line": "Instant",
+  "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nFling deals damage equal to the sacrificed creature's power to any target.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/8/a8beb929-b502-4ed5-940a-d6de233c09a6.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.34",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "m19:163": {
+  "id": "11bed78a-c579-424a-8fcc-322ce2630dbc",
+  "oracle_id": "5d2a9859-1353-4431-9343-f5999450acd1",
+  "name": "Thud",
+  "set": "m19",
+  "set_name": "Core Set 2019",
+  "cn": "163",
+  "rarity": "uncommon",
+  "released": "2018-07-13",
+  "mana_cost": "{R}",
+  "cmc": 1,
+  "type_line": "Sorcery",
+  "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nThud deals damage equal to the sacrificed creature's power to any target.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/1/1/11bed78a-c579-424a-8fcc-322ce2630dbc.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.57",
+   "usd_foil": "2.91",
+   "usd_etched": null
+  }
+ },
+ "mh2:279": {
+  "id": "e262f55e-9239-4a97-a19e-9b08fb34502e",
+  "oracle_id": "edad60c6-80de-4033-af1b-a703ac332983",
+  "name": "Goblin Bombardment",
+  "set": "mh2",
+  "set_name": "Modern Horizons 2",
+  "cn": "279",
+  "rarity": "rare",
+  "released": "2021-06-18",
+  "mana_cost": "{1}{R}",
+  "cmc": 2,
+  "type_line": "Enchantment",
+  "oracle_text": "Sacrifice a creature: This enchantment deals 1 damage to any target.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/e/2/e262f55e-9239-4a97-a19e-9b08fb34502e.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil",
+   "etched"
+  ],
+  "prices": {
+   "usd": "3.38",
+   "usd_foil": "5.61",
+   "usd_etched": "4.02"
+  }
+ },
+ "cmm:368": {
+  "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+  "oracle_id": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+  "name": "Ashnod's Altar",
+  "set": "cmm",
+  "set_name": "Commander Masters",
+  "cn": "368",
+  "rarity": "uncommon",
+  "released": "2023-08-04",
+  "mana_cost": "{3}",
+  "cmc": 3,
+  "type_line": "Artifact",
+  "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/c/3c0f7157-a375-499c-92c7-d47d2e95dbad.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "16.44",
+   "usd_foil": "19.33",
+   "usd_etched": null
+  }
+ },
+ "2x2:111": {
+  "id": "76bf6bf0-4821-41eb-bacc-32e9a2d47845",
+  "oracle_id": "406b4b1d-756b-4062-897d-3693832086a0",
+  "name": "Greater Gargadon",
+  "set": "2x2",
+  "set_name": "Double Masters 2022",
+  "cn": "111",
+  "rarity": "rare",
+  "released": "2022-07-08",
+  "mana_cost": "{9}{R}",
+  "cmc": 10,
+  "type_line": "Creature — Beast",
+  "oracle_text": "Suspend 10—{R}\nSacrifice an artifact, creature, or land: Remove a time counter from this card. Activate only if this card is suspended.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/6/76bf6bf0-4821-41eb-bacc-32e9a2d47845.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.33",
+   "usd_foil": "0.33",
+   "usd_etched": null
+  },
+  "pt": "9/7"
+ },
+ "plst:DMR-136": {
+  "id": "7d67e614-03d2-4034-b82f-25962fc378d4",
+  "oracle_id": "ddc7f59a-bbb1-4ba1-82c8-6813fd191940",
+  "name": "Siege-Gang Commander",
+  "set": "plst",
+  "set_name": "The List",
+  "cn": "DMR-136",
+  "rarity": "rare",
+  "released": "2026-05-18",
+  "mana_cost": "{3}{R}{R}",
+  "cmc": 5,
+  "type_line": "Creature — Goblin",
+  "oracle_text": "When this creature enters, create three 1/1 red Goblin creature tokens.\n{1}{R}, Sacrifice a Goblin: This creature deals 2 damage to any target.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/d/7d67e614-03d2-4034-b82f-25962fc378d4.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.30",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "2/2"
+ },
+ "trc:428": {
+  "id": "f03f6cab-3800-4b90-921a-01f384cef35f",
+  "oracle_id": "b2e950fb-cb7e-40a0-a311-5bbdd0477b29",
+  "name": "Sun Titan",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "428",
+  "rarity": "mythic",
+  "released": "2026-11-13",
+  "mana_cost": "{4}{W}{W}",
+  "cmc": 6,
+  "type_line": "Creature — Giant",
+  "oracle_text": "Vigilance\nWhenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/f/0/f03f6cab-3800-4b90-921a-01f384cef35f.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.30",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "6/6"
+ },
+ "2x2:26": {
+  "id": "53b4dcd6-b1b6-4f1c-9264-e58bdc87399b",
+  "oracle_id": "1be13ede-98f8-497e-800c-03e5802932b3",
+  "name": "Reveillark",
+  "set": "2x2",
+  "set_name": "Double Masters 2022",
+  "cn": "26",
+  "rarity": "rare",
+  "released": "2022-07-08",
+  "mana_cost": "{4}{W}",
+  "cmc": 5,
+  "type_line": "Creature — Elemental",
+  "oracle_text": "Flying\nWhen this creature leaves the battlefield, return up to two target creature cards with power 2 or less from your graveyard to the battlefield.\nEvoke {5}{W} (You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/5/3/53b4dcd6-b1b6-4f1c-9264-e58bdc87399b.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.56",
+   "usd_foil": "1.23",
+   "usd_etched": null
+  },
+  "pt": "4/3"
+ },
+ "soc:151": {
+  "id": "b26d50dd-54a1-43ce-9884-3999f698d97b",
+  "oracle_id": "8c31fec9-e4b3-4761-990e-7be38eb05604",
+  "name": "Karmic Guide",
+  "set": "soc",
+  "set_name": "Secrets of Strixhaven Commander",
+  "cn": "151",
+  "rarity": "rare",
+  "released": "2026-04-24",
+  "mana_cost": "{3}{W}{W}",
+  "cmc": 5,
+  "type_line": "Creature — Angel Spirit",
+  "oracle_text": "Flying, protection from black\nEcho {3}{W}{W} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)\nWhen this creature enters, return target creature card from your graveyard to the battlefield.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/2/b26d50dd-54a1-43ce-9884-3999f698d97b.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.40",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "2/2"
+ },
+ "mh2:19": {
+  "id": "6633cab9-23f9-474e-96f1-ca7c0c67691c",
+  "oracle_id": "31bf199b-dfb1-428e-96a5-eb25104e2b43",
+  "name": "Late to Dinner",
+  "set": "mh2",
+  "set_name": "Modern Horizons 2",
+  "cn": "19",
+  "rarity": "common",
+  "released": "2021-06-18",
+  "mana_cost": "{3}{W}",
+  "cmc": 4,
+  "type_line": "Sorcery",
+  "oracle_text": "Return target creature card from your graveyard to the battlefield. Create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/6/6633cab9-23f9-474e-96f1-ca7c0c67691c.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.19",
+   "usd_foil": "0.36",
+   "usd_etched": null
+  }
+ },
+ "trc:498": {
+  "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+  "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+  "name": "Skullclamp",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "498",
+  "rarity": "rare",
+  "released": "2026-11-13",
+  "mana_cost": "{1}",
+  "cmc": 1,
+  "type_line": "Artifact — Equipment",
+  "oracle_text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/e/1/e1da8b79-249b-439a-a0ad-c8784bd716df.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "3.33",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "clb:804": {
+  "id": "a9f75fce-f0a1-4dec-982d-a86925c6e9d4",
+  "oracle_id": "ebb24fc7-dc71-4712-8c2a-b5920f78e55d",
+  "name": "Outpost Siege",
+  "set": "clb",
+  "set_name": "Commander Legends: Battle for Baldur's Gate",
+  "cn": "804",
+  "rarity": "rare",
+  "released": "2022-06-10",
+  "mana_cost": "{3}{R}",
+  "cmc": 4,
+  "type_line": "Enchantment",
+  "oracle_text": "As this enchantment enters, choose Khans or Dragons.\n• Khans — At the beginning of your upkeep, exile the top card of your library. Until end of turn, you may play that card.\n• Dragons — Whenever a creature you control leaves the battlefield, this enchantment deals 1 damage to any target.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/9/a9f75fce-f0a1-4dec-982d-a86925c6e9d4.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.32",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "otc:156": {
+  "id": "4ef0b4dc-5a15-4de6-9c27-0e21148c0797",
+  "oracle_id": "173e86f4-17f3-44f5-8073-78e7e2e12c4a",
+  "name": "Bitter Reunion",
+  "set": "otc",
+  "set_name": "Outlaws of Thunder Junction Commander",
+  "cn": "156",
+  "rarity": "common",
+  "released": "2024-04-19",
+  "mana_cost": "{1}{R}",
+  "cmc": 2,
+  "type_line": "Enchantment",
+  "oracle_text": "When this enchantment enters, you may discard a card. If you do, draw two cards.\n{1}, Sacrifice this enchantment: Creatures you control gain haste until end of turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/e/4ef0b4dc-5a15-4de6-9c27-0e21148c0797.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.66",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "dsc:166": {
+  "id": "912b94c9-7200-452d-940f-df0a7cceb377",
+  "oracle_id": "8d286376-f386-43ab-a9bd-8478fb9e2497",
+  "name": "Light Up the Stage",
+  "set": "dsc",
+  "set_name": "Duskmourn: House of Horror Commander",
+  "cn": "166",
+  "rarity": "uncommon",
+  "released": "2024-09-27",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "Spectacle {R} (You may cast this spell for its spectacle cost rather than its mana cost if an opponent lost life this turn.)\nExile the top two cards of your library. Until the end of your next turn, you may play those cards.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/9/1/912b94c9-7200-452d-940f-df0a7cceb377.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.34",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "hoc:170": {
+  "id": "05b6a101-4d12-4f50-8f02-5c778e08b149",
+  "oracle_id": "b9f4f96b-6e54-4fe6-8df7-623e0fc72409",
+  "name": "Mentor of the Meek",
+  "set": "hoc",
+  "set_name": "The Hobbit Eternal",
+  "cn": "170",
+  "rarity": "rare",
+  "released": "2026-08-14",
+  "mana_cost": "{2}{W}",
+  "cmc": 3,
+  "type_line": "Creature — Human Soldier",
+  "oracle_text": "Whenever another creature you control with power 2 or less enters, you may pay {1}. If you do, draw a card.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/0/5/05b6a101-4d12-4f50-8f02-5c778e08b149.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "4.71",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "2/2"
+ },
+ "tdc:314": {
+  "id": "49c37c0e-d363-4033-a069-710241cd9923",
+  "oracle_id": "41c84665-1f99-40ab-aaca-1188649eb263",
+  "name": "Boros Signet",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "314",
+  "rarity": "uncommon",
+  "released": "2025-04-11",
+  "mana_cost": "{2}",
+  "cmc": 2,
+  "type_line": "Artifact",
+  "oracle_text": "{1}, {T}: Add {R}{W}.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/9/49c37c0e-d363-4033-a069-710241cd9923.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.77",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:503": {
+  "id": "cf6b1079-0e1e-4060-89d0-b089dc315791",
+  "oracle_id": "6c326439-5620-4ec6-a56a-fe9c3d5d2a46",
+  "name": "Talisman of Conviction",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "503",
+  "rarity": "uncommon",
+  "released": "2026-11-13",
+  "mana_cost": "{2}",
+  "cmc": 2,
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {R} or {W}. This artifact deals 1 damage to you.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/f/cf6b1079-0e1e-4060-89d0-b089dc315791.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.37",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "mbc:74": {
+  "id": "3ef87948-0ad9-4757-a692-2262c8e24367",
+  "oracle_id": "95560508-7ac9-4be9-8a3f-3c7d5b52807b",
+  "name": "Fellwar Stone",
+  "set": "mbc",
+  "set_name": "Mystery Booster Commander Edition",
+  "cn": "74",
+  "rarity": "uncommon",
+  "released": "2026-10-19",
+  "mana_cost": "{2}",
+  "cmc": 2,
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/e/3ef87948-0ad9-4757-a692-2262c8e24367.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "2.76",
+   "usd_foil": "58.85",
+   "usd_etched": null
+  }
+ },
+ "trc:511": {
+  "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6",
+  "oracle_id": "31f15274-301b-47c5-ba19-0ced04520878",
+  "name": "Wayfarer's Bauble",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "511",
+  "rarity": "common",
+  "released": "2026-11-13",
+  "mana_cost": "{1}",
+  "cmc": 1,
+  "type_line": "Artifact",
+  "oracle_text": "{2}, {T}, Sacrifice this artifact: Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/c/7ccf086d-6ea2-4222-a7c1-325c22587ed6.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.34",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:487": {
+  "id": "a145fe99-1cca-45c6-aa7e-ec5d8a7bcd13",
+  "oracle_id": "0b67c4e2-f88b-4e01-85a1-9d5f5b8db13b",
+  "name": "Commander's Sphere",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "487",
+  "rarity": "common",
+  "released": "2026-11-13",
+  "mana_cost": "{3}",
+  "cmc": 3,
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add one mana of any color in your commander's color identity.\nSacrifice this artifact: Draw a card.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/1/a145fe99-1cca-45c6-aa7e-ec5d8a7bcd13.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.39",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:429": {
+  "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0",
+  "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52",
+  "name": "Swords to Plowshares",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "429",
+  "rarity": "uncommon",
+  "released": "2026-11-13",
+  "mana_cost": "{W}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/6/4645eebf-c9fc-4ee7-b646-61dc1205b4b0.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "1.38",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:425": {
+  "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca",
+  "oracle_id": "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+  "name": "Path to Exile",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "425",
+  "rarity": "uncommon",
+  "released": "2026-11-13",
+  "mana_cost": "{W}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.50",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "msc:133": {
+  "id": "c3f9b454-97e9-4c77-b37a-e974221ae385",
+  "oracle_id": "fae37e28-e137-4177-b973-fa8b4dd8f409",
+  "name": "Generous Gift",
+  "set": "msc",
+  "set_name": "Marvel Super Heroes Commander",
+  "cn": "133",
+  "rarity": "uncommon",
+  "released": "2026-06-26",
+  "mana_cost": "{2}{W}",
+  "cmc": 3,
+  "type_line": "Instant",
+  "oracle_text": "Destroy target permanent. Its controller creates a 3/3 green Elephant creature token.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/3/c3f9b454-97e9-4c77-b37a-e974221ae385.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "1.47",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "mkm:218": {
+  "id": "4101e3fe-b0e7-4f0f-b9ac-9b61a4d628b3",
+  "oracle_id": "800c258a-cfc4-4a54-a667-065ea8dea69e",
+  "name": "Lightning Helix",
+  "set": "mkm",
+  "set_name": "Murders at Karlov Manor",
+  "cn": "218",
+  "rarity": "uncommon",
+  "released": "2024-02-09",
+  "mana_cost": "{R}{W}",
+  "cmc": 2,
+  "type_line": "Instant",
+  "oracle_text": "Lightning Helix deals 3 damage to any target and you gain 3 life.",
+  "colors": [
+   "R",
+   "W"
+  ],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/1/4101e3fe-b0e7-4f0f-b9ac-9b61a4d628b3.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.31",
+   "usd_foil": "0.32",
+   "usd_etched": null
+  }
+ },
+ "msc:163": {
+  "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb",
+  "oracle_id": "7a2484a9-04fd-41a0-8224-610c1c07ed10",
+  "name": "Blasphemous Act",
+  "set": "msc",
+  "set_name": "Marvel Super Heroes Commander",
+  "cn": "163",
+  "rarity": "rare",
+  "released": "2026-06-26",
+  "mana_cost": "{8}{R}",
+  "cmc": 9,
+  "type_line": "Sorcery",
+  "oracle_text": "This spell costs {1} less to cast for each creature on the battlefield.\nBlasphemous Act deals 13 damage to each creature.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/d/7d4b1d44-126e-4987-9a9f-f0f9627a09cb.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "1.57",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "fdn:721": {
+  "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc",
+  "oracle_id": "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
+  "name": "Boros Charm",
+  "set": "fdn",
+  "set_name": "Foundations",
+  "cn": "721",
+  "rarity": "uncommon",
+  "released": "2024-11-15",
+  "mana_cost": "{R}{W}",
+  "cmc": 2,
+  "type_line": "Instant",
+  "oracle_text": "Choose one —\n• Boros Charm deals 4 damage to target player or planeswalker.\n• Permanents you control gain indestructible until end of turn.\n• Target creature gains double strike until end of turn.",
+  "colors": [
+   "R",
+   "W"
+  ],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/e/0/e0d8c9f6-cbbd-4694-b100-01cfb81036cc.jpg",
+  "finishes": [
+   "foil"
+  ],
+  "prices": {
+   "usd": null,
+   "usd_foil": "3.60",
+   "usd_etched": null
+  }
+ },
+ "frc:25": {
+  "id": "3ffe82a4-584e-4ebd-9551-a745bed01e26",
+  "oracle_id": "4e183439-17d2-47ff-9d99-5e22821d91e3",
+  "name": "Flawless Maneuver",
+  "set": "frc",
+  "set_name": "Reality Fracture Commander",
+  "cn": "25",
+  "rarity": "rare",
+  "released": "2026-10-02",
+  "mana_cost": "{2}{W}",
+  "cmc": 3,
+  "type_line": "Instant",
+  "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCreatures you control gain indestructible until end of turn.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/f/3ffe82a4-584e-4ebd-9551-a745bed01e26.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "7.54",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trk:295": {
+  "id": "a7758cc6-4e18-48a5-8720-5f42b5cd9d31",
+  "oracle_id": "45181cb8-2090-4471-ba90-e5a8f04d525f",
+  "name": "Sacred Foundry",
+  "set": "trk",
+  "set_name": "Star Trek",
+  "cn": "295",
+  "rarity": "rare",
+  "released": "2026-11-13",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land — Mountain Plains",
+  "oracle_text": "({T}: Add {R} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/7/a7758cc6-4e18-48a5-8720-5f42b5cd9d31.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "6.51",
+   "usd_foil": "6.93",
+   "usd_etched": null
+  }
+ },
+ "otj:269": {
+  "id": "85df6b6a-2dcf-4828-a4a8-e07d52e1fddd",
+  "oracle_id": "3f17c60e-923a-4392-9da8-87d9ded009b7",
+  "name": "Inspiring Vantage",
+  "set": "otj",
+  "set_name": "Outlaws of Thunder Junction",
+  "cn": "269",
+  "rarity": "rare",
+  "released": "2024-04-19",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {R} or {W}.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/5/85df6b6a-2dcf-4828-a4a8-e07d52e1fddd.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "2.30",
+   "usd_foil": "2.94",
+   "usd_etched": null
+  }
+ },
+ "trc:514": {
+  "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7",
+  "oracle_id": "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+  "name": "Battlefield Forge",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "514",
+  "rarity": "rare",
+  "released": "2026-11-13",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {R} or {W}. This land deals 1 damage to you.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/d/8df9b92c-7d6b-4ded-a025-6db9750b70a7.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.35",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:518": {
+  "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3",
+  "oracle_id": "d7faa3c8-46cf-46b2-bfa4-89000307cf18",
+  "name": "Clifftop Retreat",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "518",
+  "rarity": "rare",
+  "released": "2026-11-13",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you control a Mountain or a Plains.\n{T}: Add {R} or {W}.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/f/7/f70e40ea-2cec-4896-bc22-3281aadcffe3.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.40",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "soc:401": {
+  "id": "6bd21c9e-de16-4ee9-ae16-6e82b490109d",
+  "oracle_id": "8e7641e1-e814-4d5a-9cb3-71ad2f4ceee8",
+  "name": "Rugged Prairie",
+  "set": "soc",
+  "set_name": "Secrets of Strixhaven Commander",
+  "cn": "401",
+  "rarity": "rare",
+  "released": "2026-04-24",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\n{R/W}, {T}: Add {R}{R}, {R}{W}, or {W}{W}.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/b/6bd21c9e-de16-4ee9-ae16-6e82b490109d.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.33",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "mh1:247": {
+  "id": "c36820fa-ee86-4206-9a0d-737a67cf5208",
+  "oracle_id": "f97fd068-b83a-4621-bf8c-cc96e880ce90",
+  "name": "Sunbaked Canyon",
+  "set": "mh1",
+  "set_name": "Modern Horizons",
+  "cn": "247",
+  "rarity": "rare",
+  "released": "2019-06-14",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "{T}, Pay 1 life: Add {R} or {W}.\n{1}, {T}, Sacrifice this land: Draw a card.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/3/c36820fa-ee86-4206-9a0d-737a67cf5208.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "4.49",
+   "usd_foil": "8.92",
+   "usd_etched": null
+  }
+ },
+ "trc:534": {
+  "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6",
+  "oracle_id": "651dea9c-2375-4e44-8e65-ba8e40f0c0ef",
+  "name": "Furycalm Snarl",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "534",
+  "rarity": "rare",
+  "released": "2026-11-13",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "As this land enters, you may reveal a Mountain or Plains card from your hand. If you don't, this land enters tapped.\n{T}: Add {R} or {W}.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/e/be47f44a-ff02-40a3-afe4-b57071eb75d6.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.35",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "sos:264": {
+  "id": "b34000e9-ff20-4fb4-9d0b-03a172a92457",
+  "oracle_id": "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+  "name": "Sundown Pass",
+  "set": "sos",
+  "set_name": "Secrets of Strixhaven",
+  "cn": "264",
+  "rarity": "rare",
+  "released": "2026-04-24",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {R} or {W}.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/b/3/b34000e9-ff20-4fb4-9d0b-03a172a92457.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "3.11",
+   "usd_foil": "2.87",
+   "usd_etched": null
+  }
+ },
+ "mkc:278": {
+  "id": "4a58a287-e4ca-4c6b-8096-142660cee299",
+  "oracle_id": "e7bb8160-0a4b-4e46-b196-7a19fb388d8e",
+  "name": "Needle Spires",
+  "set": "mkc",
+  "set_name": "Murders at Karlov Manor Commander",
+  "cn": "278",
+  "rarity": "rare",
+  "released": "2024-02-09",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\n{T}: Add {R} or {W}.\n{2}{R}{W}: Until end of turn, this land becomes a 2/1 red and white Elemental creature with double strike. It's still a land.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/a/4a58a287-e4ca-4c6b-8096-142660cee299.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.38",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "msc:268": {
+  "id": "4c62dcfc-4bc8-4551-b3c7-9eec26be3362",
+  "oracle_id": "cf6d10ed-85c3-48f2-8ba0-2960e03b408b",
+  "name": "Spectator Seating",
+  "set": "msc",
+  "set_name": "Marvel Super Heroes Commander",
+  "cn": "268",
+  "rarity": "rare",
+  "released": "2026-06-26",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {R} or {W}.",
+  "colors": [],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/c/4c62dcfc-4bc8-4551-b3c7-9eec26be3362.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "6.52",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "tdc:346": {
+  "id": "65e4de2e-47d2-4967-be31-9df0057a9c74",
+  "oracle_id": "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+  "name": "Castle Ardenvale",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "346",
+  "rarity": "rare",
+  "released": "2025-04-11",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you control a Plains.\n{T}: Add {W}.\n{2}{W}{W}, {T}: Create a 1/1 white Human creature token.",
+  "colors": [],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/5/65e4de2e-47d2-4967-be31-9df0057a9c74.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.61",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "mdd:292": {
+  "id": "09ac862f-0a51-44dd-b86f-9412b8218b13",
+  "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+  "name": "Plains",
+  "set": "mdd",
+  "set_name": "Marvel: Darkhold Destiny",
+  "cn": "292",
+  "rarity": "common",
+  "released": "2027-04-09",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Basic Land — Plains",
+  "oracle_text": "({T}: Add {W}.)",
+  "colors": [],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/0/9/09ac862f-0a51-44dd-b86f-9412b8218b13.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": null,
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "khm:125": {
+  "id": "a15edad1-ff68-4f20-95f6-99fe549bea98",
+  "oracle_id": "b3f7c4ac-b788-4307-9bc3-d99ce310e07c",
+  "name": "Calamity Bearer",
+  "set": "khm",
+  "set_name": "Kaldheim",
+  "cn": "125",
+  "rarity": "rare",
+  "released": "2021-02-05",
+  "mana_cost": "{2}{R}{R}",
+  "cmc": 4,
+  "type_line": "Creature — Giant Berserker",
+  "oracle_text": "If a Giant source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/1/a15edad1-ff68-4f20-95f6-99fe549bea98.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.31",
+   "usd_foil": "0.29",
+   "usd_etched": null
+  },
+  "pt": "3/4"
+ },
+ "otc:83": {
+  "id": "f2a3107d-bb96-45c6-97ac-b6c6b84cbad4",
+  "oracle_id": "17e905ca-c0bd-473d-95a7-e180ba5fea43",
+  "name": "Mirror Entity",
+  "set": "otc",
+  "set_name": "Outlaws of Thunder Junction Commander",
+  "cn": "83",
+  "rarity": "rare",
+  "released": "2024-04-19",
+  "mana_cost": "{2}{W}",
+  "cmc": 3,
+  "type_line": "Creature — Shapeshifter",
+  "oracle_text": "Changeling (This card is every creature type.)\n{X}: Until end of turn, creatures you control have base power and toughness X/X and gain all creature types.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/f/2/f2a3107d-bb96-45c6-97ac-b6c6b84cbad4.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "2.24",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "1/1"
+ },
+ "khm:377": {
+  "id": "4a628052-8175-495f-bfab-eeb3a0388e4e",
+  "oracle_id": "f701ada1-e9e1-42ce-9a62-c11bcec03da7",
+  "name": "Surtland Flinger",
+  "set": "khm",
+  "set_name": "Kaldheim",
+  "cn": "377",
+  "rarity": "rare",
+  "released": "2021-02-05",
+  "mana_cost": "{3}{R}{R}",
+  "cmc": 5,
+  "type_line": "Creature — Giant Berserker",
+  "oracle_text": "Whenever this creature attacks, you may sacrifice another creature. When you do, this creature deals damage equal to the sacrificed creature's power to any target. If the sacrificed creature was a Giant, this creature deals twice that much damage instead.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/a/4a628052-8175-495f-bfab-eeb3a0388e4e.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.31",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "4/6"
+ },
+ "jmp:332": {
+  "id": "368ee4e3-c9eb-4898-99cd-bbe148936f99",
+  "oracle_id": "ae45b04e-c52d-45e1-a752-0b76f64d7c8d",
+  "name": "Hamletback Goliath",
+  "set": "jmp",
+  "set_name": "Jumpstart",
+  "cn": "332",
+  "rarity": "rare",
+  "released": "2020-07-17",
+  "mana_cost": "{6}{R}",
+  "cmc": 7,
+  "type_line": "Creature — Giant Warrior",
+  "oracle_text": "Whenever another creature enters, you may put X +1/+1 counters on this creature, where X is that creature's power.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/6/368ee4e3-c9eb-4898-99cd-bbe148936f99.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.46",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "6/6"
+ },
+ "khm:126": {
+  "id": "e4802e6c-6921-4dac-bf44-7e09d6942b71",
+  "oracle_id": "13efba9f-aedd-4ec0-a387-60c09b887341",
+  "name": "Cinderheart Giant",
+  "set": "khm",
+  "set_name": "Kaldheim",
+  "cn": "126",
+  "rarity": "common",
+  "released": "2021-02-05",
+  "mana_cost": "{5}{R}{R}",
+  "cmc": 7,
+  "type_line": "Creature — Giant Berserker",
+  "oracle_text": "Trample\nWhen this creature dies, it deals 7 damage to a creature an opponent controls chosen at random.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/e/4/e4802e6c-6921-4dac-bf44-7e09d6942b71.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.21",
+   "usd_foil": "0.21",
+   "usd_etched": null
+  },
+  "pt": "7/6"
+ },
+ "tdc:238": {
+  "id": "39938a5a-385b-47ba-a07b-8917cba14fd3",
+  "oracle_id": "fd5ee26c-cc54-4dc0-b611-5cda14354a5e",
+  "name": "Taurean Mauler",
+  "set": "tdc",
+  "set_name": "Tarkir: Dragonstorm Commander",
+  "cn": "238",
+  "rarity": "rare",
+  "released": "2025-04-11",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Creature — Shapeshifter",
+  "oracle_text": "Changeling (This card is every creature type.)\nWhenever an opponent casts a spell, you may put a +1/+1 counter on this creature.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/3/9/39938a5a-385b-47ba-a07b-8917cba14fd3.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.72",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "2/2"
+ },
+ "afc:70": {
+  "id": "d6fc6ed9-740a-4726-8f2c-5d662636f687",
+  "oracle_id": "a1d17244-9c92-4094-9843-d7ee31c85ea4",
+  "name": "Realm-Cloaked Giant // Cast Off",
+  "set": "afc",
+  "set_name": "Forgotten Realms Commander",
+  "cn": "70",
+  "rarity": "mythic",
+  "released": "2021-07-23",
+  "mana_cost": "{5}{W}{W} // {3}{W}{W}",
+  "cmc": 7,
+  "type_line": "Creature — Giant // Sorcery — Adventure",
+  "oracle_text": "",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/d/6/d6fc6ed9-740a-4726-8f2c-5d662636f687.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.24",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "7/7",
+  "faces": [
+   {
+    "name": "Realm-Cloaked Giant",
+    "mana_cost": "{5}{W}{W}",
+    "type_line": "Creature — Giant",
+    "oracle_text": "Vigilance",
+    "pt": "7/7"
+   },
+   {
+    "name": "Cast Off",
+    "mana_cost": "{3}{W}{W}",
+    "type_line": "Sorcery — Adventure",
+    "oracle_text": "Destroy all non-Giant creatures. (Then exile this card. You may cast the creature later from exile.)"
+   }
+  ]
+ },
+ "khm:130": {
+  "id": "a4e125e4-103f-4a68-b85f-1382646da71e",
+  "oracle_id": "86692047-813f-47b1-9f4e-c8b9d5b17b1c",
+  "name": "Doomskar Titan",
+  "set": "khm",
+  "set_name": "Kaldheim",
+  "cn": "130",
+  "rarity": "uncommon",
+  "released": "2021-02-05",
+  "mana_cost": "{4}{R}{R}",
+  "cmc": 6,
+  "type_line": "Creature — Giant Berserker",
+  "oracle_text": "When this creature enters, creatures you control get +1/+0 and gain haste until end of turn.\nForetell {4}{R} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/a/4/a4e125e4-103f-4a68-b85f-1382646da71e.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.23",
+   "usd_foil": "0.35",
+   "usd_etched": null
+  },
+  "pt": "4/4"
+ },
+ "msc:265": {
+  "id": "c0d17d04-cf0b-4918-bfec-b34b0d98a602",
+  "oracle_id": "79ba18fd-f184-43c1-86df-56ee18ce806c",
+  "name": "Secluded Courtyard",
+  "set": "msc",
+  "set_name": "Marvel Super Heroes Commander",
+  "cn": "265",
+  "rarity": "uncommon",
+  "released": "2026-06-26",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type or activate an ability of a creature source of the chosen type.",
+  "colors": [],
+  "color_identity": [],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/0/c0d17d04-cf0b-4918-bfec-b34b0d98a602.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.35",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "trc:418": {
+  "id": "2b0b3a09-6964-4615-bfc5-4835d07cf6f8",
+  "oracle_id": "09cc8709-fe10-472a-b05c-e89f3523018d",
+  "name": "Austere Command",
+  "set": "trc",
+  "set_name": "Star Trek Commander",
+  "cn": "418",
+  "rarity": "rare",
+  "released": "2026-11-13",
+  "mana_cost": "{4}{W}{W}",
+  "cmc": 6,
+  "type_line": "Sorcery",
+  "oracle_text": "Choose two —\n• Destroy all artifacts.\n• Destroy all enchantments.\n• Destroy all creatures with mana value 3 or less.\n• Destroy all creatures with mana value 4 or greater.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/2/b/2b0b3a09-6964-4615-bfc5-4835d07cf6f8.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.59",
+   "usd_foil": null,
+   "usd_etched": null
+  }
+ },
+ "j25:545": {
+  "id": "50569696-be95-47f6-833a-d49b73e84801",
+  "oracle_id": "ab0dfae5-b9d4-417b-8a0d-2525ae3a73b9",
+  "name": "Fiendish Duo",
+  "set": "j25",
+  "set_name": "Foundations Jumpstart",
+  "cn": "545",
+  "rarity": "mythic",
+  "released": "2024-11-15",
+  "mana_cost": "{4}{R}{R}",
+  "cmc": 6,
+  "type_line": "Creature — Devil",
+  "oracle_text": "First strike (This creature deals combat damage before creatures without first strike.)\nIf a source would deal damage to an opponent, it deals double that damage to that player instead.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/5/0/50569696-be95-47f6-833a-d49b73e84801.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "2.00",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "5/5"
+ },
+ "mh3:125": {
+  "id": "6b30243d-511b-47b8-bbed-0395d3de903d",
+  "oracle_id": "2f0dec6c-797f-4dc3-9994-066c00cbf1a4",
+  "name": "Infernal Captor",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "cn": "125",
+  "rarity": "common",
+  "released": "2024-06-14",
+  "mana_cost": "{3}{R}",
+  "cmc": 4,
+  "type_line": "Creature — Devil Rogue",
+  "oracle_text": "Exploit (When this creature enters, you may sacrifice a creature.)\nWhen this creature exploits a creature, gain control of target artifact or creature until end of turn. Untap that permanent. It gains haste until end of turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/b/6b30243d-511b-47b8-bbed-0395d3de903d.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.08",
+   "usd_foil": "0.21",
+   "usd_etched": null
+  },
+  "pt": "3/3"
+ },
+ "snc:105": {
+  "id": "45d3fc69-6c5e-4ede-9f8d-c1cee096a78a",
+  "oracle_id": "e1e0dc37-20c9-4236-ae01-e0891ce83afb",
+  "name": "Devilish Valet",
+  "set": "snc",
+  "set_name": "Streets of New Capenna",
+  "cn": "105",
+  "rarity": "rare",
+  "released": "2022-04-29",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Creature — Devil Warrior",
+  "oracle_text": "Trample, haste\nAlliance — Whenever another creature you control enters, double this creature's power until end of turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/5/45d3fc69-6c5e-4ede-9f8d-c1cee096a78a.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.31",
+   "usd_foil": "0.44",
+   "usd_etched": null
+  },
+  "pt": "1/3"
+ },
+ "jmp:334": {
+  "id": "7bbfd905-8c71-4389-9174-6e84bcbcf05c",
+  "oracle_id": "f02557b0-f422-48cb-875e-2c814c39967d",
+  "name": "Hellrider",
+  "set": "jmp",
+  "set_name": "Jumpstart",
+  "cn": "334",
+  "rarity": "rare",
+  "released": "2020-07-17",
+  "mana_cost": "{2}{R}{R}",
+  "cmc": 4,
+  "type_line": "Creature — Devil",
+  "oracle_text": "Haste\nWhenever a creature you control attacks, this creature deals 1 damage to the player or planeswalker it's attacking.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/b/7bbfd905-8c71-4389-9174-6e84bcbcf05c.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "2.87",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "3/3"
+ },
+ "snc:131": {
+  "id": "71d13f19-482b-4a2e-9692-b7d7caf2f9f5",
+  "oracle_id": "34edbf1b-0826-49f1-a04d-15cc8c543b22",
+  "name": "Witty Roastmaster",
+  "set": "snc",
+  "set_name": "Streets of New Capenna",
+  "cn": "131",
+  "rarity": "common",
+  "released": "2022-04-29",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Creature — Devil Citizen",
+  "oracle_text": "Alliance — Whenever another creature you control enters, this creature deals 1 damage to each opponent.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/7/1/71d13f19-482b-4a2e-9692-b7d7caf2f9f5.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "1.24",
+   "usd_foil": "1.69",
+   "usd_etched": null
+  },
+  "pt": "3/2"
+ },
+ "jmp:26": {
+  "id": "d59ee7a6-3dfa-44c7-8f00-0183137c4d31",
+  "oracle_id": "58cbac5c-d58e-4794-87f3-9563fce1b53f",
+  "name": "Spiteful Prankster",
+  "set": "jmp",
+  "set_name": "Jumpstart",
+  "cn": "26",
+  "rarity": "uncommon",
+  "released": "2020-07-17",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Creature — Devil",
+  "oracle_text": "During your turn, this creature has first strike.\nWhenever another creature dies, this creature deals 1 damage to target player or planeswalker.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/d/5/d59ee7a6-3dfa-44c7-8f00-0183137c4d31.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "0.29",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "3/2"
+ },
+ "ncc:278": {
+  "id": "c62990d7-a337-4fc3-859c-63bc1dade1b9",
+  "oracle_id": "a7da9ec5-f82f-4a6d-9737-06a1556e2dd6",
+  "name": "Zurzoth, Chaos Rider",
+  "set": "ncc",
+  "set_name": "New Capenna Commander",
+  "cn": "278",
+  "rarity": "rare",
+  "released": "2022-04-29",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Legendary Creature — Devil",
+  "oracle_text": "Whenever an opponent draws their first card each turn, if it's not their turn, you create a 1/1 red Devil creature token with \"When this token dies, it deals 1 damage to any target.\"\nWhenever one or more Devils you control attack one or more players, you and those players each draw a card, then discard a card at random.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/6/c62990d7-a337-4fc3-859c-63bc1dade1b9.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "2.04",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "2/3"
+ },
+ "40k:73": {
+  "id": "ccbb3a6d-7e75-46c7-a91f-db4cf8d003af",
+  "oracle_id": "e971249a-64a3-4a9b-9a0c-e9d858ca8a55",
+  "name": "Bloodthirster",
+  "set": "40k",
+  "set_name": "Warhammer 40,000 Commander",
+  "cn": "73",
+  "rarity": "rare",
+  "released": "2022-10-07",
+  "mana_cost": "{5}{R}",
+  "cmc": 6,
+  "type_line": "Creature — Demon",
+  "oracle_text": "Flying, trample\nWhenever this creature deals combat damage to a player, untap it. After this phase, there is an additional combat phase.\nThis creature can't attack a player it has already attacked this turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/c/c/ccbb3a6d-7e75-46c7-a91f-db4cf8d003af.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "25.43",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "6/6"
+ },
+ "40k:78": {
+  "id": "4fe408aa-14d9-4afd-abfe-b5156c5341b7",
+  "oracle_id": "23f86ee2-b1e3-45c2-bfd5-044919033922",
+  "name": "Keeper of Secrets",
+  "set": "40k",
+  "set_name": "Warhammer 40,000 Commander",
+  "cn": "78",
+  "rarity": "rare",
+  "released": "2022-10-07",
+  "mana_cost": "{5}{R}",
+  "cmc": 6,
+  "type_line": "Creature — Demon",
+  "oracle_text": "First strike, haste\nSymphony of Pain — Whenever you cast a spell from anywhere other than your hand, this creature deals damage equal to that spell's mana value to target opponent.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/4/f/4fe408aa-14d9-4afd-abfe-b5156c5341b7.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "7.93",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "6/4"
+ },
+ "clb:162": {
+  "id": "60c1b3da-e8e6-4118-a268-1e3871e6ffee",
+  "oracle_id": "6f931c1e-f1d2-4dc7-a653-c29adfc8fb2c",
+  "name": "Balor",
+  "set": "clb",
+  "set_name": "Commander Legends: Battle for Baldur's Gate",
+  "cn": "162",
+  "rarity": "mythic",
+  "released": "2022-06-10",
+  "mana_cost": "{3}{R}{R}",
+  "cmc": 5,
+  "type_line": "Creature — Demon",
+  "oracle_text": "Flying\nWhenever this creature attacks or dies, choose one or more. Each mode must target a different player.\n• Target opponent draws three cards, then discards three cards at random.\n• Target opponent sacrifices a nontoken artifact of their choice.\n• This creature deals damage to target opponent equal to the number of cards in their hand.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/6/0/60c1b3da-e8e6-4118-a268-1e3871e6ffee.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "4.80",
+   "usd_foil": "5.37",
+   "usd_etched": null
+  },
+  "pt": "5/5"
+ },
+ "40k:77": {
+  "id": "04a1852a-9b23-4834-852e-b018df88f497",
+  "oracle_id": "ea912e4f-c734-4c7b-9e80-8961ca57cdd3",
+  "name": "Herald of Slaanesh",
+  "set": "40k",
+  "set_name": "Warhammer 40,000 Commander",
+  "cn": "77",
+  "rarity": "uncommon",
+  "released": "2022-10-07",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Creature — Demon",
+  "oracle_text": "Locus of Slaanesh — Demon spells you cast cost {2} less to cast.\nOther Demons you control have haste.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/0/4/04a1852a-9b23-4834-852e-b018df88f497.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": "4.51",
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "2/2"
+ },
+ "fra:79": {
+  "id": "8f827e50-0a08-4bc8-98b1-b26c9af15ef2",
+  "oracle_id": "f30a084c-5705-40f5-8e0d-2083d33973c7",
+  "name": "Curse-Marred Demon",
+  "set": "fra",
+  "set_name": "Reality Fracture",
+  "cn": "79",
+  "rarity": "rare",
+  "released": "2026-10-02",
+  "mana_cost": "{2}{R}{R}",
+  "cmc": 4,
+  "type_line": "Creature — Demon",
+  "oracle_text": "Flying, trample\nWhen this creature enters, search your library for a card, put it into your hand, shuffle, then discard a card at random.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/8/f/8f827e50-0a08-4bc8-98b1-b26c9af15ef2.jpg",
+  "finishes": [
+   "nonfoil",
+   "foil"
+  ],
+  "prices": {
+   "usd": "0.57",
+   "usd_foil": "0.97",
+   "usd_etched": null
+  },
+  "pt": "4/4"
  }
 }
