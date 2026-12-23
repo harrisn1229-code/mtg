@@ -318,7 +318,7 @@ export default {
           const top = H.topCard(g, ctx.you);
           if (!top) return;
           if (top.c.types.includes("creature")) {
-            if (yield* g.confirm$(ctx.you, `Territory Culler: reveal ${top.c.name} and put it into your hand?`, ctx.source?.id)) {
+            if (yield* g.confirm$(ctx.you, `Territory Culler: reveal ${top.c.name} and put it into your hand?`, ctx.source?.id, { kind: "may", effects: [] })) {
               g.emit({ t: "reveal", objs: [top.id], player: ctx.you, text: `${g.state.players[ctx.you].name} reveals ${top.c.name}` });
               yield* g.moveTo$(top, "hand", {});
               return;

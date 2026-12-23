@@ -4797,5 +4797,36 @@
    "usd_etched": null
   },
   "pt": "4/4"
+ },
+ "otj:182": {
+  "id": "f79d63e7-a8c6-4750-91c9-c575a4d0561b",
+  "oracle_id": "name:spinewoods armadillo",
+  "name": "Spinewoods Armadillo",
+  "set": "otj",
+  "set_name": "Outlaws of Thunder Junction",
+  "cn": "182",
+  "rarity": "uncommon",
+  "released": "",
+  "mana_cost": "{4}{G}{G}",
+  "cmc": 6,
+  "type_line": "Creature — Armadillo",
+  "oracle_text": "Reach\nWard {3} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)\n{1}{G}, Discard this card: Search your library for a basic land card or a Desert card, reveal it, put it into your hand, then shuffle. You gain 3 life.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "legal_commander": "legal",
+  "img": "https://cards.scryfall.io/normal/front/f/7/f79d63e7-a8c6-4750-91c9-c575a4d0561b.jpg",
+  "finishes": [
+   "nonfoil"
+  ],
+  "prices": {
+   "usd": null,
+   "usd_foil": null,
+   "usd_etched": null
+  },
+  "pt": "7/7"
  }
 }
