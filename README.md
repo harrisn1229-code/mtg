@@ -1,6 +1,6 @@
 # Binder
 
-A Magic: The Gathering collection manager: collection and prices, decks, binders, a wishlist, CSV import/export, and play-testing your decks against an AI. One HTML file, installable, works offline.
+A Magic: The Gathering collection manager: collection and prices, decks, binders, a wishlist, a shopping cart, CSV import/export, and play-testing your decks against an AI. One HTML file, installable, works offline.
 
 Live: https://harrisn1229-code.github.io/mtg/
 
@@ -16,6 +16,15 @@ The Play tab runs your decks against an AI opponent with rules enforced (Command
 ## Wanted page
 
 `wanted.html` is a page to send to a friend: the commons and uncommons the In progress deck still needs, with pictures, by color and type. It works them out from `data/seed.json`, so it updates when a deck is republished. The "Take" sections at the top are hand-picked cards listed in `data/picks.json`; set it to `[]` to hide them.
+
+## Cart
+
+Lists > Cart is what you're about to buy, split between two shops. "Buy missing" on a deck fills it, and any card can be added from its sheet.
+
+- Card Kingdom takes the whole list in one link: its deck builder (`cardkingdom.com/builder?c=1 Sol Ring%0A1 Farseek`) opens with the list filled in, picks the cheapest copy of each card and adds them all to the cart there.
+- eBay has no link like that, so each card opens its own listing, and cards from one seller open together on one page. A card with no picked listing opens a search of top-rated sellers.
+
+`data/cart.json` is the cart Claude publishes: the list, the better shop for each card, Card Kingdom's price and stock, and the picked eBay listings. Edit it with `tools/cart.mjs` (its header lists the commands) and push. The app loads it on its own, or offers it when the cart was changed on the phone since. Changes made on the phone stay on the phone; "Send this list to Claude" passes them back.
 
 ## Publishing decks
 
