@@ -19,12 +19,13 @@ The Play tab runs your decks against an AI opponent with rules enforced (Command
 
 ## Cart
 
-Lists > Cart is what you're about to buy, split between two shops. "Buy missing" on a deck fills it, and any card can be added from its sheet.
+Lists > Cart is what you're about to buy, one section per shop. "Buy missing" on a deck fills it, and any card can be added from its sheet.
 
 - Card Kingdom takes the whole list in one link: its deck builder (`cardkingdom.com/builder?c=1 Sol Ring%0A1 Farseek`) opens with the list filled in, picks the cheapest copy of each card and adds them all to the cart there.
-- eBay has no link like that, so each card opens its own listing, and cards from one seller open together on one page. A card with no picked listing opens a search of top-rated sellers.
+- Two or three big eBay sellers count as shops too (`sellers` in `data/cart.json`: well rated, lots sold, fair prices, one shipping charge). eBay has no link that fills a cart, so the button opens that seller's page showing only your cards.
+- A card none of them has goes under Other eBay sellers and opens its own listing, or a search of top-rated sellers when none is picked.
 
-`data/cart.json` is the cart Claude publishes: the list, the better shop for each card, Card Kingdom's price and stock, and the picked eBay listings. Edit it with `tools/cart.mjs` (its header lists the commands) and push. The app loads it on its own, or offers it when the cart was changed on the phone since. Changes made on the phone stay on the phone; "Send this list to Claude" passes them back.
+Tap a card to buy it from another shop. `data/cart.json` is the cart Claude publishes: the list, those sellers, Card Kingdom's price and stock, and the picked eBay listings. Edit it with `tools/cart.mjs` (its header lists the commands) and push. The app loads it on its own, or offers it when the cart was changed on the phone since. Changes made on the phone stay on the phone; "Send this list to Claude" passes them back.
 
 ## Publishing decks
 

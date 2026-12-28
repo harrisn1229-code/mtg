@@ -8,16 +8,21 @@
                                                        keeping prices and listings already found
      node tools/cart.mjs add "2 Sol Ring" "1 Farseek"  add cards by name ("(set) number" after the name picks a printing)
      node tools/cart.mjs remove "Sol Ring" …           take cards off
-     node tools/cart.mjs move ck|ebay "Sol Ring" …     buy them at the other shop
+     node tools/cart.mjs move ck|ebay "Sol Ring" …     buy them at Card Kingdom, or where their picked listing is
      node tools/cart.mjs ck "Sol Ring" 2.49 "Star Trek Commander" NM 20     what Card Kingdom has: price, edition, condition, stock
      node tools/cart.mjs ck "Shai-Hulud" out                                not in stock there
-     node tools/cart.mjs ebay "Thumper" 880218384331 4.49 0 "Near mint · Dune #2924" [--top] [--seller=name] [--find="Thumper"] [--note="…"]
-                                                       pick a listing: item number, price, shipping, what it is. Moves the card to eBay.
-                                                       --top: top-rated seller. --seller: groups cards that ship together.
-                                                       --find: the name in the listing's title when it isn't the card's own.
-     node tools/cart.mjs show                          both lists, totals and the Card Kingdom link
+     node tools/cart.mjs seller starcitygames "Star City Games" 99.9% 548K 4.99 "set Condition to Near Mint"
+                                                       an eBay seller that counts as a shop, like Card Kingdom: user name, name to show, positive
+                                                       feedback, items sold, shipping for a whole order, and a tip for adding cards there (optional)
+     node tools/cart.mjs seller starcitygames off      stop using them as a shop
+     node tools/cart.mjs ebay "Thumper" 880218384331 4.49 0 "Near mint · Dune #2924" --seller=rng-gamez [--find="Thumper"] [--rating=100%] [--note="…"]
+                                                       pick a listing: item number, price, shipping, what it is. Moves the card to eBay, into that
+                                                       seller's section when they're a shop, else under Other eBay sellers (give their --rating).
+                                                       --find: words in a row in the listing's title that turn up only that copy on the seller's page.
+     node tools/cart.mjs show                          every shop's list, totals and link
 
-   Card Kingdom fills a cart from one link (its deck builder); eBay has no such link, so each card carries a listing. No dependencies. */
+   Card Kingdom fills a cart from one link (its deck builder). eBay has no such link, so keep the cards at two or three big, well-rated
+   sellers: one address opens a seller's page with just these cards on it. No dependencies. */
 
 import { readFileSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
@@ -68,12 +73,14 @@ if (cmd === "new"){
   cart.items = items;
 } else if (cmd === "remove") args.forEach((n) => { const it = find(n); cart.items = cart.items.filter((x) => x !== it); });
 else if (cmd === "move"){ const to = args.shift(); if (to !== "ck" && to !== "ebay") die("Move to ck or ebay."); args.forEach((n) => { find(n).store = to; }); }
-else if (cmd === "ck"){ const [n, price, edition, cond, stock] = args; find(n).ck = price === "out" ? { stock: 0 } : { price: +price, edition, cond, stock: +stock }; }
+else if (cmd === "seller"){
+  const [id, name, rating, sold, ship, tip] = args; if (!/^[\w.-]+$/.test(id || "") || !name) die('Give the user name, then a name, feedback, items sold and shipping, or "off".');
+  cart.sellers = cart.sellers || {}; if (name === "off") delete cart.sellers[id]; else cart.sellers[id] = Object.assign({ name, rating, sold, ship: +ship || 0 }, tip ? { tip } : {});
+} else if (cmd === "ck"){ const [n, price, edition, cond, stock] = args; find(n).ck = price === "out" ? { stock: 0 } : { price: +price, edition, cond, stock: +stock }; }
 else if (cmd === "ebay"){
   const [n, id, price, ship, what] = args, it = find(n); if (!/^\d{9,}$/.test(id || "")) die("Give eBay's item number.");
   it.store = "ebay"; it.ebay = { url: "https://www.ebay.com/itm/" + id, price: +price, ship: +ship || 0, what };
-  if (flags.top) it.ebay.top = true;
-  ["seller", "find", "note"].forEach((k) => { if (typeof flags[k] === "string") it.ebay[k] = flags[k]; });
+  ["seller", "rating", "find", "note"].forEach((k) => { if (typeof flags[k] === "string") it.ebay[k] = flags[k]; });
 } else if (cmd !== "show") die("Unknown command: " + cmd + ". See the top of tools/cart.mjs.");
 
 if (cmd !== "show"){
@@ -83,13 +90,21 @@ if (cmd !== "show"){
   await writeFile(CART, JSON.stringify(head).slice(0, -1) + ',"items":[\n' + items.map((it) => JSON.stringify(it)).join(",\n") + "\n]}\n");
 }
 if (cmd !== "ck" && cmd !== "ebay"){
-  const ck = cart.items.filter((it) => it.store !== "ebay"), eb = cart.items.filter((it) => it.store === "ebay"), seen = new Set();
-  const count = (l) => l.reduce((a, it) => a + it.qty, 0), sum = (l, k) => l.reduce((a, it) => a + ((it[k] || {}).price || 0) * it.qty, 0);
-  const ship = eb.reduce((a, it) => { const l = it.ebay || {}; if (!l.ship || (l.seller && seen.has(l.seller))) return a; seen.add(l.seller); return a + l.ship; }, 0);
+  const sellers = cart.sellers || {}, shopOf = (it) => it.store !== "ebay" ? "ck" : sellers[(it.ebay || {}).seller] ? it.ebay.seller : "ebay";
+  const count = (l) => l.reduce((a, it) => a + it.qty, 0), offer = (it, s) => (s === "ck" ? it.ck : it.ebay) || {};
   const tag = (it) => it.qty + " " + it.name + ((card(it) || {}).flavor_name ? " [" + card(it).flavor_name + "]" : "");
-  console.log("Card Kingdom: " + count(ck) + " cards, " + money(sum(ck, "ck")) + (ck.some((it) => !it.ck) ? " (" + ck.filter((it) => !it.ck).length + " not priced)" : ""));
-  ck.forEach((it) => console.log("  " + tag(it) + (it.ck ? (it.ck.price != null ? "  " + money(it.ck.price) + "  " + it.ck.edition + " " + it.ck.cond : "  OUT OF STOCK") : "")));
-  console.log("eBay: " + count(eb) + " cards, " + money(sum(eb, "ebay") + ship) + " with shipping");
-  eb.forEach((it) => console.log("  " + tag(it) + (it.ebay ? "  " + money(it.ebay.price) + "  " + it.ebay.what + "  " + it.ebay.url : "  NO LISTING YET")));
-  if (ck.length) console.log("\nCard Kingdom link:\nhttps://www.cardkingdom.com/builder?c=" + encodeURIComponent(ck.map((it) => it.qty + " " + ((card(it) || {}).faces?.length && !/^(Instant|Sorcery|Enchantment — Room)/.test(card(it).type_line) ? it.name.split(" // ")[0] : it.name)).join("\n")));
+  let all = 0;
+  ["ck", ...Object.keys(sellers), "ebay"].forEach((s) => {
+    const list = cart.items.filter((it) => shopOf(it) === s).sort((a, b) => (offer(b, s).price || 0) - (offer(a, s).price || 0)); if (!list.length) return;
+    const ship = s === "ck" ? 0 : s === "ebay" ? list.reduce((a, it) => a + (offer(it, s).ship || 0), 0) : sellers[s].ship || 0, sum = list.reduce((a, it) => a + (offer(it, s).price || 0) * it.qty, 0) + ship, none = list.filter((it) => offer(it, s).price == null).length;
+    all += sum;
+    console.log("\n" + (s === "ck" ? "Card Kingdom" : s === "ebay" ? "Other eBay sellers" : sellers[s].name + " (eBay, " + sellers[s].rating + " positive, " + sellers[s].sold + " sold)") + ": " + count(list) + " cards, " + money(sum) + (ship ? " with " + money(ship) + " shipping" : "") + (none ? " (" + none + " not priced)" : ""));
+    list.forEach((it) => { const o = offer(it, s); console.log("  " + tag(it) + (s === "ck" ? (it.ck ? (o.price != null ? "  " + money(o.price) + "  " + o.edition + " " + o.cond : "  OUT OF STOCK") : "") : it.ebay ? "  " + money(o.price) + "  " + o.what + "  " + o.url + (s === "ebay" && o.seller ? "  " + o.seller : "") : "  NO LISTING YET")); });
+    if (s === "ck") console.log("  -> https://www.cardkingdom.com/builder?c=" + encodeURIComponent(list.map((it) => it.qty + " " + ((card(it) || {}).faces?.length && !/^(Instant|Sorcery|Enchantment — Room)/.test(card(it).type_line) ? it.name.split(" // ")[0] : it.name)).join("\n")));
+    else if (s !== "ebay"){
+      const q = "(" + list.map((it) => '"' + (it.ebay.find || it.name.split(" // ")[0]) + '"').join(",") + ")";
+      console.log("  -> https://www.ebay.com/sch/183454/i.html?_nkw=" + encodeURIComponent(q) + "&_ssn=" + s + "&LH_BIN=1&_oac=1&_sop=16&Card%2520Condition=Near%2520Mint%2520or%2520Better&_dcat=183454" + (q.length > 300 ? "   (" + q.length + " characters: the app splits it)" : ""));
+    }
+  });
+  console.log("\nTotal: " + count(cart.items) + " cards, " + money(all));
 }

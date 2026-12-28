@@ -370,14 +370,23 @@
   .prow.cur{background:var(--accent-soft);margin:0 -8px;padding:6px 8px;border-radius:10px}
 
   /* ---------- cart ---------- */
-  .cartcta{padding:14px 16px}
+  .cartbody .panel{margin-top:18px}
+  .cartbody .summary + .panel{margin-top:4px}
+  .shophd{display:flex;align-items:flex-start;gap:12px;padding:14px 16px 0}
+  .shophd.solo{padding-bottom:14px}
+  .shophd .main{flex:1;min-width:0}
+  .shophd h2{margin:0;font-size:19px;font-weight:750;letter-spacing:-.01em;line-height:1.25}
+  .shophd .s{margin-top:2px;font-size:13px;color:var(--muted);line-height:1.4}
+  .shophd .p{flex:none;text-align:right;font-weight:750;font-size:17px;line-height:1.45}
+  .shophd .p small{display:block;font-weight:500;font-size:13px;color:var(--muted)}
+  .cartcta{padding:12px 16px 14px}
   .cartcta .btn{white-space:normal;line-height:1.25;text-align:center;padding:8px 14px}
   .cartcta .btn + .btn{margin-top:8px}
   .cartcta .note{margin:10px 0 0;line-height:1.45}
   .crow{display:flex;align-items:center;min-height:60px;padding:0 14px 0 4px;border-top:.5px solid var(--line)}
   .crow .ck{flex:none;width:44px;height:52px;display:grid;place-items:center}
   .crow .ck i{width:23px;height:23px;border-radius:7px;display:grid;place-items:center;box-shadow:inset 0 0 0 2px var(--faint);color:transparent}
-  .crow .ck[aria-checked="true"] i{background:var(--accent);box-shadow:none;color:var(--on-accent)}
+  .crow .ck[aria-checked="true"] i,.crow [role="radio"][aria-checked="true"] .ck i{background:var(--accent);box-shadow:none;color:var(--on-accent)}
   .crow .ck svg.i{width:15px;height:15px;stroke-width:3.2}
   .crow .body{flex:1;min-width:0;display:flex;align-items:center;gap:10px;min-height:56px;text-align:left}
   .crow .thumb{flex:none;width:34px} .crow .thumb .ph{display:none}
@@ -391,16 +400,13 @@
   .crow.seen .go{color:var(--ok)}
   .crow.off .body{opacity:.45}
   .crow.off .n{text-decoration:line-through}
-  .cartsell{background:var(--surface-2)}
+  .crow [role="radio"]{gap:0;min-height:60px;padding:6px 0} .crow [role="radio"] .ck i{border-radius:50%} .crow [role="radio"] .s{white-space:normal;line-height:1.35}
+  .crow [role="radio"] .p{padding-left:10px}
+  .box.gap{margin-top:12px}
+  .buyfrom .crow{padding:0;margin-left:-10px} .buyfrom .crow:first-child{border-top:0}
   .offer{margin:8px 0 14px}
   .offer .btn-row{margin-top:12px}
   .offer p{margin:4px 0 0}
-  .seg.full{display:grid;width:100%;margin:2px 0 12px}
-  .shopline{display:flex;align-items:center;gap:12px;min-height:58px;padding:8px 0;border-top:.5px solid var(--line);color:var(--text);text-decoration:none}
-  .shopline .main{flex:1;min-width:0}
-  .shopline b{display:block}
-  .shopline small{display:block;font-size:13px;color:var(--muted);line-height:1.4}
-  .shopline svg.i{color:var(--accent-text)}
 
   /* ---------- decks ---------- */
   .decks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;padding-top:8px}
@@ -1408,7 +1414,7 @@
     }).join("") + "</div>";
     // actions
     const ci = cartFind(c, sheetFinish(c));
-    html += '<div class="acts">' + (ci ? '<button class="btn soft wide" data-act="goCart">' + ICON.cart + "In your cart ×" + ci.qty + " · " + SHOP[ci.store] + "</button>" : '<button class="btn soft wide" data-act="cartAdd">' + ICON.cart + "Add to cart</button>") +
+    html += '<div class="acts">' + (ci ? '<button class="btn soft wide" data-act="goCart">' + ICON.cart + "In your cart ×" + ci.qty + " · " + esc(shopLabel(shopOf(ci))) + "</button>" : '<button class="btn soft wide" data-act="cartAdd">' + ICON.cart + "Add to cart</button>") +
       '<button class="btn" data-act="prints">' + ICON.prints + "Other printings</button>" +
       '<a class="btn" href="https://scryfall.com/card/' + encodeURIComponent(c.set) + "/" + encodeURIComponent(c.cn) + '" target="_blank" rel="noopener">' + ICON.ext + "Scryfall</a>" +
       '<a class="btn" href="' + esc(ckSearchUrl(c)) + '" target="_blank" rel="noopener">' + ICON.ext + "Card Kingdom</a>" +
@@ -1982,13 +1988,17 @@
   };
 
   /* ============================ cart ============================ */
-  // What you're about to buy, split between two shops. Card Kingdom's deck builder takes a whole list in one link and
-  // puts the cheapest copy of each card in your cart there. eBay has no link like that, so each card opens its listing.
-  // data/cart.json is the cart Claude publishes: the list, the better shop for each card, Card Kingdom's price and stock,
-  // and a picked eBay listing. It loads on its own unless you've changed your cart here since; then the cart screen offers it.
-  const SHOP = { ck: "Card Kingdom", ebay: "eBay" };
+  // What you're about to buy, split by shop. Card Kingdom's deck builder takes a whole list in one link and puts the cheapest
+  // copy of each card in your cart there. A few big eBay sellers count as shops too: eBay has no link that fills a cart, but
+  // one address opens a seller's page with just your cards on it. A card no shop has gets a single listing from someone else.
+  // data/cart.json is the cart Claude publishes: the list, those sellers, Card Kingdom's price and stock, and a picked eBay
+  // listing. It loads on its own unless you've changed your cart here since; then the cart screen offers it.
   const COND = { NM: "near mint", EX: "lightly played", VG: "moderately played", G: "heavily played" };
   const CK_MAX = 100; // cards per Card Kingdom link, so the address stays a safe length
+  const CK_FREE = 75; // US orders ship free from here up
+  const EBAY_MAX = 300; // characters in one eBay search, which is what a seller's page of your cards is
+  const sellers = () => state.cart.sellers || {};
+  const shopLabel = (s) => s === "ck" ? "Card Kingdom" : (sellers()[s] || {}).name || "eBay";
   let cartPub = null, cartChecked = 0;
   // A Secret Lair, renamed or foil printing is its own line, because you want that copy. Anything else is any printing.
   const isSpecial = (c, finish) => !!(c.flavor_name || c.set === "sld" || finish === "foil" || finish === "etched");
@@ -1996,8 +2006,9 @@
   const cartById = (id) => state.cart.items.find((it) => it.id === id) || null;
   const cartFind = (c, finish) => cartById(cartIdOf(c, finish));
   const cartName = (it) => { const c = getCard(it.k); return c ? displayName(c) : it.name; };
-  const cartItems = (shop) => state.cart.items.filter((it) => it.on && (!shop || it.store === shop));
-  const cartCount = () => cartItems().reduce((a, it) => a + it.qty, 0);
+  const cartItems = (shop) => state.cart.items.filter((it) => it.on && (!shop || shopOf(it) === shop));
+  const qtyOf = (items) => items.reduce((a, it) => a + it.qty, 0);
+  const cartCount = () => qtyOf(cartItems());
   const sheetFinish = (c) => { const x = curDeckEntry(); const f = c.finishes && c.finishes.length ? c.finishes : ["nonfoil"]; return x && f.indexOf(x.e.finish) >= 0 ? x.e.finish : f.indexOf("nonfoil") >= 0 ? "nonfoil" : f[0]; };
   function cartEdited(){ state.cart.edited = true; save("cart"); refresh(); }
   function drawCartBadge(){
@@ -2015,20 +2026,24 @@
   }
 
   /* ---------- shop info ---------- */
-  // Price at the item's shop when Claude has checked it, else the market price (shown with a ~).
-  function shopInfo(it, shop){ return (state.cart.info[it.id] || {})[shop || it.store] || null; }
-  function listing(it){ const l = shopInfo(it, "ebay"); return l && /^https:\/\/www\.ebay\.com\/itm\/\d+$/.test(l.url || "") ? l : null; }
+  // The picked eBay listing, and which shop that makes it: its seller when that seller counts as a shop, else "ebay".
+  function listing(it){ const l = (state.cart.info[it.id] || {}).ebay; return l && /^https:\/\/www\.ebay\.com\/itm\/\d+$/.test(l.url || "") ? l : null; }
+  const listedAt = (it) => { const l = listing(it); return !l ? "" : sellers()[l.seller] ? l.seller : "ebay"; };
+  // Where a card is being bought: "ck", one of those sellers, or "ebay" for anyone else (`any` when you chose that yourself).
+  const shopOf = (it) => it.store === "ck" || sellers()[it.store] ? it.store : (!it.any && listedAt(it)) || "ebay";
+  const offerAt = (it, s) => s === "ck" ? (state.cart.info[it.id] || {}).ck || null : listedAt(it) === s ? listing(it) : null;
+  // Price at the card's shop when Claude has checked it, else the market price (shown with a ~).
   function cartPrice(it){
-    const i = shopInfo(it);
-    if (i && i.price != null) return { p: i.price, sure: true };
+    const o = offerAt(it, shopOf(it));
+    if (o && o.price != null) return { p: o.price, sure: true };
     const c = getCard(it.k);
     return { p: c ? cardPrice(c, it.finish) : null, sure: false };
   }
-  // Shipping is only known for picked eBay listings; copies from the same seller ship together.
+  // A seller ships everything you buy from them together. Anyone else is one listing, one shipping charge.
   function cartShip(items){
-    const seen = new Set(); let t = 0;
-    items.forEach((it) => { const l = it.store === "ebay" && listing(it); if (!l || !l.ship) return; if (l.seller){ if (seen.has(l.seller)) return; seen.add(l.seller); } t += l.ship; });
-    return t;
+    const by = {};
+    items.forEach((it) => { const s = shopOf(it); if (s === "ebay") by[it.id] = (offerAt(it, s) || {}).ship || 0; else if (s !== "ck") by[s] = sellers()[s].ship || 0; });
+    return Object.values(by).reduce((a, n) => a + n, 0);
   }
   const cartTotal = (items) => items.reduce((a, it) => a + (cartPrice(it).p || 0) * it.qty, 0) + cartShip(items);
   const cartLine = (it) => { const c = getCard(it.k); return it.qty + " " + (c ? shopName(c) : it.name); };
@@ -2040,10 +2055,26 @@
     }
     return out;
   }
-  const ebayLink = (it) => { const l = listing(it); return l ? l.url : ebayUrl(getCard(it.k) || { name: it.name }); };
-  // One seller's page with just these cards. `find` is the name in the listing's title when it isn't the card's own (Thumper, Crysknife…).
-  const sellerUrl = (seller, items) => "https://www.ebay.com/sch/183454/i.html?_nkw=" + encodeURIComponent("(" + items.map((it) => '"' + ((listing(it) || {}).find || cartLine(it).replace(/^\d+ /, "").replace(/ \/\/ .*/, "")).replace(/"/g, "") + '"').join(",") + ")") + "&_ssn=" + encodeURIComponent(seller) + "&LH_BIN=1&_sop=15&_oac=1";
-  const cartAsk = () => "Build my card cart from this list. Check Card Kingdom's prices and stock, find eBay listings where eBay is cheaper or Card Kingdom is out, then update the cart in my cards app.\n\n" + cartItems().map((it) => { const c = getCard(it.k); return cartLine(it) + (c && isSpecial(c, it.finish) ? " (" + c.set + ") " + c.cn + (it.finish !== "nonfoil" ? " " + it.finish : "") : ""); }).join("\n");
+  // A seller's page with just these cards, in as many links as the length of a search needs. `find` is what the listing's
+  // title says, for when the card's own name would turn up more than the picked copy (or nothing: Thumper, Crysknife…).
+  function sellerLinks(s, items){
+    const out = [], own = (it) => (offerAt(it, s) || {}).find;
+    items.forEach((it) => {
+      const w = '"' + (own(it) || cartLine(it).replace(/^\d+ /, "").replace(/ \/\/ .*/, "")).replace(/"/g, "") + '"', last = out[out.length - 1];
+      if (last && last.q.length + w.length + 3 <= EBAY_MAX){ last.q += "," + w; last.items.push(it); } else out.push({ q: w, items: [it] });
+    });
+    return out.map((p) => ({ n: qtyOf(p.items), url: "https://www.ebay.com/sch/183454/i.html?_nkw=" + encodeURIComponent(p.items.length > 1 ? "(" + p.q + ")" : p.q) + "&_ssn=" + encodeURIComponent(s) +
+      "&LH_BIN=1&_oac=1&_sop=" + (p.items.every(own) ? 16 : 15) + "&Card%2520Condition=Near%2520Mint%2520or%2520Better&_dcat=183454" }));
+  }
+  function shopLink(it, s){
+    const o = offerAt(it, s), c = getCard(it.k) || { name: it.name };
+    return s === "ck" ? ckSearchUrl(c) : o ? o.url : sellers()[s] ? sellerLinks(s, [it])[0].url : ebayUrl(c);
+  }
+  function cartAsk(){
+    const own = Object.keys(sellers()).map(shopLabel);
+    return "Build my card cart from this list. Use Card Kingdom" + (own.length ? " and my eBay shops (" + own.join(", ") + ")" : " and one or two big, well-rated eBay sellers") + ", keep as many cards as you can at each, and only pick another seller for a card none of them has. Check prices and stock, then update the cart in my cards app.\n\n" +
+      cartItems().map((it) => { const c = getCard(it.k); return cartLine(it) + (c && isSpecial(c, it.finish) ? " (" + c.set + ") " + c.cn + (it.finish !== "nonfoil" ? " " + it.finish : "") : ""); }).join("\n");
+  }
 
   /* ---------- filling it ---------- */
   function deckMissing(d){ return d.entries.map((e) => ({ e, c: getCard(e.set + ":" + e.cn) })).filter((r) => { if (!r.c) return false; const s = ownState(r.c, r.e, d); return s === "miss" || s === "busy"; }); }
@@ -2072,7 +2103,7 @@
   const pubKey = (p) => p.set && p.cn ? p.set + ":" + p.cn : localByName(p.name) || "";
   // Prices and listings from a published cart, kept for any of those cards you add later.
   function cartInfo(pub){
-    const C = state.cart; C.info = {}; C.checked = pub.checked || "";
+    const C = state.cart; C.info = {}; C.checked = pub.checked || ""; C.sellers = pub.sellers || {};
     pub.items.forEach((p) => { const c = getCard(pubKey(p)); C.info[c ? cartIdOf(c, p.finish) : "n:" + fold(p.name)] = { store: p.store, ck: p.ck, ebay: p.ebay }; });
   }
   async function cartLoad(pub, quiet){
@@ -2096,32 +2127,46 @@
     let pub; try { const r = await fetch("data/cart.json", { cache: "no-store" }); if (!r.ok) return; pub = await r.json(); } catch(e){ return; }
     if (!pub || pub.app !== "mtg-cart" || !Array.isArray(pub.items)) return;
     cartChecked = Date.now(); cartPub = pub;
+    if (pub.sellers && JSON.stringify(pub.sellers) !== JSON.stringify(state.cart.sellers)){ state.cart.sellers = pub.sellers; save("cart"); refresh(); }
     if (!pub.items.length || pub.updated === state.cart.seed) return;
     if (state.cart.items.length && state.cart.edited){ if (cur.name === "cart") refresh(); return; }
     await cartLoad(pub);
   }
 
   /* ---------- cart screen ---------- */
-  function cartRow(it, shared){
-    const c = getCard(it.k), i = shopInfo(it), pr = cartPrice(it), l = it.store === "ebay" ? listing(it) : null, spec = c && isSpecial(c, it.finish);
+  function cartRow(it, s){
+    const c = getCard(it.k), o = offerAt(it, s), pr = cartPrice(it), spec = c && isSpecial(c, it.finish), one = s === "ebay" && o;
     const warn = (t) => '<span class="warn">' + t + "</span>";
     const sub = it.have ? warn("You have this now")
-      : it.store === "ck" ? (i && i.stock === 0 ? warn("Not in stock at last check") : spec && !(i && i.edition) ? warn("Will be the cheapest printing") : i && i.edition ? (i.cond && i.cond !== "NM" ? cap(COND[i.cond] || esc(i.cond)) + " · " : "") + esc(i.edition) : "Any printing")
-      : l ? esc(l.what || "Picked listing") : "Opens a search, top-rated sellers";
-    const link = it.store === "ebay" ? '<a class="go" href="' + esc(ebayLink(it)) + '" target="_blank" rel="noopener" data-seen="' + esc(it.id) + '" aria-label="Open ' + esc(cartName(it)) + ' on eBay">' + (it.seen ? ICON.check : ICON.ext) + "</a>" : "";
+      : s === "ck" ? (o && o.stock === 0 ? warn("Not in stock at last check") : spec && !(o && o.edition) ? warn("Will be the cheapest printing") : o && o.edition ? (o.cond && o.cond !== "NM" ? cap(COND[o.cond] || esc(o.cond)) + " · " : "") + esc(o.edition) : "Any printing")
+      : o ? esc(one && o.seller ? o.seller + (o.rating ? " (" + o.rating + ")" : "") : (o.what || "Picked listing").replace(/^Near mint · /, "")) : s === "ebay" ? "Opens a search, top-rated sellers" : "Not checked there yet";
+    const link = s === "ck" ? "" : '<a class="go" href="' + esc(shopLink(it, s)) + '" target="_blank" rel="noopener" data-seen="' + esc(it.id) + '" aria-label="Open ' + esc(cartName(it)) + ' on eBay">' + (it.seen ? ICON.check : ICON.ext) + "</a>";
     return '<div class="crow' + (it.on ? "" : " off") + (it.seen ? " seen" : "") + '"><button class="ck" role="checkbox" aria-checked="' + !!it.on + '" data-act="cartOn" data-id="' + esc(it.id) + '" aria-label="Buy ' + esc(cartName(it)) + '"><i>' + ICON.check + "</i></button>" +
       '<button class="body" data-act="cartItem" data-id="' + esc(it.id) + '"><span class="thumb">' + cimg(c, "small") + '</span><span class="main"><div class="n">' + (it.qty > 1 ? it.qty + "× " : "") + esc(cartName(it)) + '</div><div class="s">' + sub + "</div></span>" +
-      '<span class="p">' + (pr.p == null ? "—" : (pr.sure ? "" : "~") + money(pr.p * it.qty)) + (l && shared !== true ? "<small>" + (l.ship ? "+" + money(l.ship) : "free ship") + "</small>" : "") + "</span></button>" + link + "</div>";
+      '<span class="p">' + (pr.p == null ? "—" : (pr.sure ? "" : "~") + money(pr.p * it.qty)) + (one ? "<small>" + (o.ship ? "+" + money(o.ship) : "free ship") + "</small>" : "") + "</span></button>" + link + "</div>";
+  }
+  // One shop: who it is, one button for all your cards there, the cards, and "I ordered these".
+  function shopPanel(s, list){
+    const on = list.filter((it) => it.on), n = qtyOf(on), sel = sellers()[s];
+    const links = !on.length ? [] : s === "ck" ? ckLinks(on) : sel ? sellerLinks(s, on) : [];
+    const about = s === "ck" ? [cartTotal(on) >= CK_FREE ? "Free shipping" : "Free shipping over $" + CK_FREE] : sel ? ["eBay · " + esc(sel.rating) + " positive · " + esc(sel.sold) + " sold", sel.ship ? money(sel.ship) + " shipping for the whole order" : "Free shipping"] : ["Cards none of your shops have. Each one opens its listing."];
+    const label = (l, i) => s === "ck" ? "Fill my Card Kingdom cart" + (links.length > 1 ? ", part " + (i + 1) + " of " + links.length : "") : links.length > 1 ? "Open " + (i ? "the next " : "the first ") + plural(l.n, "card") : "Open my " + plural(n, "card").replace(/^1 /, "") + " there";
+    const how = s === "ck" ? "There, tap <b>Find Cards</b>, then <b>Add Items to Cart</b>. It picks the cheapest copy of each card. Untick “G (Heavy Play)” first to skip worn ones."
+      : (n > 1 ? "They're all on one page. Open each one" : "Open it there") + (sel && sel.tip ? ", " + esc(sel.tip) + ", then" : " and") + " tap <b>Add to cart</b>.";
+    return '<div class="panel"><div class="shophd' + (links.length ? "" : " solo") + '"><div class="main"><h2>' + (sel || s === "ck" ? esc(shopLabel(s)) : "Other eBay sellers") + "</h2>" + about.map((t) => '<div class="s">' + t + "</div>").join("") + '</div><div class="p num">' + money(cartTotal(on)) + "<small>" + plural(n, "card") + "</small></div></div>" +
+      (links.length ? '<div class="cartcta">' + links.map((l, i) => '<a class="btn pri block" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + label(l, i) + "</a>").join("") + '<p class="note">' + how + "</p></div>" : "") +
+      list.map((it) => cartRow(it, s)).join("") +
+      (n ? '<button class="row" data-act="cartOrdered" data-v="' + esc(s) + '">' + ICON.check + '<div class="main"><div class="t">I ordered these</div><div class="s">Moves them to your collection</div></div></button>' : "") + "</div>";
   }
   const cartScreen = {
     mount(){
-      $("screen").innerHTML = topbar({ title: "Cart", back: "#/lists", backLabel: "Lists", actions: '<button class="icon-btn" data-act="cartMenu" aria-label="Cart options">' + ICON.dots + "</button>" }) + '<div class="page narrow" id="cartBody"></div>';
+      $("screen").innerHTML = topbar({ title: "Cart", back: "#/lists", backLabel: "Lists", actions: '<button class="icon-btn" data-act="cartMenu" aria-label="Cart options">' + ICON.dots + "</button>" }) + '<div class="page narrow cartbody" id="cartBody"></div>';
       cartScreen.update();
       syncCart(true).catch(() => {});
     },
     update(){
       const box = $("cartBody"); if (!box) return;
-      const C = state.cart, on = cartItems(), any = (s) => C.items.some((it) => it.store === s);
+      const C = state.cart;
       let h = "";
       if (cartPub && cartPub.items.length && cartPub.updated !== C.seed && C.items.length && C.edited)
         h += '<div class="panel pad offer"><b>Claude has a newer cart</b><p class="note">' + (cartPub.title ? esc(cartPub.title) + " · " : "") + plural(cartPub.items.reduce((a, p) => a + (p.qty || 1), 0), "card") + '. Using it replaces the list below.</p><div class="btn-row"><button class="btn sm pri" data-act="cartUse">Use it</button><button class="btn sm" data-act="cartKeep">Keep mine</button></div></div>';
@@ -2130,40 +2175,27 @@
         box.innerHTML = h + emptyHtml("Your cart is empty", "Add the cards a deck is missing, or open any card and tap Add to cart.", "<br>" + (d ? deckCartBtn(d).replace("missing<", "missing for " + esc(shortDeck(d.name)) + "<").replace("btn sm soft", "btn pri") : '<a class="btn pri" href="#/decks">Your decks</a>'));
         return;
       }
-      h += '<div class="summary num"><span><b>' + cartCount() + "</b> card" + (cartCount() === 1 ? "" : "s") + "</span><span>about <b>" + money(cartTotal(on)) + "</b></span>" + (C.checked ? "<span>checked " + esc(fmtDate(C.checked)) + "</span>" : "") + "</div>";
-      const head = (s) => { const l = cartItems(s); return '<div class="sect"><h2>' + SHOP[s] + '</h2><span class="r num">' + plural(l.reduce((a, it) => a + it.qty, 0), "card") + " · " + money(cartTotal(l)) + "</span></div>"; };
-      const foot = (s) => cartItems(s).length ? '<button class="row" data-act="cartOrdered" data-v="' + s + '">' + ICON.check + '<div class="main"><div class="t">I ordered these</div><div class="s">Moves them to your collection</div></div></button>' : "";
+      h += '<div class="summary num"><span><b>' + cartCount() + "</b> card" + (cartCount() === 1 ? "" : "s") + "</span><span>about <b>" + money(cartTotal(cartItems())) + "</b></span>" + (C.checked ? "<span>checked " + esc(fmtDate(C.checked)) + "</span>" : "") + "</div>";
       const byPrice = (a, b) => (b.on - a.on) || (cartPrice(b).p || 0) - (cartPrice(a).p || 0) || cartName(a).localeCompare(cartName(b));
-      if (any("ck")){
-        const links = ckLinks(cartItems("ck"));
-        h += head("ck") + '<div class="panel">' + (links.length ? '<div class="cartcta">' + links.map((l, i) => '<a class="btn pri block" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + (links.length > 1 ? "Fill my Card Kingdom cart, part " + (i + 1) + " of " + links.length : "Fill my Card Kingdom cart") + "</a>").join("") +
-          '<p class="note">There, tap <b>Find Cards</b>, then <b>Add Items to Cart</b>. It picks the cheapest copy of each card. Untick “G (Heavy Play)” first to skip worn ones.</p></div>' : "") +
-          C.items.filter((it) => it.store === "ck").sort(byPrice).map((it) => cartRow(it)).join("") + foot("ck") + "</div>";
-      }
-      if (any("ebay")){
-        const list = C.items.filter((it) => it.store === "ebay"), sellerOf = (it) => (listing(it) || {}).seller || "";
-        const bySeller = {}; list.forEach((it) => { const s = sellerOf(it); if (s) (bySeller[s] = bySeller[s] || []).push(it); });
-        const groups = Object.keys(bySeller).filter((s) => bySeller[s].filter((it) => it.on).length > 1), rest = list.filter((it) => groups.indexOf(sellerOf(it)) < 0).sort(byPrice);
-        const order = groups.reduce((a, s) => a.concat(bySeller[s].sort(byPrice)), []).concat(rest), live = order.filter((it) => it.on), next = live.find((it) => !it.seen), done = live.filter((it) => it.seen).length;
-        h += head("ebay") + '<div class="panel">' + (live.length ? '<div class="cartcta">' + (next ? '<a class="btn pri block" href="' + esc(ebayLink(next)) + '" target="_blank" rel="noopener" data-seen="' + esc(next.id) + '">' + (done ? "Next" : "Start") + ": " + esc(cartName(next)) + "</a>" : '<button class="btn block" data-act="cartUnsee">All opened. Start over</button>') +
-          '<p class="note">' + (done ? "<b>" + done + " of " + live.length + " opened.</b> " : "") + "eBay can't be filled from a list, so each card opens its own listing. Tap <b>Add to cart</b> there, then come back for the next.</p></div>" : "") +
-          groups.map((s) => { const g = bySeller[s].filter((it) => it.on); return '<a class="row cartsell" href="' + esc(sellerUrl(s, g)) + '" target="_blank" rel="noopener" data-seen="' + esc(g.map((it) => it.id).join("|")) + '"><div class="main"><div class="t">See all ' + g.length + " on one page · " + (listing(g[0]).ship ? money(listing(g[0]).ship) + " shipping" : "free shipping") + '</div><div class="s">' + esc(s) + "</div></div>" + ICON.ext + "</a>" + bySeller[s].map((it) => cartRow(it, true)).join(""); }).join("") +
-          (groups.length && rest.length ? '<div class="row cartsell"><div class="main"><div class="s">Other sellers</div></div></div>' : "") + rest.map((it) => cartRow(it)).join("") + foot("ebay") + "</div>";
-      }
-      h += '<div class="sect"><h2>Claude</h2></div><div class="panel"><a class="row" data-ask href="' + esc("https://claude.ai/new?q=" + encodeURIComponent(cartAsk())) + '" target="_blank" rel="noopener">' + ICON.share + '<div class="main"><div class="t">Send this list to Claude</div><div class="s">Checks prices and finds listings. Also copies the list.</div></div>' + ICON.chev + "</a></div>" +
+      ["ck"].concat(Object.keys(sellers()), "ebay").forEach((s) => { const list = C.items.filter((it) => shopOf(it) === s).sort(byPrice); if (list.length) h += shopPanel(s, list); });
+      h += '<div class="sect"><h2>Claude</h2></div><div class="panel"><a class="row" data-ask href="' + esc("https://claude.ai/new?q=" + encodeURIComponent(cartAsk())) + '" target="_blank" rel="noopener">' + ICON.share + '<div class="main"><div class="t">Send this list to Claude</div><div class="s">Rechecks prices at your shops</div></div>' + ICON.chev + "</a></div>" +
         '<p class="note" style="margin-top:10px">A ~ is the market price from Scryfall, not a shop price. Tap a card to change how many, switch shops or remove it.</p>';
       box.innerHTML = h;
     },
   };
   function cartItemHtml(id){
     const it = cartById(id); if (!it) return '<h2 id="sheetTitle">Not in your cart</h2>';
-    const c = getCard(it.k), ck = shopInfo(it, "ck"), l = listing(it), spec = c && isSpecial(c, it.finish);
-    const line = (url, title, text) => '<a class="shopline" href="' + esc(url) + '" target="_blank" rel="noopener"><span class="main"><b>' + title + "</b><small>" + text + "</small></span>" + ICON.ext + "</a>";
+    const c = getCard(it.k), at = shopOf(it), spec = c && isSpecial(c, it.finish);
+    const shop = (s) => {
+      const o = offerAt(it, s), priced = o && o.price != null, name = s === "ebay" ? (o && o.seller ? o.seller + " on eBay" : "Any eBay seller") : shopLabel(s);
+      const text = s === "ck" ? (priced ? esc(o.edition) + " · " + (COND[o.cond] || esc(o.cond)) + (o.stock ? " · " + o.stock + " in stock" : "") : o ? "Not in stock at last check" : "The cheapest copy they have")
+        : o ? esc(o.what || "Picked listing") + (o.note ? "<br>" + esc(o.note) : "") : s === "ebay" ? "Top-rated sellers, cheapest first" : "Not checked there yet";
+      return '<div class="crow"><button class="body" role="radio" aria-checked="' + (s === at) + '" data-act="cartStore" data-id="' + esc(id) + '" data-v="' + esc(s) + '"><span class="ck"><i>' + ICON.check + '</i></span><span class="main"><div class="n">' + esc(name) + '</div><div class="s">' + text + '</div></span><span class="p">' + (priced ? money(o.price) + (s === "ebay" ? "<small>" + (o.ship ? "+" + money(o.ship) : "free ship") + "</small>" : "") : "") + "</span></button>" +
+        '<a class="go" href="' + esc(shopLink(it, s)) + '" target="_blank" rel="noopener" aria-label="See it at ' + esc(name) + '">' + ICON.ext + "</a></div>";
+    };
     return '<h2 id="sheetTitle">' + esc(cartName(it)) + '</h2><p class="lead">' + (spec ? esc((c.flavor_name ? c.name + " · " : "") + c.set_name + " #" + c.cn + (it.finish !== "nonfoil" ? " · " + FINISH_LABEL[it.finish] : "")) : "Any printing") + "</p>" +
-      '<div class="seg full" role="group" aria-label="Buy from">' + Object.keys(SHOP).map((s) => '<button data-act="cartStore" data-id="' + esc(id) + '" data-v="' + s + '" aria-pressed="' + (it.store === s) + '">' + SHOP[s] + "</button>").join("") + "</div>" +
-      '<div class="box"><div class="qrow" style="border-top:0"><div class="lbl">How many</div>' + stepper("cartQty", id, it.qty, "How many to buy") + "</div>" +
-      (c ? line(ckSearchUrl(c), "Card Kingdom" + (ck && ck.price != null ? " · " + money(ck.price) : ""), ck ? (ck.price != null ? esc(ck.edition) + " · " + (COND[ck.cond] || esc(ck.cond)) + (ck.stock ? " · " + ck.stock + " in stock" : "") : "Not in stock at last check") : "Every printing they have") : "") +
-      line(ebayLink(it), "eBay" + (l ? " · " + money(l.price) + (l.ship ? " + " + money(l.ship) + " shipping" : ", free shipping") : ""), l ? esc(l.what || "Picked listing") + " · " + (l.top ? "top-rated seller" : "seller isn't top-rated, so check their feedback") + (l.note ? "<br>" + esc(l.note) : "") : "Top-rated sellers, cheapest first") + "</div>" +
+      '<div class="box"><h3 id="buyFrom">Buy it from</h3><div class="buyfrom" role="radiogroup" aria-labelledby="buyFrom">' + ["ck"].concat(Object.keys(sellers()), "ebay").map(shop).join("") + "</div></div>" +
+      '<div class="box gap"><div class="qrow" style="border-top:0"><div class="lbl">How many</div>' + stepper("cartQty", id, it.qty, "How many to buy") + "</div></div>" +
       '<div class="sheet-actions">' + (c ? '<button class="btn" data-act="cartCard" data-id="' + esc(id) + '">Card details</button>' : "") + '<button class="btn danger" data-act="cartRemove" data-id="' + esc(id) + '">Remove</button></div>';
   }
   function cartMenu(){
@@ -2177,7 +2209,7 @@
   }
   async function cartOrdered(shop){
     const list = cartItems(shop).filter((it) => getCard(it.k)), n = list.reduce((a, it) => a + it.qty, 0); if (!n) return;
-    if (!(await confirmSheet({ title: "Move " + plural(n, "card") + " to your collection?", message: "Do this once you've placed the " + SHOP[shop] + " order. They leave the cart and count as owned, as the printings your deck lists.", ok: "Move them" }))) return;
+    if (!(await confirmSheet({ title: "Move " + plural(n, "card") + " to your collection?", message: "Do this once you've placed the " + shopLabel(shop) + " order. They leave the cart and count as owned, as the printings your deck lists.", ok: "Move them" }))) return;
     withUndo("Added " + plural(n, "card") + " to your collection.", () => {
       list.forEach((it) => {
         const c = ensureCard(it.k) || getCard(it.k); if (!c) return;
@@ -3001,11 +3033,10 @@
     cartOn: (el) => { const it = cartById(el.dataset.id); if (it){ it.on = !it.on; cartEdited(); } },
     cartItem: (el) => { const id = el.dataset.id; openSheet(() => cartItemHtml(id)); },
     cartQty: (el) => { const it = cartById(el.dataset.f); if (!it) return; it.qty = Math.max(1, it.qty + +el.dataset.d); it.on = true; cartEdited(); rerenderSheet(); },
-    cartStore: (el) => { const it = cartById(el.dataset.id); if (!it) return; it.store = el.dataset.v; it.seen = false; cartEdited(); rerenderSheet(); },
+    cartStore: (el) => { const it = cartById(el.dataset.id); if (!it) return; it.store = el.dataset.v; it.any = it.store === "ebay"; it.seen = false; cartEdited(); rerenderSheet(); },
     cartRemove: (el) => { const it = cartById(el.dataset.id); if (it) closeSheet(() => { withUndo("Removed " + cartName(it) + ".", () => { state.cart.items = state.cart.items.filter((x) => x !== it); cartEdited(); }); }); },
     cartCard: (el) => { const it = cartById(el.dataset.id), c = it && getCard(it.k); if (c) openCard(it.k); },
     cartOrdered: (el) => cartOrdered(el.dataset.v),
-    cartUnsee: () => { state.cart.items.forEach((it) => { it.seen = false; }); save("cart"); refresh(); },
     cartUse: () => { if (cartPub) return cartLoad(cartPub, true); },
     cartKeep: () => { if (!cartPub) return; cartInfo(cartPub); state.cart.seed = cartPub.updated; save("cart"); refresh(); },
     // decks
