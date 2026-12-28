@@ -4,6 +4,8 @@
 
    Usage:
      node tools/cart.mjs new [deck-id]                 start over with every card the In progress deck still needs
+     node tools/cart.mjs list < list.txt               make the cart exactly this list (what the app's "Send this list to Claude" copies),
+                                                       keeping prices and listings already found
      node tools/cart.mjs add "2 Sol Ring" "1 Farseek"  add cards by name ("(set) number" after the name picks a printing)
      node tools/cart.mjs remove "Sol Ring" …           take cards off
      node tools/cart.mjs move ck|ebay "Sol Ring" …     buy them at the other shop
@@ -37,6 +39,13 @@ const find = (name) => cart.items.find((it) => fold(it.name) === fold(name) || f
 // Printings already in the seed; anything else is looked up by the app when it loads the cart.
 const lookup = (name) => { const k = Object.keys(seed.cards).find((x) => [seed.cards[x].name, seed.cards[x].flavor_name, seed.cards[x].name.split(" // ")[0]].some((n) => n && fold(n) === fold(name))); return k && seed.cards[k]; };
 
+// "2 Sol Ring", "1 Shai-Hulud (sld) 2920" or "1 Hedge Shredder (sld) 2928 foil".
+function parse(line){
+  const m = /^(?:(\d+)x?\s+)?(.+?)(?:\s+\(([a-z0-9]+)\)\s+(\S+)(?:\s+(foil|etched))?)?$/i.exec(line.trim()), print = m[3] && { set: m[3].toLowerCase(), cn: m[4] }, c = print ? card(print) : lookup(m[2]);
+  return Object.assign({ name: c ? c.name : m[2] }, print || (c ? { set: c.set, cn: c.cn } : {}), { finish: (m[5] || "nonfoil").toLowerCase(), qty: +(m[1] || 1), store: "ck" });
+}
+const known = (it) => cart.items.find((x) => fold(x.name) === fold(it.name));
+
 function needed(deck){
   const free = {};
   Object.values(seed.collection).forEach((e) => { const c = card(e); if (c) free[c.oracle_id] = (free[c.oracle_id] || 0) + e.qty; });
@@ -50,11 +59,13 @@ if (cmd === "new"){
   if (!deck) die("No such deck. Decks: " + seed.decks.map((d) => d.id).join(", "));
   cart = { app: "mtg-cart", updated: "", checked: "", title: deck.name.split(/ — | - /)[0], deck: deck.id, items: needed(deck) };
 } else if (cmd === "add") args.forEach((line) => {
-  const m = /^(?:(\d+)x?\s+)?(.+?)(?:\s+\(([a-z0-9]+)\)\s+(\S+))?$/i.exec(line.trim()), c = m[3] ? null : lookup(m[2]), qty = +(m[1] || 1);
-  const ex = cart.items.find((it) => fold(it.name) === fold(c ? c.name : m[2]));
-  if (ex && !m[3]) ex.qty += qty;
-  else cart.items.push(Object.assign({ name: c ? c.name : m[2] }, m[3] ? { set: m[3].toLowerCase(), cn: m[4] } : c ? { set: c.set, cn: c.cn } : {}, { finish: "nonfoil", qty, store: "ck" }));
-}); else if (cmd === "remove") args.forEach((n) => { const it = find(n); cart.items = cart.items.filter((x) => x !== it); });
+  const it = parse(line), ex = known(it);
+  if (ex) ex.qty += it.qty; else cart.items.push(it);
+}); else if (cmd === "list"){
+  const lines = (await readFile(0, "utf8")).split("\n").map((l) => l.trim()).filter((l) => /^\d+x?\s+\S/i.test(l)); if (!lines.length) die("No card lines on stdin. One per line: 1 Sol Ring");
+  const items = lines.map((l) => { const it = parse(l), ex = known(it); return ex ? Object.assign({}, ex, { qty: it.qty }) : it; });
+  cart.items = items;
+} else if (cmd === "remove") args.forEach((n) => { const it = find(n); cart.items = cart.items.filter((x) => x !== it); });
 else if (cmd === "move"){ const to = args.shift(); if (to !== "ck" && to !== "ebay") die("Move to ck or ebay."); args.forEach((n) => { find(n).store = to; }); }
 else if (cmd === "ck"){ const [n, price, edition, cond, stock] = args; find(n).ck = price === "out" ? { stock: 0 } : { price: +price, edition, cond, stock: +stock }; }
 else if (cmd === "ebay"){
