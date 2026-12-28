@@ -15,8 +15,8 @@ updated: 2026-11-22
 1 Fleshbag Marauder (drc) 92 // Enter-the-battlefield edict that lets you sacrifice a token or Spawn to trigger death payoffs.
 1 Merciless Executioner (ltc) 204 // Enter-the-battlefield edict that sacrifices your fodder and hits an opponent creature.
 1 Plaguecrafter (blc) 187 // Edict that makes each player sacrifice a creature or planeswalker, feeding death triggers.
-1 Tithing Blade // Consuming Sepulcher (lci) 128 // Enter-the-battlefield edict, and Craft turns it into Consuming Sepulcher, which drains each upkeep.
-1 Gaius van Baelsar (fin) 102 *F* // Choose a sacrifice effect on entering, hitting an opposing token, nontoken creature or enchantment.
+1 Tithing Blade // Consuming Sepulcher (lci) 128 // Enter-the-battlefield edict, and Craft turns it into Consuming Sepulcher, which drains on your upkeep.
+1 Gaius van Baelsar (fin) 102 *F* // Choose what each player sacrifices on entering, you included: a token, a nontoken creature or an enchantment.
 1 Goremand (cmm) 163 // Sacrifices a creature as a cost, then edicts each opponent; two death triggers with Drivnod.
 1 Voracious Fell Beast (ltr) 113 // Flying edict that makes every opponent sacrifice a creature, so each death drains twice through your payoffs; the Food it makes is extra sacrifice fodder.
 
@@ -40,7 +40,7 @@ updated: 2026-11-22
 1 Arcane Signet (ltc) 273 // Taps for black mana to cast the deck's spells.
 1 Mind Stone (soc) 352 // Mana rock that can be sacrificed for a card, which also suits sacrifice effects for artifacts.
 1 Foreboding Statue // Forsaken Thresher (vow) 256 // Artifact creature that taps for any color, later transforming to add mana each turn.
-1 Black Market Connections (msc) 155 ? // A Treasure every turn for 1 life, plus an extra card or a 3/2 body when you want them.
+1 Black Market Connections (msc) 155 ? // A Treasure on each of your turns for 1 life, plus an extra card or a 3/2 body when you want them.
 
 # Fodder
 1 Pawn of Ulamog (soc) 223 // Leaves a Spawn token when it or another nontoken creature of yours dies, two Spawn with Drivnod.
@@ -50,7 +50,7 @@ updated: 2026-11-22
 1 Wurmcoil Larva (mh3) 112 // Death creates two Wurm tokens, four with Drivnod, so each sacrifice leaves more bodies.
 
 # Card Draw
-1 Midnight Reaper (fdn) 609 // Draws a card per nontoken creature death, twice with Drivnod, at 1 life each time.
+1 Midnight Reaper (fdn) 609 // Draws a card when one of your nontoken creatures dies, twice with Drivnod, at 1 life each time.
 1 Grim Haruspex (clb) 754 // Draws whenever another nontoken creature of yours dies, two cards per death with Drivnod.
 1 Skullport Merchant (clb) 149 ? // Makes a Treasure on entry; {1}{B} and sacrificing a creature or a Treasure draws a card.
 1 Dread Presence (m20) 96 // Each Swamp entering draws a card or deals 2 damage, which suits the Swamp-heavy mana base.
@@ -67,8 +67,8 @@ updated: 2026-11-22
 1 Priest of Forgotten Gods (soc) 225 // Sacrifices two creatures for an edict, drain-style life loss, BB and a card, all while triggering death payoffs.
 1 Carrion Feeder (scg) 59 // Free sacrifice outlet and a Zombie, so Gravecrawler can be recast from the graveyard; sacrificing Gravecrawler over and over makes every death drain twice with Drivnod.
 1 Vampiric Rites (bfz) 124 // Cheap enchantment outlet that sacrifices a creature for life and a card.
-1 Chittering Witch (tdc) 175 // Makes a Rat on entering and sacrifices creatures for -2/-2, serving as both fodder and outlet.
-1 Gríma Wormtongue (ltr) 88 // Free sacrifice outlet that drains 1 each time, so every sacrifice is a doubled death with Drivnod; opponents can't gain life.
+1 Chittering Witch (tdc) 175 // Makes a Rat per opponent on entering and sacrifices creatures for -2/-2, serving as both fodder and outlet.
+1 Gríma Wormtongue (ltr) 88 // Once-a-turn sacrifice outlet that makes a player lose 1 life, with the death doubled by Drivnod; opponents can't gain life.
 
 # Recursion
 1 Reassembling Skeleton (tdc) 195 // Returns from the graveyard for {1}{B}, giving a repeatable sacrifice each turn for death triggers.
@@ -82,14 +82,14 @@ updated: 2026-11-22
 # Board Wipes
 1 Black Sun's Zenith (ecc) 71 // Puts X −1/−1 counters on every creature, then shuffles back into your library; at X of 2 or less Drivnod survives.
 1 Toxic Deluge (mh3) 277 // Flexible wipe that kills your creatures too, triggering death payoffs at once.
-1 Villainous Wrath (spm) 74 // Drains the opponent for each creature they control, then destroys every creature to trigger your death payoffs.
+1 Villainous Wrath (spm) 74 // Target opponent loses 1 life per creature they control, then every creature is destroyed, triggering your death payoffs.
 
 # Removal
 1 Final Vengeance (dsk) 99 // Sacrifices a creature or enchantment to exile any creature for one mana, triggering death payoffs.
 1 Feed the Swarm (dsc) 78 // Cheap removal that destroys a creature or enchantment, at a life cost.
 1 Wither and Bloom (mh3) 111 // Instant -3/-3 removal; its graveyard ability later adds a +1/+1 counter to a creature.
 1 Gravkill (eoe) 103 // Instant exile for a creature or Spacecraft, removing threats without using the graveyard.
-1 Dubious Delicacy (eoe) 96 *F* // Flash -3/-3 on entering, then sacrifices as an artifact for life gain or loss, also feeding Ahriman.
+1 Dubious Delicacy (eoe) 96 *F* // Flash -3/-3 on entering, then sacrifices as an artifact to gain you 3 life or cost an opponent 3.
 
 # Tutors
 1 Buried Alive (mh3) 273 // Puts three creature cards into the graveyard, setting up Rewrite Regrets and Drivnod's exile cost.

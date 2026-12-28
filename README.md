@@ -43,3 +43,12 @@ That writes `data/seed.json`, which new devices load on first launch and every d
 Bump `VERSION` in `sw.js` whenever any app file changes.
 
 Card data and images come from [Scryfall](https://scryfall.com). Card scanning reads text with [Tesseract.js](https://github.com/naptha/tesseract.js), loaded from jsDelivr the first time you scan. Binder is unofficial Fan Content, not approved or endorsed by Wizards of the Coast.
+
+## Swapping cards
+
+Every deck card has a Swap button (deck page, card page, cart). It offers other cards that do the same job, or other printings.
+
+- `swaps/<deck id>.json`: the picks for each published deck, by job, with a note on what each would do there. After editing, run `python3 tools/build-swaps.py --index <magic-search-engine>/index --updated <date>`, which checks card names, colors and legality and writes `data/swaps.json`.
+- A deck card you don't own counts as wanted, so it shows on the wishlist. A swap updates the wishlist and cart with it.
+- Swaps made in the app are kept when a newer version of a deck is published.
+- Check new cards against the official Commander ban list. The card data has been wrong before (Primeval Titan).

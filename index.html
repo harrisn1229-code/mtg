@@ -354,6 +354,7 @@
   .qrow .lbl{flex:1;min-width:0;font-weight:600}
   .qrow .lbl small{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
   .qrow select.inp{min-height:40px;padding:6px 32px 6px 10px;font-size:15px;width:auto;max-width:60%;background-color:var(--surface)}
+  .wchk{flex:none;width:24px;height:24px;border-radius:8px;display:grid;place-items:center;background:var(--ok);color:#fff} .wchk svg.i{width:15px;height:15px;stroke-width:3.2}
   .step{display:inline-flex;align-items:center;background:var(--surface);border-radius:12px;box-shadow:var(--sh-1)}
   .step button{width:44px;height:40px;display:grid;place-items:center;color:var(--accent-text);font-size:22px;font-weight:600}
   .step button[disabled]{color:var(--faint)}
@@ -368,6 +369,26 @@
   .prow .main{flex:1;min-width:0;font-size:14px}
   .prow .main b{display:block;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .prow.cur{background:var(--accent-soft);margin:0 -8px;padding:6px 8px;border-radius:10px}
+
+  /* ---------- swap ---------- */
+  .swapbig{margin-top:12px;white-space:normal;line-height:1.25}
+  .backlink{display:inline-flex;align-items:center;gap:2px;min-height:40px;margin:-6px 0 2px -6px;padding-right:12px;color:var(--accent-text);font-weight:600} .backlink svg.i{width:20px;height:20px}
+  .swtabs{display:flex;width:100%;margin:14px 0 4px} .swtabs button{flex:1}
+  .swwas{margin-top:12px}
+  .swbar{display:flex;align-items:center;gap:12px;margin:12px 0 4px} .swbar .note{margin:0 0 0 auto}
+  .swgrp{margin-top:20px} .swgrp h3{margin:0 0 4px;font-size:16px;font-weight:700;letter-spacing:-.005em} .swgrp .chips{margin:8px 0 4px}
+  .swgrp + .btn.block,.swrow + .btn.block{margin-top:14px} .btn.block + .btn.block{margin-top:10px}
+  .swrow{display:flex;gap:14px;padding:14px 0;border-top:.5px solid var(--line)} .swgrp h3 + .swrow{border-top:0;padding-top:8px}
+  .swrow .look{flex:none;width:86px;align-self:flex-start} .swrow .main{flex:1;min-width:0;display:flex;flex-direction:column}
+  .swrow .n{display:flex;gap:10px;align-items:baseline;line-height:1.3} .swrow .n b{flex:1;min-width:0;font-weight:700} .swrow .n .p{flex:none;font-weight:650}
+  .swrow .s{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:3px;font-size:13px;color:var(--muted)}
+  .swrow .why{margin-top:6px;font-size:14.5px;line-height:1.4} .swrow .why.txt{font-size:13.5px;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden} .swrow .why.txt p{margin:0}
+  .swrow .foot{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:9px} .swrow .bs{display:flex;flex-wrap:wrap;gap:5px;min-width:0} .swrow .foot .btn{margin-left:auto;flex:none}
+  .swprints{margin-top:8px} .ptile{display:flex;flex-direction:column;gap:6px;min-width:0} .ptile .look{display:block;width:100%} .ptile .cap{font-size:13px;line-height:1.3;color:var(--muted);margin-top:2px;flex:1} .ptile .cap b{display:block;color:var(--text);font-weight:650}
+  .ptile .own{position:absolute;left:6%;bottom:5%;padding:2px 7px;border-radius:9px;background:var(--ok);color:#fff;font-size:11.5px;font-weight:700}
+  .ptile .btn{justify-content:space-between;width:100%;padding:0 12px} .ptile .badge{justify-content:center;min-height:36px}
+  .ptile.cur .cimg{box-shadow:0 0 0 3px var(--accent)}
+  .swlog .cimg{flex:none;width:40px} .swlog{padding:8px 0}
 
   /* ---------- cart ---------- */
   .cartbody .panel{margin-top:18px}
@@ -449,7 +470,9 @@
   .dsec{margin-top:14px}
   .dsec h3{display:flex;align-items:baseline;gap:8px;margin:0 0 6px;font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
   .dsec h3 .r{margin-left:auto;text-transform:none;letter-spacing:0;font-weight:600}
-  .drow{display:flex;align-items:center;gap:10px;width:100%;min-height:58px;padding:5px 12px 5px 8px;text-align:left;border-top:.5px solid var(--line)}
+  .drow{display:flex;align-items:center;padding-right:4px;border-top:.5px solid var(--line)}
+  .drow .open{flex:1;min-width:0;display:flex;align-items:center;gap:10px;min-height:58px;padding:5px 2px 5px 8px;text-align:left}
+  .drow .end{flex:none;display:grid;justify-items:end;gap:2px}
   .drow:first-child{border-top:0}
   .drow .thumb{flex:none;width:36px}
   .dgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 12px;padding:4px 2px 0}
@@ -457,8 +480,7 @@
   .dgrid .tile .meta .nm{flex:1;min-width:0;margin-top:0;font-size:13px}
   .dgrid .tile .meta .om{flex:none}
   .drow .thumb .ph{display:none}
-  .drow:active{background:var(--surface-2)}
-  .drow .q{flex:none;width:22px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--muted)}
+  .drow .open:active{background:var(--surface-2)}
   .drow .n{flex:1;min-width:0;font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .drow .p{flex:none;min-width:52px;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
   .om{flex:none;width:10px;height:10px;border-radius:50%;background:var(--ok)}
@@ -466,6 +488,18 @@
   .om.miss{background:transparent;box-shadow:inset 0 0 0 2px var(--danger)}
   .om.basic{background:var(--faint)}
   .om.busy{background:transparent;box-shadow:inset 0 0 0 2px var(--warn)}
+  .dt{position:relative} .dt .open{display:block;width:100%;text-align:left}
+  .dt:active .cimg{transform:none} .dt .open:active .cimg{transform:scale(.97)}
+  .swp{flex:none;display:grid;place-items:center;color:var(--accent-text)}
+  .dt .swp{position:absolute;left:0;bottom:23px;width:48px;height:48px;color:#fff}
+  .dt .swp::before{content:"";position:absolute;width:34px;height:34px;border-radius:50%;background:rgb(10 10 12 / .74);box-shadow:0 1px 4px rgb(0 0 0 / .35)}
+  .dt .swp svg{position:relative;width:20px;height:20px;stroke-width:2.2}
+  .dt .swp:active::before,.drow .swp:active{background:var(--accent);color:var(--on-accent)}
+  .drow .swp{width:44px;height:48px;border-radius:12px}
+  .dt.flash .cimg::after{content:"";position:absolute;inset:0;border:5px solid var(--accent);border-radius:inherit;animation:flash 2.2s ease-out forwards}
+  .drow.flash{animation:flashrow 2.2s ease-out}
+  @keyframes flash{0%,55%{opacity:1}100%{opacity:0}} @keyframes flashrow{0%,55%{background:var(--accent-soft)}100%{background:transparent}}
+  .illegal{display:block;width:100%;margin-top:12px;padding:12px 14px;border-radius:var(--r-md);background:var(--danger-soft);color:var(--danger);text-align:left;font-size:14.5px;line-height:1.4}
   .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted);margin-top:8px}
   .legend span{display:inline-flex;align-items:center;gap:6px}
   .addbox{position:relative;margin-top:10px}
@@ -588,6 +622,7 @@
     plus: '<svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
     close: '<svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
     back: '<svg class="i" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>',
+    swap: '<svg class="i sm" viewBox="0 0 24 24"><path d="M4 8.5h14M14.5 5 18 8.5 14.5 12M20 15.5H6M9.5 12 6 15.5 9.5 19"/></svg>',
     chev: '<svg class="i sm chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',
     grid: '<svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="7" rx="1.2"/><rect x="13.5" y="4" width="6.5" height="7" rx="1.2"/><rect x="4" y="13.5" width="6.5" height="7" rx="1.2"/><rect x="13.5" y="13.5" width="6.5" height="7" rx="1.2"/></svg>',
     list: '<svg class="i" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>',
@@ -689,11 +724,11 @@
 
   /* ============================ derived indexes ============================ */
   let idxVer = 0, builtVer = -1;
-  const IX = { byOracle: new Map(), byPrint: new Map(), byId: new Map(), byName: new Map() };
+  const IX = { byOwn: new Map(), byPrint: new Map(), byId: new Map(), byName: new Map() };
   function touch(){ idxVer++; }
   function ix(){
     if (builtVer === idxVer) return IX;
-    IX.byOracle = new Map(); IX.byPrint = new Map(); IX.byId = new Map(); IX.byName = new Map();
+    IX.byOwn = new Map(); IX.byPrint = new Map(); IX.byId = new Map(); IX.byName = new Map();
     Object.keys(state.cards).forEach((k) => {
       const c = state.cards[k];
       if (c.id) IX.byId.set(c.id, k);
@@ -702,7 +737,7 @@
     Object.values(state.collection).forEach((e) => {
       const ck = e.set + ":" + e.cn, c = state.cards[ck];
       IX.byPrint.set(ck, (IX.byPrint.get(ck) || 0) + e.qty);
-      if (c && c.oracle_id) IX.byOracle.set(c.oracle_id, (IX.byOracle.get(c.oracle_id) || 0) + e.qty);
+      if (c) IX.byOwn.set(nameId(c), (IX.byOwn.get(nameId(c)) || 0) + e.qty);
     });
     builtVer = idxVer;
     return IX;
@@ -713,7 +748,16 @@
     if (c.flavor_name) out.push(fold(c.flavor_name));
     return out;
   }
-  const ownedOracle = (c) => (c && c.oracle_id && ix().byOracle.get(c.oracle_id)) || 0;
+  // Two printings are the same card when the names match. (A double-sided reprint is named "X // X".) Names, because card data
+  // that didn't come from Scryfall has no oracle id to compare.
+  const nameIds = new WeakMap();
+  function nameId(c){
+    let n = nameIds.get(c);
+    if (n === undefined){ const p = String(c.name || "").split(" // "); n = fold(p.length === 2 && p[0] === p[1] ? p[0] : c.name); nameIds.set(c, n); }
+    return n;
+  }
+  const sameCard = (a, b) => !!a && !!b && nameId(a) === nameId(b);
+  const ownedOracle = (c) => (c && ix().byOwn.get(nameId(c))) || 0;
   const ownedPrint = (ck) => ix().byPrint.get(ck) || 0;
 
   /* ============================ card model ============================ */
@@ -958,7 +1002,7 @@
   function withUndo(msg, fn){
     const snap = { collection: clone(state.collection), wishlist: clone(state.wishlist), decks: clone(state.decks), cart: clone(state.cart) };
     fn();
-    toast(msg, { label: "Undo", run: () => {
+    toast(typeof msg === "function" ? msg() : msg, { label: "Undo", run: () => {
       state.collection = snap.collection; state.wishlist = snap.wishlist; state.decks = snap.decks; state.cart = snap.cart;
       touch(); save("collection", "wishlist", "decks", "cart"); refresh(); rerenderSheet();
     } });
@@ -1157,10 +1201,10 @@
   }
   function rowHtml(r){
     const c = r.c;
-    return '<button class="lrow" data-act="card" data-k="' + esc(cardKey(c)) + '"' + (r.ctx ? ' data-ctx="' + r.ctx + '"' : "") + ">" +
+    return '<button class="lrow" data-act="card" data-k="' + esc(cardKey(c)) + '"' + (r.ctx ? ' data-ctx="' + r.ctx + '"' : "") + (r.want ? ' data-want="' + esc(r.want.id) + '"' : "") + ">" +
       '<span class="q">' + (r.e ? r.e.qty + "×" : "") + "</span>" +
       '<div class="main"><div class="t"><span class="n">' + esc(displayName(c)) + "</span>" + (r.e ? finBadge(r.e.finish) : "") + "</div>" +
-      '<div class="s"><span class="setc ' + esc(c.rarity) + '">' + esc(c.set) + "</span><span>#" + esc(c.cn) + "</span><span>" + esc(frontType(c)) + "</span></div></div>" +
+      '<div class="s"><span class="setc ' + esc(c.rarity) + '">' + esc(c.set) + "</span><span>#" + esc(c.cn) + "</span><span>" + esc(r.want && r.want.decks.length > 1 ? "Also for " + r.want.decks.slice(1).map((d) => shortDeck(d.name)).join(", ") : frontType(c)) + "</span></div></div>" +
       manaHtml(c.mana_cost) + '<span class="p">' + money(r.p) + "</span></button>";
   }
   // Chunked rendering: draw the first chunk, append more as the sentinel nears the viewport.
@@ -1331,8 +1375,8 @@
     ["nonfoil", "foil", "etched"].forEach((f) => { if (state.collection[ekey(c.set, c.cn, f)] && fs.indexOf(f) < 0) fs.push(f); });
     return fs;
   }
-  function stepper(act, f, q, label){
-    return '<div class="step" role="group" aria-label="' + esc(label) + '"><button data-act="' + act + '" data-f="' + esc(f) + '" data-d="-1" aria-label="One fewer"' + (q ? "" : " disabled") + '>−</button><output aria-live="polite">' + q + '</output><button data-act="' + act + '" data-f="' + esc(f) + '" data-d="1" aria-label="One more">+</button></div>';
+  function stepper(act, f, q, label, min){
+    return '<div class="step" role="group" aria-label="' + esc(label) + '"><button data-act="' + act + '" data-f="' + esc(f) + '" data-d="-1" aria-label="One fewer"' + (q > (min || 0) ? "" : " disabled") + '>−</button><output aria-live="polite">' + q + '</output><button data-act="' + act + '" data-f="' + esc(f) + '" data-d="1" aria-label="One more">+</button></div>';
   }
   function deckSections(d){
     const out = [];
@@ -1345,8 +1389,8 @@
   const ckSearchUrl = (c) => "https://www.cardkingdom.com/catalog/search?search=header&filter%5Bname%5D=" + encodeURIComponent(shopName(c).replace(/ \/\/ .*/, ""));
   // eBay search for a card: single cards, Buy It Now, Top Rated sellers only, cheapest with shipping first.
   // A printing with its own name (Godzilla, Dune…) searches by that name, so it finds that printing.
-  function ebayUrl(c){
-    const name = (c.flavor_name || shopName(c)).replace(/\/\/|[()"+]|,(?=\s)/g, " ").replace(/\s+/g, " ").trim();
+  function ebayUrl(c, pick){
+    const name = (c.flavor_name || shopName(c) + (pick ? " " + c.set_name : "")).replace(/\/\/|[()"+]|,(?=\s)/g, " ").replace(/\s+/g, " ").trim();
     return "https://www.ebay.com/sch/183454/i.html?_nkw=" + encodeURIComponent("mtg " + name + " -proxy -custom" + (/\bToken\b/.test(c.type_line || "") ? "" : " -token")) + "&LH_BIN=1&_sop=15&LH_TopRatedSellers=1";
   }
   function cardSheetHtml(){
@@ -1370,14 +1414,18 @@
     const prices = (c.finishes && c.finishes.length ? c.finishes : ["nonfoil"]).map((f) => "<div><span>" + esc(FINISH_LABEL[f] || f) + "</span><b>" + money(parseFloat(c.prices && c.prices[FINISH_PRICE[f]]) || null) + "</b></div>").join("");
     const de = curDeckEntry();
     const role = de ? '<div class="role"><div class="role-h"><span>Role in this deck</span><button class="btn sm soft" data-act="dnote">' + (de.e.note ? "Edit" : "Add") + "</button></div>" +
-      (de.e.note ? "<p>" + esc(de.e.note) + "</p>" : '<p class="faint">No note yet.</p>') + "</div>" : "";
-    let html = '<div class="cs">' + art + "<div>" +
+      (de.e.note ? "<p>" + esc(de.e.note) + "</p>" : '<p class="faint">No note yet.</p>') + "</div>" +
+      '<button class="btn soft block swapbig" data-act="swap">' + ICON.swap + (isCmdSection(de.e.section) ? "Swap for another printing" : "Swap for another card or printing") + "</button>"
+      : CS.ctx.swap ? (CS.ctx.note ? '<div class="role"><div class="role-h"><span>What it would do here</span></div><p>' + esc(CS.ctx.note) + "</p></div>" : "") + swapHereBtns(c) : "";
+    let html = (CS.ctx.swap ? '<button class="backlink" data-act="swReturn">' + ICON.back + "Back to the list</button>" : "") + '<div class="cs">' + art + "<div>" +
       '<h2 class="cs-name" id="sheetTitle"><span>' + esc(displayName(c)) + "</span>" + (hasFaceText ? "" : manaHtml(c.mana_cost)) + "</h2>" +
       (c.flavor_name ? '<div class="cs-real">' + esc(c.name) + "</div>" : "") + role + text +
       '<div class="cs-set"><span class="setc ' + esc(c.rarity) + '">' + esc(c.set) + "</span><span>" + esc(c.set_name) + "</span><span>#" + esc(c.cn) + "</span><span>" + esc(cap(c.rarity)) + "</span>" + (c.released ? "<span>" + esc(c.released.slice(0, 4)) + "</span>" : "") + "</div>" +
       '<div class="cs-set">' + legal + (c.game_changer ? '<span class="badge warn">Game Changer</span>' : "") + "</div>" +
       '<div style="margin-top:14px"><div class="prices">' + prices + "</div></div>" +
       '<div style="display:grid;gap:12px;margin-top:16px">';
+    // looking at something to swap in: the shops and Scryfall, but none of your own boxes
+    if (CS.ctx.swap) return html + '<div class="acts"><a class="btn" href="https://scryfall.com/card/' + encodeURIComponent(c.set) + "/" + encodeURIComponent(c.cn) + '" target="_blank" rel="noopener">' + ICON.ext + 'Scryfall</a><a class="btn" href="' + esc(ckSearchUrl(c)) + '" target="_blank" rel="noopener">' + ICON.ext + "Card Kingdom</a></div></div></div></div>";
     // deck context
     if (CS.ctx.deck){
       const d = deckById(CS.ctx.deck), e = CS.ctx.entry;
@@ -1404,16 +1452,18 @@
       const e = state.collection[ekey(c.set, c.cn, f)];
       return '<div class="qrow"><div class="lbl">' + esc(FINISH_LABEL[f] || f) + "<small>" + money(cardPrice(c, f)) + (e && e.added ? " · added " + esc(fmtDate(e.added)) : "") + "</small></div>" + stepper("cq", f, e ? e.qty : 0, FINISH_LABEL[f] + " quantity") + "</div>";
     }).join("") + binderRow + (other > 0 ? '<div class="qrow"><div class="lbl"><small>You also own ' + plural(other, "copy", "copies") + " in other printings.</small></div></div>" : "") + "</div>";
-    // wishlist
-    let wfs = fs.filter((f) => state.wishlist[ekey(c.set, c.cn, f)]);
+    // wishlist: a deck's need shows as wanted already, and its copies can't be stepped away here
+    const want = wantFor(c), wantF = want && (fs.indexOf(want.e.finish) >= 0 ? want.e.finish : fs[0]);
+    let wfs = fs.filter((f) => state.wishlist[ekey(c.set, c.cn, f)] || f === wantF);
     if (!wfs.length) wfs = [fs[0]];
     html += '<div class="box"><h3>Wishlist</h3>' + wfs.map((wf) => {
-      const we = state.wishlist[ekey(c.set, c.cn, wf)];
-      return '<div class="qrow"><div class="lbl">Wanted<small>' + esc(FINISH_LABEL[wf] || wf) + "</small></div>" + stepper("wq", wf, we ? we.qty : 0, "Wishlist quantity") + "</div>" +
-        (we ? '<div class="qrow"><div class="lbl"><small>Got it? Moves it into your collection.</small></div><button class="btn sm soft" data-act="acquire" data-f="' + esc(wf) + '">Mark acquired</button></div>' : "");
+      const we = state.wishlist[ekey(c.set, c.cn, wf)], need = wf === wantF ? want.qty : 0, q = Math.max(need, we ? we.qty : 0);
+      return '<div class="qrow">' + (q ? '<span class="wchk">' + ICON.check + "</span>" : "") + '<div class="lbl">Wanted<small>' + (need ? esc(forDecks(want)) + " · " : "") + esc(FINISH_LABEL[wf] || wf) + "</small></div>" + stepper("wq", wf, q, "Wishlist quantity", need) + "</div>" +
+        (need ? '<div class="qrow"><div class="lbl"><small>Got it? Adds it to your collection.</small></div><button class="btn sm soft" data-act="gotWant">Mark acquired</button></div>'
+          : we ? '<div class="qrow"><div class="lbl"><small>Got it? Moves it into your collection.</small></div><button class="btn sm soft" data-act="acquire" data-f="' + esc(wf) + '">Mark acquired</button></div>' : "");
     }).join("") + "</div>";
     // actions
-    const ci = cartFind(c, sheetFinish(c));
+    const ci = cartFind(c, sheetFinish(c), sheetPick());
     html += '<div class="acts">' + (ci ? '<button class="btn soft wide" data-act="goCart">' + ICON.cart + "In your cart ×" + ci.qty + " · " + esc(shopLabel(shopOf(ci))) + "</button>" : '<button class="btn soft wide" data-act="cartAdd">' + ICON.cart + "Add to cart</button>") +
       '<button class="btn" data-act="prints">' + ICON.prints + "Other printings</button>" +
       '<a class="btn" href="https://scryfall.com/card/' + encodeURIComponent(c.set) + "/" + encodeURIComponent(c.cn) + '" target="_blank" rel="noopener">' + ICON.ext + "Scryfall</a>" +
@@ -1425,6 +1475,12 @@
     return html;
   }
   const cap = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
+  // The button that swaps in the card you're looking at: one per finish for a printing, one for another card.
+  function swapHereBtns(c){
+    const old = deckEntryCard(SW.e), k = cardKey(c);
+    if (!sameCard(old, c)) return '<button class="btn pri block swapbig" data-act="swIn" data-k="' + esc(k) + '" data-note="' + esc(CS.ctx.note || "") + '">' + ICON.swap + "Swap in for " + esc(displayName(old)) + "</button>";
+    return (c.finishes && c.finishes.length ? c.finishes : ["nonfoil"]).map((f) => '<button class="btn pri block swapbig" data-act="swPrint" data-k="' + esc(k) + '" data-f="' + esc(f) + '">' + ICON.swap + "Use this printing" + (f === "nonfoil" ? "" : ", " + FINISH_LABEL[f].toLowerCase()) + " · " + money(parseFloat(c.prices && c.prices[FINISH_PRICE[f]]) || null) + "</button>").join("");
+  }
   function printsHtml(){
     if (!CS.prints && !CS.printsLoading && !CS.printsErr) return "";
     let inner;
@@ -1450,12 +1506,10 @@
     }
     return '<div class="box" id="printsBox"><h3>Printings</h3>' + inner + "</div>";
   }
-  async function loadPrints(){
-    const c = getCard(CS.k); if (!c) return;
-    CS.printsLoading = true; CS.printsErr = ""; CS.prints = null; rerenderSheet();
-    const k0 = CS.k;
+  // Every paper printing of a card, newest first.
+  async function printKeys(c){
     const grab = async (q) => {
-      const keys = []; let url = "/cards/search?q=" + encodeURIComponent(q) + "&unique=prints&order=released";
+      const keys = []; let url = "/cards/search?q=" + encodeURIComponent(q + " game:paper") + "&unique=prints&order=released";
       for (let page = 0; url && page < 4; page++){
         const data = await sf(url);
         (data.data || []).forEach((raw) => { const t = trimCard(raw); const k = cardKey(t); if (!state.cards[k]) tempCards.set(k, t); else storeFresh(k, t); keys.push(k); });
@@ -1463,11 +1517,19 @@
       }
       return keys;
     };
+    let keys = [];
+    try { keys = await grab('!"' + c.name.replace(/"/g, "") + '"'); }
+    catch(e){ if (e.status !== 404 || !isUuid(c.oracle_id)) throw e; }
+    if (!keys.length && isUuid(c.oracle_id)) keys = await grab("oracleid:" + c.oracle_id);
+    return keys;
+  }
+  const isUuid = (x) => /^[0-9a-f-]{36}$/.test(x || "");
+  async function loadPrints(){
+    const c = getCard(CS.k); if (!c) return;
+    CS.printsLoading = true; CS.printsErr = ""; CS.prints = null; rerenderSheet();
+    const k0 = CS.k;
     try {
-      let keys = [];
-      try { keys = await grab('!"' + c.name.replace(/"/g, "") + '"'); }
-      catch(e){ if (e.status !== 404 || !c.oracle_id) throw e; }
-      if (!keys.length && c.oracle_id) keys = await grab("oracleid:" + c.oracle_id);
+      const keys = await printKeys(c);
       if (CS.k !== k0) return;
       CS.prints = keys;
     } catch(e){
@@ -1503,9 +1565,10 @@
   }
   function adjustWish(k, finish, d){
     const c = ensureCard(k) || getCard(k); if (!c) return;
-    const e = state.wishlist[ekey(c.set, c.cn, finish)];
-    const q = (e ? e.qty : 0) + d;
-    if (q <= 0 && e) withUndo("Removed from wishlist", () => setQty("wishlist", c.set, c.cn, finish, 0));
+    const e = state.wishlist[ekey(c.set, c.cn, finish)], w = wantFor(c), need = w ? w.qty : 0;
+    const q = Math.max(e ? e.qty : 0, need) + d;
+    if (need && q <= need) setQty("wishlist", c.set, c.cn, finish, 0);
+    else if (q <= 0 && e) withUndo("Removed from wishlist", () => setQty("wishlist", c.set, c.cn, finish, 0));
     else if (q > 0){ setQty("wishlist", c.set, c.cn, finish, q); if (!e) toast("Added to your wishlist."); }
     rerenderSheet(); refresh();
   }
@@ -1515,8 +1578,8 @@
     withUndo("Moved " + displayName(c) + " to your collection", () => {
       const e = state.collection[k];
       if (e) e.qty += w.qty; else state.collection[k] = { set, cn, finish, qty: w.qty, added: today() };
-      delete state.wishlist[k];
-      touch(); save("collection", "wishlist");
+      delete state.wishlist[k]; state.cart.items = state.cart.items.filter((it) => it.id !== cartIdOf(c, finish));
+      touch(); save("collection", "wishlist", "cart");
     });
     rerenderSheet(); refresh();
   }
@@ -1566,23 +1629,31 @@
   // Copies of this card (any printing) sitting in your Built decks other than d.
   function inBuilt(c, d){
     const out = { n: 0, decks: [] };
-    if (!c || !c.oracle_id) return out;
+    if (!c) return out;
     state.decks.forEach((x) => {
       if (x === d || x.status !== "built") return;
       let n = 0;
-      x.entries.forEach((e) => { const k = getCard(e.set + ":" + e.cn); if (k && k.oracle_id === c.oracle_id) n += e.qty; });
+      x.entries.forEach((e) => { if (sameCard(getCard(e.set + ":" + e.cn), c)) n += e.qty; });
       if (n){ out.n += n; out.decks.push(x.name); }
     });
     return out;
   }
   // In a deck that isn't Built, a card you own only counts if a copy is free: copies already in your Built decks
   // are spoken for, so those show as "busy" (owned, but you need another for this deck).
+  // Once you've picked a printing for a deck, only copies of exactly that one count.
+  function ownPick(e, d){
+    const have = (state.collection[ekey(e.set, e.cn, e.finish)] || {}).qty || 0;
+    if (!have || (d && d.status === "built")) return have ? "own" : "miss";
+    const used = state.decks.reduce((a, x) => a + (x === d || x.status !== "built" ? 0 : x.entries.reduce((n, y) => n + (y.set === e.set && y.cn === e.cn && y.finish === e.finish ? y.qty : 0), 0)), 0);
+    return have - used >= e.qty ? "own" : "busy";
+  }
   function ownState(c, e, d){
+    if (e.pick) return ownPick(e, d);
     if (isBasic(c)) return "basic";
     if (d && d.status !== "built" && ownedOracle(c) > 0){
       const b = inBuilt(c, d);
       if (b.n){
-        const need = d.entries.reduce((a, x) => { const k = getCard(x.set + ":" + x.cn); return a + (k && k.oracle_id === c.oracle_id ? x.qty : 0); }, 0);
+        const need = d.entries.reduce((a, x) => a + (sameCard(getCard(x.set + ":" + x.cn), c) ? x.qty : 0), 0);
         if (ownedOracle(c) - b.n < need) return "busy";
       }
     }
@@ -1595,8 +1666,10 @@
   function deckOwnLabel(c, e, d){
     const s = ownState(c, e, d);
     return s === "busy" ? '<span class="badge busy">Owned · in ' + esc(busyWhere(c, d)) + ' · buy another</span>' : s === "basic" ? '<span class="badge">Basic land</span>' : s === "own" ? '<span class="badge ok">Owned</span>' :
-      s === "alt" ? '<span class="badge ok">Owned · different printing</span>' : '<span class="badge bad">Missing</span>';
+      s === "alt" ? '<span class="badge ok">Owned · different printing</span>' : ownedOracle(c) ? '<span class="badge busy">You own another printing</span>' : '<span class="badge bad">Not owned</span>';
   }
+  // Every card this deck calls for that isn't legal in Commander, going by the card data on this device.
+  const notLegal = (d) => d.format === "commander" ? d.entries.map((e) => ({ e, c: getCard(e.set + ":" + e.cn) })).filter((r) => r.c && r.c.legal_commander && r.c.legal_commander !== "legal") : [];
   function deckTouched(d){ d.updated = today(); d.count = deckCount(d); touch(); save("decks"); }
   function addCardToDeck(d, k, finish, section){
     const c = ensureCard(k) || getCard(k); if (!c) return;
@@ -1722,7 +1795,7 @@
   }
 
   /* ============================ deck view ============================ */
-  const dv = { id: "", tab: "cards", sug: [], sugSeq: 0, q: "" };
+  const dv = { id: "", tab: "cards", sug: [], sugSeq: 0, q: "", flash: null };
   const deckScreen = {
     mount(id){
       if (dv.id !== id) dv.q = "";
@@ -1744,12 +1817,17 @@
         '<div class="info"><div class="cmd">' + esc(cmd.length ? cmd.map(displayName).join(" + ") : (d.commander || "No commander")) + "</div>" +
         (d.archetype ? '<div class="arch">' + esc(d.archetype) + "</div>" : "") +
         '<div class="line">' + pipsHtml(deckIdentity(d)) + (d.bracket ? '<span class="badge">Bracket ' + esc(d.bracket) + "</span>" : "") + (DECK_STATUS[d.status] ? '<span class="badge ' + esc(d.status) + '">' + DECK_STATUS[d.status] + "</span>" : "") + '<span class="num">' + money(deckValue(d)) + "</span></div>" +
-        '<div class="dacts"><a class="btn pri sm" href="#/play/' + encodeURIComponent(d.id) + '">' + ICON.play + " Play</a>" + deckCartBtn(d) + "</div></div></div>";
+        '<div class="dacts"><a class="btn pri sm" href="#/play/' + encodeURIComponent(d.id) + '">' + ICON.play + " Play</a>" + deckCartBtn(d) + (d.swaps && d.swaps.length ? '<button class="btn sm soft" data-act="swapLog">' + ICON.swap + plural(d.swaps.length, "swap") + "</button>" : "") + "</div></div></div>" +
+        notLegal(d).map((r) => '<button class="illegal" data-act="deckCard" data-i="' + d.entries.indexOf(r.e) + '"><b>' + esc(displayName(r.c)) + "</b> " + (r.c.legal_commander === "banned" ? "is banned" : "isn’t legal") + " in Commander. Tap to swap it.</button>").join("");
       $("dBody").innerHTML = '<div class="toolbar"><div class="seg" role="group" aria-label="Group by"><button data-act="dGroup" data-v="section" aria-pressed="' + (prefs.deckGroup !== "type") + '">Sections</button><button data-act="dGroup" data-v="type" aria-pressed="' + (prefs.deckGroup === "type") + '">Type</button></div>' +
         '<button class="icon-btn" data-act="dView" aria-label="' + (prefs.deckView === "grid" ? "Show as list" : "Show as cards") + '">' + (prefs.deckView === "grid" ? ICON.list : ICON.grid) + "</button>" +
         '<span class="grow"></span>' +
         '<div class="seg tabsw" role="group" aria-label="Show"><button data-act="dTab" data-v="cards" aria-pressed="' + (dv.tab === "cards") + '">Cards</button><button data-act="dTab" data-v="stats" aria-pressed="' + (dv.tab === "stats") + '">Stats</button></div></div>' +
         '<div class="dlayout" data-tab="' + dv.tab + '"><div class="cards-col">' + deckSearchHtml(d) + '<div id="dList">' + deckListHtml(d) + '</div></div><div class="stats-col">' + deckStatsHtml(d) + "</div></div>";
+      if (dv.flash){
+        const el = document.querySelector("#dList .flash"); dv.flash = null;
+        if (el) setTimeout(() => { const r = el.getBoundingClientRect(); if (r.top < 90 || r.bottom > innerHeight - 90) el.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); }, 60);
+      }
     },
   };
   // Search inside a deck: every word must appear in the card's name, type, rules text or set,
@@ -1764,6 +1842,7 @@
     for (const t of tokens) if (hs.indexOf(t) < 0) return false;
     return true;
   }
+  const swapBtn = (e, c, i) => c ? '<button class="swp" data-act="swapAt" data-i="' + i + '" aria-label="' + (isCmdSection(e.section) ? "Other printings of " : "Swap ") + esc(displayName(c)) + '">' + ICON.swap + "</button>" : "";
   function deckListHtml(d){
     if (!d.entries.length) return emptyHtml("This deck is empty", "Add cards with the box above, or import a list from the ⋯ menu.");
     const tokens = fold(dv.q).split(/\s+/).filter(Boolean);
@@ -1792,21 +1871,21 @@
         const e = d.entries[i], c = getCard(e.set + ":" + e.cn);
         const os = c ? ownState(c, e, d) : "miss";
         const p = entryPrice(e);
-        const title = os === "busy" ? "Owned, but in " + busyWhere(c, d) + ". Buy another" : { own: "Owned", alt: "Owned in a different printing", miss: "Missing", basic: "Basic land" }[os];
+        const title = os === "busy" ? "Owned, but in " + busyWhere(c, d) + ". Buy another" : { own: "Owned", alt: "Owned in a different printing", miss: "Wanted, not owned", basic: "Basic land" }[os];
         const badges = (e.qty > 1 ? '<span class="qty">×' + e.qty + "</span>" : "") + finBadge(e.finish);
-        return '<button class="tile" data-act="deckCard" data-i="' + i + '" aria-label="' + esc(displayName(c) + ", " + title) + '">' + cimg(c, "normal", badges) +
-          '<div class="meta"><span class="om ' + (os === "own" ? "" : os) + '" title="' + title + '"></span><span class="nm">' + esc(displayName(c)) + '</span><span class="p">' + money(p == null ? null : p * e.qty) + "</span></div></button>";
+        return '<div class="tile dt' + (e === dv.flash ? " flash" : "") + '"><button class="open" data-act="deckCard" data-i="' + i + '" aria-label="' + esc(displayName(c) + ", " + title) + '">' + cimg(c, "normal", badges) +
+          '<div class="meta"><span class="om ' + (os === "own" ? "" : os) + '" title="' + title + '"></span><span class="nm">' + esc(displayName(c)) + '</span><span class="p">' + money(p == null ? null : p * e.qty) + "</span></div></button>" + swapBtn(e, c, i) + "</div>";
       }).join("") + "</div></div>";
       return '<div class="dsec"><h3>' + esc(g) + '<span class="r num">' + n + "</span></h3><div class=\"list\" style=\"margin-top:0\">" + idxs.map((i) => {
         const e = d.entries[i], c = getCard(e.set + ":" + e.cn);
         const os = c ? ownState(c, e, d) : "miss";
         const p = entryPrice(e);
-        const title = os === "busy" ? "Owned, but in " + busyWhere(c, d) + ". Buy another" : { own: "Owned", alt: "Owned in a different printing", miss: "Missing", basic: "Basic land" }[os];
-        return '<button class="drow" data-act="deckCard" data-i="' + i + '"><span class="thumb">' + cimg(c, "small") + '</span><span class="q">' + e.qty + '</span><span class="om ' + (os === "own" ? "" : os) + '" title="' + title + '" aria-label="' + title + '"></span>' +
-          '<span class="n">' + esc(displayName(c)) + (e.finish !== "nonfoil" ? " " + finBadge(e.finish) : "") + "</span>" + (c ? manaHtml(c.mana_cost) : "") + '<span class="p">' + money(p == null ? null : p * e.qty) + "</span></button>";
+        const title = os === "busy" ? "Owned, but in " + busyWhere(c, d) + ". Buy another" : { own: "Owned", alt: "Owned in a different printing", miss: "Wanted, not owned", basic: "Basic land" }[os];
+        return '<div class="drow' + (e === dv.flash ? " flash" : "") + '"><button class="open" data-act="deckCard" data-i="' + i + '"><span class="thumb">' + cimg(c, "small") + '</span><span class="om ' + (os === "own" ? "" : os) + '" title="' + title + '" aria-label="' + title + '"></span>' +
+          '<span class="n">' + (e.qty > 1 ? e.qty + "× " : "") + esc(displayName(c)) + (e.finish !== "nonfoil" ? " " + finBadge(e.finish) : "") + '</span><span class="end">' + (c ? manaHtml(c.mana_cost) : "") + '<span class="p">' + money(p == null ? null : p * e.qty) + "</span></span></button>" + swapBtn(e, c, i) + "</div>";
       }).join("") + "</div></div>";
     }).join("") +
-    '<div class="legend"><span><i class="om"></i>Owned</span><span><i class="om alt"></i>Different printing owned</span><span><i class="om miss"></i>Missing</span>' + (d.status !== "built" ? '<span><i class="om busy"></i>In a built deck · buy another</span>' : "") + '<span><i class="om basic"></i>Basic land</span></div>';
+    '<div class="legend"><span><i class="om"></i>Owned</span><span><i class="om alt"></i>Different printing owned</span><span><i class="om miss"></i>Wanted, not owned</span>' + (d.status !== "built" ? '<span><i class="om busy"></i>In a built deck · buy another</span>' : "") + '<span><i class="om basic"></i>Basic land</span></div>';
   }
   function deckListOnly(){
     const d = deckById(dv.id), box = $("dList"); if (!d || !box) return;
@@ -1848,7 +1927,7 @@
     const n = deckCount(d);
     chk(n === 100, n === 100 ? "Exactly 100 cards" : n + " cards (needs exactly 100)", n === 100 ? "" : (n < 100 ? (100 - n) + " short." : (n - 100) + " over."));
     const counts = new Map();
-    rows.forEach((r) => { if (isBasic(r.c) || anyNumber(r.c)) return; const k = r.c.oracle_id || r.c.name; const o = counts.get(k) || { n: 0, name: displayName(r.c) }; o.n += r.e.qty; counts.set(k, o); });
+    rows.forEach((r) => { if (isBasic(r.c) || anyNumber(r.c)) return; const k = nameId(r.c); const o = counts.get(k) || { n: 0, name: displayName(r.c) }; o.n += r.e.qty; counts.set(k, o); });
     const dupes = Array.from(counts.values()).filter((o) => o.n > 1).map((o) => o.n + "× " + o.name);
     chk(!dupes.length, dupes.length ? "Duplicates found" : "Singleton", dupes.length ? "Only basic lands and “any number” cards may repeat." : "", dupes);
     const cmd = deckCommanders(d);
@@ -1870,10 +1949,10 @@
       { label: "Import list", icon: ICON.imp, run: () => importListSheet(d) },
       { label: "Export list", icon: ICON.share, run: () => shareFile(slug(d.name) + ".txt", deckText(d), "text/plain").then((r) => { if (r === "saved") toast("Saved " + slug(d.name) + ".txt"); }) },
       { label: "Copy list", icon: ICON.copy, run: () => copyText(deckText(d)) },
-      { label: "Duplicate", icon: ICON.copy, run: () => { const nd = clone(d); nd.id = slug(d.name) + "-" + uid().slice(-5); nd.name = d.name + " (copy)"; nd.created = nd.updated = today(); state.decks.push(nd); save("decks"); location.hash = "#/deck/" + encodeURIComponent(nd.id); toast("Duplicated."); } },
+      { label: "Duplicate", icon: ICON.copy, run: () => { const nd = clone(d); nd.id = slug(d.name) + "-" + uid().slice(-5); nd.name = d.name + " (copy)"; nd.created = nd.updated = today(); state.decks.push(nd); touch(); save("decks"); location.hash = "#/deck/" + encodeURIComponent(nd.id); toast("Duplicated."); } },
       { label: "Delete deck", icon: ICON.trash, danger: true, run: async () => {
         if (!(await confirmSheet({ title: "Delete " + d.name + "?", message: "This removes the deck from this device. Cards in your collection aren't affected.", ok: "Delete", danger: true }))) return;
-        state.decks = state.decks.filter((x) => x !== d); save("decks"); location.hash = "#/decks"; toast("Deck deleted.");
+        state.decks = state.decks.filter((x) => x !== d); touch(); save("decks"); location.hash = "#/decks"; toast("Deck deleted.");
       } },
     ]);
   }
@@ -1929,6 +2008,319 @@
     refresh();
   }
 
+  /* ============================ swap ============================ */
+  // "I don't want this one": what else could do its job in the deck, or another printing of it. data/swaps.json holds picks for
+  // the published decks (a job, the cards doing it, what could replace them and why). Your own cards and a live Scryfall
+  // search for the same job cover the rest. A swap changes the deck; the wishlist and cart follow from that.
+  const SW = { d: null, e: null, tab: "cards", back: "", data: null, err: "", live: new Map(), job: 0, more: null, prints: null, sort: "new", auto: null, top: 0 };
+  // What a card does, in words, how to tell from its text, and the same thing as a Scryfall search. First match first.
+  const JOBS = [
+    ["Counters spells", (t) => /\bcounter (target|that|up to \w+ target) [^.]*(spell|ability)/i.test(t), "otag:counterspell"],
+    ["Clears the board", (t) => /\b(destroy|exile) (all|each) [^.]*(creature|permanent|artifact|enchantment)|\b(all|each) (other )?(creatures?|non\w+ creatures?)[^.]* gets? -|damage to each (other )?creature|return (all|each) [^.]*(creature|permanent)[^.]*hand/i.test(t), "(otag:sweeper or otag:boardwipe)"],
+    ["Makes opponents sacrifice", (t) => /\b(each|target|that) (other )?(opponent|player)s? (each )?sacrifices? /i.test(t), "o:/(each|target) (other )?(opponent|player) sacrifices/"],
+    ["Gets lands back from the graveyard", (t) => /\b(play|return|put)[^.]*\blands?\b[^.]*(from|in) your graveyard/i.test(t), "(otag:regrowth-land or otag:reanimate-land or otag:recursion-land)"],
+    ["Brings creatures back to the battlefield", (t) => /\b(return|put)[^.]*creature cards?[^.]*graveyard[^.]*(to|onto) the battlefield/i.test(t), "otag:reanimate-creature"],
+    ["Gets cards back from the graveyard", (t) => /\breturn [^.]*from your graveyard to your hand/i.test(t), "otag:regrowth"],
+    ["Plays extra lands", (t) => /\bplay (an|one|two|three|up to \w+) additional lands?|put (a|any number of) lands? cards? from your hand onto the battlefield/i.test(t), "(otag:extra-land or otag:play-additional-land)"],
+    ["Puts lands onto the battlefield", (t) => /search your library for [^.]*\b(lands?|forests?|islands?|swamps?|mountains?|plains|deserts?)\b[^.]*battlefield/i.test(t), "otag:tutor-land-to-battlefield"],
+    ["Rewards playing lands", (t) => /\blandfall\b|whenever (a|an|another|one or more) lands? (you control )?enters?/i.test(t), '(kw:landfall or o:"land you control enters")'],
+    ["Makes mana", (t, c) => /\{t\}[^.\n]*: add|\badds? (one|two|three|\{|an additional)/i.test(t) && !/\bLand\b/.test(c.type_line), "(otag:mana-rock or otag:mana-dork or otag:ramp)"],
+    ["Makes Treasure", (t) => /\bcreates? [^.]*treasure/i.test(t), "o:/creates? [^.]*treasure/"],
+    ["Searches your deck for a card", (t) => /search your library for (a|an|up to \w+|two|any)[^.]*\bcards?\b/i.test(t), "otag:tutor -otag:tutor-land"],
+    ["Sacrifices your own creatures", (t) => /\bsacrifice (a|an|another|two|one or more|any number of|x) [^.:]*(creature|permanent|artifact|token)[^.:]*:/i.test(t), "(otag:sacrifice-outlet-creature or otag:sacrifice-outlet)"],
+    ["Pays off creatures dying", (t) => /\bwhenever [^.]*(creature|token)[^.]*\bdies?\b/i.test(t), "otag:death-trigger"],
+    ["Copies spells or creatures", (t) => /\bcopy (target|that|it)|token that's a copy|enters? (tapped )?as a copy/i.test(t), "(otag:copy-spell or otag:copy-creature)"],
+    ["Removes a creature", (t) => /\b(destroy|exile) (up to \w+ )?(another )?target [^.]*(creature|permanent)|target creature[^.]* gets -|damage to (any target|target creature|up to \w+ target)|\bfights?\b/i.test(t), "(otag:removal-creature or otag:removal-permanent)"],
+    ["Removes an artifact or enchantment", (t) => /\b(destroy|exile) (up to \w+ )?(another )?target [^.]*(artifact|enchantment|noncreature)/i.test(t), "(otag:removal-artifact or otag:removal-enchantment)"],
+    ["Returns things to their owner's hand", (t) => /\breturn (up to \w+ )?(another )?target [^.]*owner's hand/i.test(t), "otag:bounce"],
+    ["Protects your cards", (t) => /\b(gains?|have|has)\b[^.]*(hexproof|indestructible|shroud|protection from)|\bphases? out|prevent all/i.test(t), "(otag:gives-hexproof or otag:gives-indestructible or otag:gives-protection or otag:protects-creature)"],
+    ["Tempts you with the Ring", (t) => /the ring tempts you/i.test(t), 'o:"the ring tempts you"'],
+    ["Plays cards off the top of your library", (t) => /\b(play|cast)[^.]*from the top of your library|play the top card/i.test(t), "otag:cast-from-top"],
+    ["Makes creature tokens", (t) => /\bcreates? [^.]*creature tokens?/i.test(t), "o:/creates? [^.]*creature token/"],
+    ["Draws cards", (t) => /\bdraws? (a|an|one|two|three|four|five|seven|x|that many|cards|half)/i.test(t), "otag:draw"],
+    ["Fills your graveyard", (t) => /\bmills? (a|one|two|three|four|five|x|that many|cards)|put the rest into your graveyard|\bsurveil/i.test(t), "otag:mill-self"],
+    ["Boosts your creatures", (t) => /creatures you control (get|have|gain)|equipped creature gets|\+1\/\+1 counters? on/i.test(t), "(otag:anthem or otag:gives-evasion)"],
+  ];
+  const LAND_JOBS = [
+    ["Fetches a land", (t) => /search your library for/i.test(t), 't:land o:"search your library"'],
+    ["Desert", (t, c) => /\bDesert\b/.test(c.type_line), "t:desert"],
+    ["Makes your colors", (t, c) => (c.color_identity || []).length > 1 || /any color/i.test(t), ""],
+    ["Land with an extra ability", (t) => /\{[^}]+\}[^\n]*:(?!\s*add)/i.test(t), "t:land -t:basic otag:utility-land"],
+  ];
+  const jobCache = new WeakMap();
+  // [{ label, q }] for a card, at most three; every card gets at least one.
+  function jobsOf(c){
+    let out = jobCache.get(c); if (out) return out;
+    const t = [c.oracle_text].concat((c.faces || []).map((f) => f.oracle_text)).filter(Boolean).join("\n").replace(/\([^)]*\)/g, ""), land = isLand(c), ci = (c.color_identity || []).join("").toLowerCase();
+    out = (land ? LAND_JOBS : JOBS).filter((j) => j[1](t, c)).slice(0, 3).map((j) => ({ label: j[0], q: j[2] || (ci.length > 1 ? "t:land id=" + ci : 't:land o:"any color"') }));
+    if (!out.length) out = [land ? { label: "Land", q: "t:land -t:basic" } : { label: "Similar " + mainType(c).toLowerCase(), q: "t:" + mainType(c).toLowerCase() + " mv>=" + Math.max(0, (c.cmc || 0) - 1) + " mv<=" + ((c.cmc || 0) + 1) }];
+    jobCache.set(c, out);
+    return out;
+  }
+  const deckEntryCard = (e) => getCard(e.set + ":" + e.cn);
+  const freeCopies = (c, d) => ownedOracle(c) - inBuilt(c, d).n;
+  // Your own copy when you have one, then the cheapest printing Scryfall found, then the data that came with the picks.
+  function pickCard(name){
+    const k = localByName(name), mine = k && state.cards[k];
+    return (mine && ownedOracle(mine) ? mine : null) || SW.live.get(fold(name)) || (SW.data && SW.data.cards[name]) || mine || null;
+  }
+  // Everything to offer in place of a deck card, in groups: picks by job, then your own cards that do the same.
+  function swapGroups(){
+    const d = SW.d, c = deckEntryCard(SW.e), ci = new Set(deckIdentity(d)), used = new Set(d.entries.map(deckEntryCard).filter(Boolean).map(nameId).concat(nameId(c))), out = [];
+    const fits = (x) => !!x && !used.has(nameId(x)) && (x.color_identity || []).every((y) => ci.has(y));
+    const S = SW.data, own = S && S.decks[d.id], jobs = !S ? [] : (own || [].concat.apply([], Object.values(S.decks))).filter((j) => j.for.some((n) => fold(n) === nameId(c)) || j.picks.some((p) => fold(p[0]) === nameId(c)));
+    jobs.forEach((j) => {
+      const rows = [];
+      const put = (name, note) => { const x = pickCard(name); if (!fits(x)) return; used.add(nameId(x)); rows.push({ c: x, note }); };
+      // Cards you've swapped out of this job come first, with the note they had.
+      (d.swaps || []).forEach((s) => { if (j.for.some((n) => fold(n) === fold(s.out.name))) put(s.out.name, "You had this here before. " + (s.out.note || "")); });
+      j.picks.forEach((p) => put(p[0], own ? p[1] : ""));
+      const free = (r) => freeCopies(r.c, d) > 0 ? 0 : 1;
+      if (rows.length) out.push({ title: j.job, rows: rows.map((r, i) => [free(r), i, r]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]) });
+    });
+    // Lands can always go back to being a basic.
+    if (isLand(c) && !isBasic(c)){
+      const rows = d.entries.filter((e) => isBasic(deckEntryCard(e))).map((e) => ({ c: deckEntryCard(e), note: "One more " + deckEntryCard(e).name + ": always untapped, and every spell that fetches a basic can find it." }));
+      if (rows.length) out.push({ title: "A basic land instead", rows });
+    }
+    const mineJobs = jobsOf(c).map((j) => j.label), mine = [], seen = new Set();
+    Object.values(state.collection).forEach((e) => {
+      const x = state.cards[e.set + ":" + e.cn]; if (!x || seen.has(nameId(x)) || !fits(x) || /\bToken\b/.test(x.type_line || "") || x.legal_commander !== "legal" || isLand(x) !== isLand(c)) return;
+      const hit = jobsOf(x).findIndex((j) => j.label === mineJobs[0]); if (hit < 0) return;
+      seen.add(nameId(x)); mine.push({ c: x, score: hit * 6 + Math.abs((x.cmc || 0) - (c.cmc || 0)) * 2 + (mainType(x) === mainType(c) ? 0 : 3) + (freeCopies(x, d) > 0 ? 0 : 8) });
+    });
+    if (mine.length) out.push({ title: jobs.length ? "More of your own cards" : "Your own cards", rows: mine.sort((a, b) => a.score - b.score).slice(0, 6), picked: false });
+    return { groups: out, picked: jobs.length > 0 && out.some((g) => g.picked !== false), used };
+  }
+  // Can Play mode run the whole card? (null until the game's rules have loaded)
+  function autoOk(c){ if (!SW.auto) return null; if (c._auto == null) try { Object.defineProperty(c, "_auto", { value: !!SW.auto.coverage(c).full, writable: true, configurable: true }); } catch(e){ return null; } return c._auto; }
+
+  function openSwap(d, e, tab, back){
+    if (!d || !e || !deckEntryCard(e)) return;
+    SW.d = d; SW.e = e; SW.tab = isCmdSection(e.section) ? "prints" : tab || "cards"; SW.back = back || ""; SW.job = 0; SW.more = null; SW.prints = null; SW.err = "";
+    openSheet(swapHtml, { wide: true });
+    swapLoad();
+  }
+  const swapOpen = () => sheet.open && sheet.render === swapHtml;
+  async function swapLoad(){
+    const e = SW.e, tab = SW.tab, here = () => swapOpen() && SW.e === e && SW.tab === tab;
+    if (tab === "prints"){
+      if (SW.prints) return;
+      SW.prints = { list: [], loading: true, err: "" }; rerenderSheet();
+      try { SW.prints.list = await printKeys(deckEntryCard(e)); }
+      catch(x){ SW.prints.err = x.offline ? "You're offline, or Scryfall didn't answer." : x.status === 404 ? "No other printings found." : x.message; }
+      SW.prints.loading = false; if (here()) rerenderSheet();
+      return;
+    }
+    if (!SW.auto) import("./game/overrides.js").then((m) => { SW.auto = m; if (swapOpen()) rerenderSheet(); }).catch(() => {});
+    if (!SW.data) try {
+      const r = await fetch("data/swaps.json"); if (!r.ok) throw new Error("HTTP " + r.status);
+      const j = await r.json(); Object.values(j.cards).forEach((c) => { c.legal_commander = "legal"; c.prices = { usd: null, usd_foil: null, usd_etched: null }; }); SW.data = j;
+    } catch(x){ SW.err = "The picks couldn't be loaded. Are you online?"; }
+    if (!here()) return;
+    rerenderSheet();
+    const g = swapGroups(), names = [];
+    g.groups.forEach((x) => { if (x.picked !== false) x.rows.forEach((r) => { if (!ownedOracle(r.c) && !isBasic(r.c) && !SW.live.has(nameId(r.c))) names.push(r.c.name); }); });
+    // Today's price and picture: the cheapest printing of each pick, a dozen per request.
+    for (let i = 0; i < names.length; i += 12){
+      try {
+        const res = await sf("/cards/search?q=" + encodeURIComponent("(" + names.slice(i, i + 12).map((n) => '!"' + n.replace(/"/g, "") + '"').join(" or ") + ") game:paper prefer:usd-low"));
+        (res.data || []).forEach((raw) => { const c = trimCard(raw); rememberTemp(c); SW.live.set(nameId(c), c); });
+      } catch(x){ break; }
+      if (!here()) return;
+      rerenderSheet();
+    }
+    if (!g.picked) swapMore();
+  }
+  // Scryfall's most played cards that do the same job, closest in cost and type first.
+  async function swapMore(){
+    const d = SW.d, e = SW.e, c = deckEntryCard(e), j = jobsOf(c)[SW.job] || jobsOf(c)[0], m = SW.more = { job: SW.job, list: [], shown: 10, loading: true, err: "" };
+    rerenderSheet();
+    try {
+      const ci = deckIdentity(d).join("").toLowerCase() || "c";
+      const res = await sf("/cards/search?q=" + encodeURIComponent("(" + j.q + ")" + (isLand(c) ? "" : " -t:land") + " id<=" + ci + " f:" + (d.format === "other" ? "commander" : d.format || "commander") + " game:paper prefer:usd-low") + "&order=edhrec");
+      m.list = (res.data || []).map((raw, i) => { const x = trimCard(raw); rememberTemp(x); return { c: x, score: i + 12 * Math.abs((x.cmc || 0) - (c.cmc || 0)) + (mainType(x) === mainType(c) ? 0 : 30) }; }).sort((a, b) => a.score - b.score);
+    } catch(x){ m.err = x.offline ? "You're offline, or Scryfall didn't answer." : x.status === 404 ? "Nothing else found." : x.message; }
+    m.loading = false;
+    if (swapOpen() && SW.more === m) rerenderSheet();
+  }
+
+  function swapRow(r){
+    const c = r.c, k = rememberTemp(c), d = SW.d, own = ownedOracle(c), free = own ? freeCopies(c, d) : 0, p = cardPrice(c, "nonfoil"), text = (c.oracle_text || (c.faces || []).map((f) => f.oracle_text).join("\n")).replace(/\([^)]*\)/g, "");
+    const badges = (isBasic(c) ? "" : own ? (free > 0 ? '<span class="badge ok">You own it</span>' : '<span class="badge busy">Yours is in ' + esc(busyWhere(c, d)) + "</span>") : "") + (c.game_changer ? '<span class="badge warn">Game Changer</span>' : "") + (autoOk(c) === false ? '<span class="badge">Partly manual in Play</span>' : "");
+    return '<div class="swrow"><button class="look" data-act="swView" data-k="' + esc(k) + '" data-note="' + esc(r.note || "") + '" aria-label="Look at ' + esc(displayName(c)) + '">' + cimg(c, "small") + "</button>" +
+      '<div class="main"><div class="n"><b>' + esc(displayName(c)) + "</b>" + (free > 0 || isBasic(c) ? "" : '<span class="p num">' + money(p) + "</span>") + "</div>" +
+      '<div class="s">' + manaHtml(c.mana_cost) + "<span>" + esc(frontType(c).replace(/ — .*/, "")) + (c.pt ? " " + esc(c.pt) : "") + "</span></div>" +
+      '<div class="why' + (r.note ? "" : " txt") + '">' + (r.note ? esc(r.note) : textHtml(text)) + "</div>" +
+      '<div class="foot">' + (badges ? '<div class="bs">' + badges + "</div>" : "") + '<button class="btn sm pri" data-act="swIn" data-k="' + esc(k) + '" data-note="' + esc(r.note || "") + '">Swap in</button></div></div></div>';
+  }
+  function swapHtml(){
+    const d = SW.d, e = SW.e, c = deckEntryCard(e), cmd = isCmdSection(e.section);
+    const s = (d.swaps || []).find((x) => sameSlot(x.in, e) && !samePrint(x.out, x.in));
+    return (SW.back === "card" ? '<button class="backlink" data-act="swToCard">' + ICON.back + esc(displayName(c)) + "</button>" : "") +
+      '<h2 id="sheetTitle">' + (cmd ? "Pick a printing" : "Swap " + esc(displayName(c))) + "</h2>" +
+      '<p class="lead">' + (e.note ? "What it does here: " + esc(e.note) : "In " + esc(d.name) + ".") + "</p>" +
+      (s ? '<div class="box swwas"><div class="qrow"><div class="lbl">You swapped this in for ' + esc(s.out.name) + '</div><button class="btn sm" data-act="swBack" data-i="' + d.swaps.indexOf(s) + '">Put it back</button></div></div>' : "") +
+      (cmd ? "" : '<div class="seg swtabs" role="group" aria-label="Swap for"><button data-act="swTab" data-v="cards" aria-pressed="' + (SW.tab === "cards") + '">Other cards</button><button data-act="swTab" data-v="prints" aria-pressed="' + (SW.tab === "prints") + '">Other printings</button></div>') +
+      (SW.tab === "prints" ? swapPrintsHtml(d, e, c) : swapCardsHtml(d, e, c));
+  }
+  function swapCardsHtml(d, e, c){
+    if (!SW.data && !SW.err) return '<div class="loading"><span class="spin"></span></div>';
+    const g = swapGroups(), jobs = jobsOf(c), m = SW.more;
+    let h = g.groups.map((x) => '<div class="swgrp"><h3>' + esc(x.title) + "</h3>" + x.rows.map(swapRow).join("") + "</div>").join("");
+    if (!m) h += g.groups.length ? '<button class="btn block" data-act="swMore">More cards that do this</button>' : SW.err ? '<p class="note">' + esc(SW.err) + "</p>" : "";
+    else {
+      const list = m.list.filter((r) => !g.used.has(nameId(r.c)));
+      h += '<div class="swgrp"><h3>' + (g.groups.length ? "More cards that do this" : "Most played") + "</h3>" +
+        '<div class="chips">' + jobs.map((j, i) => '<button class="chip" data-act="swJob" data-i="' + i + '" aria-pressed="' + (i === m.job) + '">' + esc(j.label) + "</button>").join("") + "</div>" +
+        (m.loading ? '<div class="loading" style="padding:24px"><span class="spin"></span></div>' : m.err ? '<p class="note">' + esc(m.err) + "</p>" : !list.length ? '<p class="note">Nothing else found.</p>'
+          : list.slice(0, m.shown).map(swapRow).join("") + (list.length > m.shown ? '<button class="btn block" data-act="swShow">Show more</button>' : "")) + "</div>";
+    }
+    return h + '<a class="btn block" href="' + esc("https://claude.ai/new?q=" + encodeURIComponent("I don't want " + c.name + " in my " + d.name + " deck in my cards app" + (e.note ? ". Its job there: " + e.note : "") + "\n\nWhat else would do that job well? Cards I already own first.")) + '" target="_blank" rel="noopener">' + ICON.share + "Ask Claude for ideas</a>";
+  }
+  function swapPrintsHtml(d, e, c){
+    const P = SW.prints;
+    if (!P || P.loading) return '<div class="loading"><span class="spin"></span></div>';
+    if (P.err) return '<p class="note">' + esc(P.err) + "</p>";
+    const best = (x) => { const v = [x.prices && x.prices.usd, x.prices && x.prices.usd_foil, x.prices && x.prices.usd_etched].map(parseFloat).filter(isFinite); return v.length ? Math.min.apply(null, v) : 1e9; };
+    const mine = (x) => ownedPrint(cardKey(x)) ? 0 : 1, list = P.list.map(getCard).filter(Boolean).map((x, i) => [x, i]);
+    list.sort((a, b) => mine(a[0]) - mine(b[0]) || (SW.sort === "cheap" ? best(a[0]) - best(b[0]) : 0) || a[1] - b[1]);
+    const plain = !isSpecial(c, e.finish) && !e.pick;
+    return '<div class="swbar"><div class="seg" role="group" aria-label="Order"><button data-act="swSort" data-v="new" aria-pressed="' + (SW.sort !== "cheap") + '">Newest</button><button data-act="swSort" data-v="cheap" aria-pressed="' + (SW.sort === "cheap") + '">Cheapest</button></div><span class="note">' + plural(list.length, "printing") + "</span></div>" +
+      (e.pick ? '<div class="box swwas"><div class="qrow"><div class="lbl">You picked this printing<small>Only a copy of it counts as owned.</small></div><button class="btn sm" data-act="swAny">Any is fine</button></div></div>'
+        : plain && !isBasic(c) ? '<p class="note">Right now any printing will do, so the cart gets the cheapest. Pick one here to get exactly that one.</p>' : "") +
+      '<div class="grid dgrid swprints">' + list.map((r) => {
+        const x = r[0], k = cardKey(x), here = x.set === e.set && x.cn === e.cn, own = ownedPrint(k);
+        return '<div class="ptile' + (here ? " cur" : "") + '"><button class="look" data-act="swView" data-k="' + esc(k) + '" data-note="" aria-label="Look at the ' + esc(x.set_name) + ' printing">' + cimg(x, "normal", own ? '<span class="own">You own it</span>' : "") + "</button>" +
+          '<div class="cap"><b>' + esc(x.set_name) + "</b><span>" + esc((x.released || "").slice(0, 4)) + " · #" + esc(x.cn) + "</span></div>" +
+          (x.finishes && x.finishes.length ? x.finishes : ["nonfoil"]).map((f) => here && e.finish === f && (e.pick || !plain) ? '<span class="badge acc">' + ICON.check + "In your deck" + (f === "nonfoil" ? "" : ", " + FINISH_LABEL[f].toLowerCase()) + "</span>"
+            : '<button class="btn sm" data-act="swPrint" data-k="' + esc(k) + '" data-f="' + esc(f) + '"><span>' + esc(FINISH_LABEL[f] || f) + '</span><b class="num">' + money(parseFloat(x.prices && x.prices[FINISH_PRICE[f]]) || null) + "</b></button>").join("") + "</div>";
+      }).join("") + "</div>";
+  }
+
+  /* ---------- doing it ---------- */
+  const samePrint = (a, b) => a.set === b.set && a.cn === b.cn && a.finish === b.finish;
+  const sameSlot = (a, b) => samePrint(a, b) && a.section === b.section;
+  // Puts `ne` where `e` was, remembers the swap, and brings the wishlist and cart along.
+  function swapEntry(d, e, ne){
+    const old = deckEntryCard(e), c = deckEntryCard(ne), i = d.entries.indexOf(e), oldId = cartIdOf(old, e.finish, e.pick), print = sameCard(old, c), qty = print ? e.qty : 1;
+    const was = { name: old.name, set: e.set, cn: e.cn, finish: e.finish, section: e.section, note: e.note, pick: e.pick }, now = { name: c.name, set: ne.set, cn: ne.cn, finish: ne.finish, section: ne.section };
+    const ex = d.entries.find((x) => x !== e && sameSlot(x, ne));
+    if (ex) ex.qty += qty; else ne.qty = qty;
+    if (e.qty > qty){ e.qty -= qty; if (!ex) d.entries.splice(i + 1, 0, ne); } else d.entries.splice(i, 1, ...(ex ? [] : [ne]));
+    // A card that was itself swapped in: what counts is what you started from.
+    const L = (d.swaps || []).slice(), at = L.findIndex((s) => sameSlot(s.in, was)), first = at >= 0 ? L.splice(at, 1)[0].out : was;
+    if (!samePrint(first, now) || !!first.pick !== !!ne.pick) L.push({ out: first, in: now, at: today() });
+    if (L.length) d.swaps = L; else delete d.swaps;
+    deckTouched(d);
+    // Off the wishlist and out of the cart, unless a deck still needs it. Then the new one goes in if you don't have it.
+    const C = state.cart;
+    if (!deckWants().has(oldId)){ C.items = C.items.filter((it) => it.id !== oldId); if (!print) finishesFor(old).forEach((f) => { delete state.wishlist[ekey(old.set, old.cn, f)]; }); }
+    const st = ownState(c, ex || ne, d), buy = st === "miss" || st === "busy";
+    if (buy && !cartFind(c, ne.finish, ne.pick)) cartPut(c, ne.finish, qty, d.id, ne.pick);
+    C.edited = true; save("cart", "wishlist", "cards");
+    dv.flash = ex || ne;
+    const listed = (C.info[oldId] || {}).ebay;
+    return (buy ? " It's on your wishlist and in your cart." : isBasic(c) ? "" : " You already own it.") + (listed && listed.added && !cartById(oldId) ? (print ? " Take the old one out of your eBay cart." : " Take " + displayName(old) + " out of your eBay cart too.") : "");
+  }
+  function doSwap(ne, what){
+    const d = SW.d, e = SW.e; if (!d || d.entries.indexOf(e) < 0) return;
+    let tail = "";
+    closeSheet(() => { withUndo(() => what + tail, () => { tail = swapEntry(d, e, ne); }); refresh(); });
+  }
+  function swapIn(k, note){
+    let c = ensureCard(k) || getCard(k); const e = SW.e; if (!c) return;
+    // Your own copy goes in when you have one.
+    const held = Object.values(state.collection).find((x) => { const y = state.cards[x.set + ":" + x.cn]; return y && sameCard(y, c); });
+    if (held && !isBasic(c)) c = state.cards[held.set + ":" + held.cn];
+    const fs = c.finishes || [], f = held && !isBasic(c) ? held.finish : fs.indexOf("nonfoil") >= 0 || !fs.length ? "nonfoil" : fs[0];
+    const back = (SW.d.swaps || []).find((s) => fold(s.out.name) === nameId(c));
+    const ne = { set: c.set, cn: c.cn, finish: f, qty: 1, section: isBasic(c) ? ((SW.d.entries.find((x) => x.set === c.set && x.cn === c.cn) || {}).section || e.section) : e.section };
+    const n = back ? back.out.note : note; if (n && !isBasic(c)) ne.note = n;
+    doSwap(ne, displayName(deckEntryCard(e)) + " out, " + displayName(c) + " in.");
+  }
+  function putBack(d, i){
+    const s = (d.swaps || [])[i], e = s && d.entries.find((x) => sameSlot(x, s.in)); if (!e) return;
+    const ne = { set: s.out.set, cn: s.out.cn, finish: s.out.finish, qty: 1, section: s.out.section };
+    if (s.out.note) ne.note = s.out.note; if (s.out.pick) ne.pick = true;
+    SW.d = d; SW.e = e; doSwap(ne, displayName(getCard(s.out.set + ":" + s.out.cn) || s.out) + " is back.");
+  }
+  // A newer published version of a deck keeps the swaps you made here, unless it already has them or dropped the old card.
+  function keepSwaps(nd, ld){
+    const left = [];
+    (ld.swaps || []).forEach((s) => {
+      const has = (n) => nd.entries.find((x) => { const c = deckEntryCard(x); return c && nameId(c) === fold(n); }), e = has(s.out.name), print = fold(s.out.name) === fold(s.in.name), le = ld.entries.find((x) => sameSlot(x, s.in));
+      if (!e || !le || !deckEntryCard(le) || (print ? samePrint(e, s.in) : has(s.in.name) && !isBasic(deckEntryCard(le)))) return;
+      const ne = Object.assign({}, le, { section: e.section, qty: print ? e.qty : 1 }), i = nd.entries.indexOf(e), ex = nd.entries.find((x) => x !== e && sameSlot(x, ne));
+      if (ex) ex.qty += 1;
+      if (e.qty > ne.qty && !print){ e.qty -= 1; if (!ex) nd.entries.splice(i + 1, 0, ne); } else nd.entries.splice(i, 1, ...(ex ? [] : [ne]));
+      left.push(s);
+    });
+    if (left.length) nd.swaps = left; else delete nd.swaps;
+    return nd;
+  }
+
+  /* ---------- your swaps ---------- */
+  const swapLine = (s) => fold(s.out.name) === fold(s.in.name) ? s.in.name + ": use the (" + s.in.set + ") " + s.in.cn + (s.in.finish === "nonfoil" ? "" : " " + s.in.finish) + " printing" : s.out.name + " out, " + s.in.name + " (" + s.in.set + ") " + s.in.cn + (s.in.finish === "nonfoil" ? "" : " " + s.in.finish) + " in";
+  const swapList = () => state.decks.filter((d) => d.swaps && d.swaps.length).map((d) => d.name + " (decks/" + d.id + ".txt):\n" + d.swaps.map((s) => "- " + swapLine(s)).join("\n")).join("\n\n");
+  const swapAsk = () => "I swapped cards in my cards app. In the mtg repo, make the same swaps in the published decks, with a note on what each new card does there. Script any new card that Play mode can't run on its own. Then recheck prices for the new cards and update my cart.\n\n" + swapList();
+  function swapLogHtml(d){
+    const L = d.swaps || [];
+    if (!L.length) return '<h2 id="sheetTitle">Your swaps</h2><p class="lead">Nothing swapped in ' + esc(shortDeck(d.name)) + ' now.</p><div class="sheet-actions"><button class="btn pri" data-act="sheetClose">Done</button></div>';
+    return '<h2 id="sheetTitle">Your swaps</h2><p class="lead">In ' + esc(d.name) + ". They stay when a newer version of the deck is published.</p>" +
+      '<div class="box">' + L.map((s, i) => {
+        const a = getCard(s.out.set + ":" + s.out.cn), b = getCard(s.in.set + ":" + s.in.cn), print = a && b && sameCard(a, b);
+        return '<div class="qrow swlog">' + cimg(b, "small") + '<div class="lbl">' + esc(b ? displayName(b) : s.in.name) + "<small>" + (print ? esc(b.set_name + " #" + b.cn) + (s.in.finish === "nonfoil" ? "" : ", " + esc(FINISH_LABEL[s.in.finish].toLowerCase())) : "In for " + esc(a ? displayName(a) : s.out.name)) + '</small></div><button class="btn sm" data-act="swUndo" data-id="' + esc(d.id) + '" data-i="' + i + '">Put back</button></div>';
+      }).join("") + "</div>" +
+      '<div class="sheet-actions"><a class="btn pri" data-ask="swaps" href="' + esc("https://claude.ai/new?q=" + encodeURIComponent(swapAsk())) + '" target="_blank" rel="noopener">' + ICON.share + "Send to Claude</a></div>" +
+      '<p class="note">Claude makes the same swaps in the published deck and checks shop prices for the new cards.</p>';
+  }
+
+  /* ============================ wanted ============================ */
+  // A card in one of your decks that you don't have a free copy of is wanted, with nothing to tick: it's on the wishlist for as
+  // long as the deck calls for it. Cards you star yourself (state.wishlist) come on top of that.
+  const WANTS = { ver: -1, map: new Map() };
+  function deckWants(){
+    if (WANTS.ver === idxVer) return WANTS.map;
+    const map = new Map();
+    state.decks.forEach((d) => {
+      const here = new Map();
+      deckMissing(d).forEach((r) => { const id = cartIdOf(r.c, r.e.finish, r.e.pick), w = here.get(id); if (w) w.qty += r.e.qty; else here.set(id, { id, d, e: r.e, c: r.c, qty: r.e.qty }); });
+      here.forEach((w, id) => { const ex = map.get(id); if (ex){ ex.qty = Math.max(ex.qty, w.qty); ex.decks.push(d); } else { w.decks = [d]; map.set(id, w); } });
+    });
+    WANTS.ver = idxVer; WANTS.map = map;
+    return map;
+  }
+  // The deck need a card page stands for: its deck entry, else any deck that wants this printing or any printing of the card.
+  function wantFor(c){
+    const m = deckWants(), x = curDeckEntry();
+    if (x) return m.get(cartIdOf(c, x.e.finish, x.e.pick)) || null;
+    const f = finishesFor(c).find((y) => m.has(ekey(c.set, c.cn, y)));
+    return (f && m.get(ekey(c.set, c.cn, f))) || m.get("n:" + nameId(c)) || null;
+  }
+  const forDecks = (w) => "For " + w.decks.map((d) => shortDeck(d.name)).join(" and ");
+  function wishRows(){
+    const out = [], by = new Map();
+    deckWants().forEach((w) => { const r = { k: w.id, c: w.c, e: { set: w.e.set, cn: w.e.cn, finish: w.e.finish, qty: w.qty }, p: entryPrice(w.e), want: w }; by.set(w.id, r); out.push(r); });
+    Object.keys(state.wishlist).forEach((k) => {
+      const e = state.wishlist[k], c = getCard(e.set + ":" + e.cn); if (!c) return;
+      const r = by.get(k) || by.get(cartIdOf(c, e.finish));
+      if (r) r.e.qty = Math.max(r.e.qty, e.qty); else out.push({ k, c, e, p: entryPrice(e), ctx: "wish" });
+    });
+    return out;
+  }
+  // It arrived: into the collection, and off the cart.
+  function gotWant(w){
+    const c = w.c, k = ekey(w.e.set, w.e.cn, w.e.finish);
+    withUndo("Added " + displayName(c) + " to your collection", () => {
+      const e = state.collection[k];
+      if (e) e.qty += w.qty; else state.collection[k] = { set: w.e.set, cn: w.e.cn, finish: w.e.finish, qty: w.qty, added: today() };
+      delete state.wishlist[k]; state.cart.items = state.cart.items.filter((it) => it.id !== w.id);
+      touch(); save("collection", "wishlist", "cart");
+    });
+    rerenderSheet(); refresh();
+  }
+
   /* ============================ lists: binders + wishlist ============================ */
   function binderStats(id){
     let n = 0, v = 0;
@@ -1940,7 +2332,7 @@
       const binders = state.binders.map((b) => { const s = binderStats(b.id);
         return '<div class="row" style="padding-right:4px"><a class="main" href="#/binder/' + encodeURIComponent(b.id) + '" style="color:inherit;text-decoration:none;min-height:44px;display:flex;flex-direction:column;justify-content:center"><div class="t">' + esc(b.name) + '</div><div class="s num">' + plural(s.n, "card") + " · " + money(s.v) + "</div></a>" +
           '<button class="icon-btn" data-act="binderMenu" data-id="' + esc(b.id) + '" aria-label="Options for ' + esc(b.name) + '">' + ICON.dots + "</button></div>"; }).join("");
-      let wn = 0, wv = 0; Object.values(state.wishlist).forEach((e) => { wn += e.qty; wv += (entryPrice(e) || 0) * e.qty; });
+      let wn = 0, wv = 0; wishRows().forEach((r) => { wn += r.e.qty; wv += (r.p || 0) * r.e.qty; });
       const loose = binderStats(undefined);
       $("screen").innerHTML = topbar({ title: "Lists", actions: '<button class="icon-btn tint" data-act="newBinder" aria-label="New binder">' + ICON.plus + "</button>" }) +
         '<div class="page narrow">' +
@@ -1979,11 +2371,16 @@
     },
     update(){
       const res = $("wRes"); if (!res) return;
-      const rows = collRows(state.wishlist, {}).map((r) => Object.assign(r, { ctx: "wish" }));
+      const rows = wishRows().sort((a, b) => (b.p || 0) - (a.p || 0) || displayName(a.c).localeCompare(displayName(b.c)));
       const n = rows.reduce((a, r) => a + r.e.qty, 0), v = rows.reduce((a, r) => a + (r.p || 0) * r.e.qty, 0);
       $("wSum").innerHTML = "<span><b>" + n + "</b> wanted</span><span><b>" + money(v) + "</b> to buy</span>";
-      res.innerHTML = rows.length ? '<div class="btn-row" style="margin:6px 0 4px"><button class="btn sm soft" data-act="cartWish">' + ICON.cart + "Add all to cart</button></div>" + '<div class="list">' + rows.map(rowHtml).join("") + "</div>" + '<p class="note" style="margin-top:10px">Open a card to change how many you want or mark it acquired.</p>'
-        : emptyHtml("Your wishlist is empty", "Open any card from Search and add it to your wishlist.", '<br><a class="btn pri" href="#/search">Search cards</a>');
+      if (!rows.length){ res.innerHTML = emptyHtml("Your wishlist is empty", "Cards your decks need show up here on their own. You can also add any card from Search.", '<br><a class="btn pri" href="#/search">Search cards</a>'); return; }
+      const inCart = rows.every((r) => cartById(r.want ? r.want.id : cartIdOf(r.c, r.e.finish)));
+      const group = (title, list) => !list.length ? "" : '<div class="dsec"><h3>' + esc(title) + '<span class="r num">' + list.reduce((a, r) => a + r.e.qty, 0) + " · " + money(list.reduce((a, r) => a + (r.p || 0) * r.e.qty, 0)) + '</span></h3><div class="list" style="margin-top:0">' + list.map(rowHtml).join("") + "</div></div>";
+      const order = { building: 0, built: 1, wishlist: 2 }, decks = state.decks.filter((d) => rows.some((r) => r.want && r.want.d === d)).sort((a, b) => (order[a.status] != null ? order[a.status] : 3) - (order[b.status] != null ? order[b.status] : 3));
+      res.innerHTML = '<div class="btn-row" style="margin:6px 0 4px">' + (inCart ? '<a class="btn sm soft" href="#/cart">' + ICON.cart + "All in your cart</a>" : '<button class="btn sm soft" data-act="cartWish">' + ICON.cart + "Add all to cart</button>") + "</div>" +
+        decks.map((d) => group("For " + shortDeck(d.name), rows.filter((r) => r.want && r.want.d === d))).join("") + group(decks.length ? "Other cards you want" : "Wanted", rows.filter((r) => !r.want)) +
+        '<p class="note" style="margin-top:10px">A deck’s cards stay here until you own them, or until you swap or remove them in the deck.</p>';
     },
   };
 
@@ -2001,15 +2398,18 @@
   const shopLabel = (s) => s === "ck" ? "Card Kingdom" : (sellers()[s] || {}).name || "eBay";
   let cartPub = null, cartChecked = 0;
   // A Secret Lair, renamed or foil printing is its own line, because you want that copy. Anything else is any printing.
+  // So is a printing you picked in a deck.
   const isSpecial = (c, finish) => !!(c.flavor_name || c.set === "sld" || finish === "foil" || finish === "etched");
-  const cartIdOf = (c, finish) => isSpecial(c, finish) ? ekey(c.set, c.cn, finish) : "n:" + fold(c.name);
+  const cartIdOf = (c, finish, pick) => pick || isSpecial(c, finish) ? ekey(c.set, c.cn, finish) : "n:" + nameId(c);
+  const exact = (it) => it.id.slice(0, 2) !== "n:";
   const cartById = (id) => state.cart.items.find((it) => it.id === id) || null;
-  const cartFind = (c, finish) => cartById(cartIdOf(c, finish));
+  const cartFind = (c, finish, pick) => cartById(cartIdOf(c, finish, pick));
   const cartName = (it) => { const c = getCard(it.k); return c ? displayName(c) : it.name; };
   const cartItems = (shop) => state.cart.items.filter((it) => it.on && (!shop || shopOf(it) === shop));
   const qtyOf = (items) => items.reduce((a, it) => a + it.qty, 0);
   const cartCount = () => qtyOf(cartItems());
   const sheetFinish = (c) => { const x = curDeckEntry(); const f = c.finishes && c.finishes.length ? c.finishes : ["nonfoil"]; return x && f.indexOf(x.e.finish) >= 0 ? x.e.finish : f.indexOf("nonfoil") >= 0 ? "nonfoil" : f[0]; };
+  const sheetPick = () => { const x = curDeckEntry(); return !!(x && x.e.pick); };
   function cartEdited(){ state.cart.edited = true; save("cart"); refresh(); }
   function drawCartBadge(){
     const b = $("cartBtn"); if (!b) return;
@@ -2018,10 +2418,10 @@
     b.setAttribute("aria-label", "Cart, " + plural(n, "card"));
     b.innerHTML = ICON.cart.replace("i sm", "i") + '<span class="dot num">' + n + "</span>";
   }
-  function cartPut(c, finish, qty, deck){
-    const id = cartIdOf(c, finish), ex = cartById(id);
+  function cartPut(c, finish, qty, deck, pick){
+    const id = cartIdOf(c, finish, pick), ex = cartById(id), sp = isSpecial(c, finish);
     if (ex){ ex.qty += qty; ex.on = true; }
-    else state.cart.items.push({ id, k: cardKey(c), name: c.name, finish, qty, on: true, deck: deck || "", store: (state.cart.info[id] || {}).store || (isSpecial(c, finish) ? "ebay" : "ck") });
+    else state.cart.items.push(Object.assign({ id, k: cardKey(c), name: c.name, finish, qty, on: true, deck: deck || "", store: (state.cart.info[id] || {}).store || (sp ? "ebay" : "ck") }, pick && !sp ? { pick: true } : {}));
     state.cart.edited = true; save("cart");
   }
 
@@ -2054,7 +2454,7 @@
     return Object.keys(by).reduce((a, s) => a + shopTotal(s, by[s]), 0);
   }
   // Card Kingdom's price for a card, when its copy is the same thing: a Dune card's regular printing isn't.
-  function ckPrice(it){ const c = getCard(it.k), o = (state.cart.info[it.id] || {}).ck; return o && !(c && isSpecial(c, it.finish)) && o.price != null ? o.price : null; }
+  function ckPrice(it){ const c = getCard(it.k), o = (state.cart.info[it.id] || {}).ck; return o && !(c && exact(it)) && o.price != null ? o.price : null; }
   // How much less the eBay cards cost, shipping included, than the same cards would at Card Kingdom.
   function cartSaves(){
     const same = cartItems().filter((it) => shopOf(it) !== "ck" && ckPrice(it) != null && cartPrice(it).sure);
@@ -2084,25 +2484,26 @@
   }
   function shopLink(it, s){
     const o = offerAt(it, s), c = getCard(it.k) || { name: it.name };
-    return s === "ck" ? ckSearchUrl(c) : o ? o.url : sellers()[s] ? sellerLinks(s, [it])[0].url : ebayUrl(c);
+    return s === "ck" ? ckSearchUrl(c) : o ? o.url : sellers()[s] ? sellerLinks(s, [it])[0].url : ebayUrl(c, it.pick);
   }
   function cartAsk(){
     const own = Object.keys(sellers()).map(shopLabel);
     return "Build my card cart from this list. Compare Card Kingdom with " + (own.length ? "my eBay shops (" + own.join(", ") + ")" : "one or two big, well-rated eBay sellers") + " card by card, and move a card to eBay when that saves more than 50 cents. Keep the Card Kingdom order over $75 so it ships free. Only pick another seller for a card my shops don't have or when that saves more than $2.50. Then update the cart in my cards app.\n\n" +
-      cartItems().map((it) => { const c = getCard(it.k); return cartLine(it) + (c && isSpecial(c, it.finish) ? " (" + c.set + ") " + c.cn + (it.finish !== "nonfoil" ? " " + it.finish : "") : ""); }).join("\n");
+      cartItems().map((it) => { const c = getCard(it.k); return cartLine(it) + (c && exact(it) ? " (" + c.set + ") " + c.cn + (it.finish !== "nonfoil" ? " " + it.finish : "") : ""); }).join("\n") +
+      (swapList() ? "\n\nI also swapped these cards on my phone. Make the same swaps in the published decks, and script any new card Play mode can't run on its own:\n\n" + swapList() : "");
   }
 
   /* ---------- filling it ---------- */
   function deckMissing(d){ return d.entries.map((e) => ({ e, c: getCard(e.set + ":" + e.cn) })).filter((r) => { if (!r.c) return false; const s = ownState(r.c, r.e, d); return s === "miss" || s === "busy"; }); }
   function deckCartBtn(d){
     const miss = deckMissing(d); if (!miss.length) return "";
-    if (miss.every((r) => cartFind(r.c, r.e.finish))) return '<a class="btn sm soft" href="#/cart">' + ICON.cart + "In your cart</a>";
+    if (miss.every((r) => cartFind(r.c, r.e.finish, r.e.pick))) return '<a class="btn sm soft" href="#/cart">' + ICON.cart + "In your cart</a>";
     return '<button class="btn sm soft" data-act="cartDeck" data-id="' + esc(d.id) + '">' + ICON.cart + "Buy " + miss.reduce((a, r) => a + r.e.qty, 0) + " missing</button>";
   }
   function cartAddDeck(d){
     if (!d) return;
     let n = 0;
-    deckMissing(d).forEach((r) => { if (cartFind(r.c, r.e.finish)) return; cartPut(r.c, r.e.finish, r.e.qty, d.id); n += r.e.qty; });
+    deckMissing(d).forEach((r) => { if (cartFind(r.c, r.e.finish, r.e.pick)) return; cartPut(r.c, r.e.finish, r.e.qty, d.id, r.e.pick); n += r.e.qty; });
     location.hash = "#/cart";
     toast("Added " + plural(n, "card") + " to your cart.");
   }
@@ -2120,7 +2521,7 @@
   // Prices and listings from a published cart, kept for any of those cards you add later.
   function cartInfo(pub){
     const C = state.cart; C.info = {}; C.checked = pub.checked || ""; C.sellers = pub.sellers || {};
-    pub.items.forEach((p) => { const c = getCard(pubKey(p)); C.info[c ? cartIdOf(c, p.finish) : "n:" + fold(p.name)] = { name: p.name, store: p.store, ck: p.ck, ebay: p.ebay }; });
+    pub.items.forEach((p) => { const c = getCard(pubKey(p)); C.info[c ? cartIdOf(c, p.finish, p.pick) : "n:" + fold(p.name)] = { name: p.name, store: p.store, ck: p.ck, ebay: p.ebay }; });
   }
   async function cartLoad(pub, quiet){
     const need = pub.items.filter((p) => !getCard(pubKey(p)));
@@ -2130,9 +2531,9 @@
     C.items = pub.items.map((p) => {
       const k = pubKey(p), c = getCard(k);
       // Cards you've added to your collection on this device since the cart was made start unticked.
-      const e = c && d && d.entries.find((x) => { const y = getCard(x.set + ":" + x.cn); return y && y.oracle_id === c.oracle_id; });
+      const e = c && d && d.entries.find((x) => sameCard(getCard(x.set + ":" + x.cn), c));
       const have = !!e && ["miss", "busy"].indexOf(ownState(c, e, d)) < 0;
-      return { id: c ? cartIdOf(c, p.finish) : "n:" + fold(p.name), k, name: p.name, finish: p.finish || "nonfoil", qty: p.qty || 1, on: !have, have, store: p.store === "ebay" ? "ebay" : "ck", deck: pub.deck || "" };
+      return { id: c ? cartIdOf(c, p.finish, p.pick) : "n:" + fold(p.name), k, pick: p.pick, name: p.name, finish: p.finish || "nonfoil", qty: p.qty || 1, on: !have, have, store: p.store === "ebay" ? "ebay" : "ck", deck: pub.deck || "" };
     });
     C.seed = pub.updated; C.title = pub.title || ""; C.edited = false;
     save("cart"); refresh();
@@ -2151,15 +2552,15 @@
 
   /* ---------- cart screen ---------- */
   function cartRow(it, s){
-    const c = getCard(it.k), o = offerAt(it, s), pr = cartPrice(it), spec = c && isSpecial(c, it.finish), one = s === "ebay" && o;
+    const c = getCard(it.k), o = offerAt(it, s), pr = cartPrice(it), spec = c && exact(it), one = s === "ebay" && o;
     const warn = (t) => '<span class="warn">' + t + "</span>";
-    const sub = it.have ? warn("You have this now")
+    const sub = it.have ? warn("You have this now") : it.pick && !o && c ? esc(c.set_name + " #" + c.cn)
       : s === "ck" ? (o && o.stock === 0 ? warn("Not in stock at last check") : spec && !(o && o.edition) ? warn("Will be the cheapest printing") : o && o.edition ? (o.stock === 1 && o.price >= 5 ? "Last one · " : "") + (o.cond && o.cond !== "NM" ? cap(COND[o.cond] || esc(o.cond)) + " · " : "") + esc(o.edition) : "Any printing")
       : o ? esc(one && o.seller ? o.seller + (o.rating ? " (" + o.rating + ")" : "") : (o.what || "Picked listing").replace(/^Near mint · /, "")) : s === "ebay" ? "Opens a search, top-rated sellers" : "Price not checked there yet";
     // Under the price: shipping when it's extra, else what the other shop charges.
     const l = listing(it), ck = (state.cart.info[it.id] || {}).ck, small = one && o.ship ? "+" + money(o.ship) + " ship" : it.have || spec ? (one ? "free ship" : "")
       : s === "ck" ? (l && l.price != null ? "eBay " + money(l.price * it.qty * offRate(l.seller)) : "") : ckPrice(it) != null ? "CK " + money(ckPrice(it) * it.qty) : ck && ck.stock === 0 ? "not at CK" : one ? "free ship" : "";
-    const link = s === "ck" ? "" : '<a class="go" href="' + esc(shopLink(it, s)) + '" target="_blank" rel="noopener" data-seen="' + esc(it.id) + '" aria-label="Open ' + esc(cartName(it)) + ' on eBay">' + (it.seen ? ICON.check : ICON.ext) + "</a>";
+    const link = s === "ck" && !it.pick ? "" : '<a class="go" href="' + esc(shopLink(it, s)) + '" target="_blank" rel="noopener" data-seen="' + esc(it.id) + '" aria-label="Open ' + esc(cartName(it)) + (s === "ck" ? " at Card Kingdom" : " on eBay") + '">' + (it.seen ? ICON.check : ICON.ext) + "</a>";
     return '<div class="crow' + (it.on ? "" : " off") + (it.seen ? " seen" : "") + '"><button class="ck" role="checkbox" aria-checked="' + !!it.on + '" data-act="cartOn" data-id="' + esc(it.id) + '" aria-label="Buy ' + esc(cartName(it)) + '"><i>' + ICON.check + "</i></button>" +
       '<button class="body" data-act="cartItem" data-id="' + esc(it.id) + '"><span class="thumb">' + cimg(c, "small") + '</span><span class="main"><div class="n">' + (it.qty > 1 ? it.qty + "× " : "") + esc(cartName(it)) + '</div><div class="s">' + sub + "</div></span>" +
       '<span class="p">' + (pr.p == null ? "—" : (pr.sure ? "" : "~") + money(pr.p * it.qty * offRate(s))) + (small ? "<small>" + small + "</small>" : "") + "</span></button>" + link + "</div>";
@@ -2167,10 +2568,11 @@
   // One shop: who it is, one button for all your cards there, the cards, and "I ordered these".
   function shopPanel(s, list){
     const on = list.filter((it) => it.on), n = qtyOf(on), sel = sellers()[s], left = on.filter((it) => !inEbay(it)), m = qtyOf(left);
-    const links = !left.length ? [] : s === "ck" ? ckLinks(left) : sel ? sellerLinks(s, left) : [];
+    const own = s === "ck" ? left.filter((it) => it.pick) : [], fill = left.filter((it) => own.indexOf(it) < 0);
+    const links = !fill.length ? [] : s === "ck" ? ckLinks(fill) : sel ? sellerLinks(s, fill) : [];
     const about = s === "ck" ? [cartTotal(on) >= CK_FREE ? "Free shipping" : "Free shipping over $" + CK_FREE] : sel ? ["eBay · " + esc(sel.rating) + " positive · " + esc(sel.sold) + " sold", sel.ship ? money(sel.ship) + " shipping for the whole order" : "Free shipping"].concat(sel.off ? [sel.off + "% off orders over $" + sel.over + (offRate(s) < 1 ? ", taken off here" : "")] : []) : ["Cards your shops don't have, or charge more for."];
     const label = (l, i) => s === "ck" ? "Fill my Card Kingdom cart" + (links.length > 1 ? ", part " + (i + 1) + " of " + links.length : "") : links.length > 1 ? "Open " + (i ? "the next " : "the first ") + plural(l.n, "card") : m < n ? "Open the other " + plural(m, "card").replace(/^1 /, "") + " there" : "Open my " + plural(m, "card").replace(/^1 /, "") + " there";
-    const how = s === "ck" ? "There, tap <b>Find Cards</b>, then <b>Add Items to Cart</b>. It picks the cheapest copy of each card. Untick “G (Heavy Play)” first to skip worn ones."
+    const how = s === "ck" ? "There, tap <b>Find Cards</b>, then <b>Add Items to Cart</b>. It picks the cheapest copy of each card. Untick “G (Heavy Play)” first to skip worn ones." + (own.length ? " Printings you picked aren't in that list: add " + (own.length > 1 ? "those " + own.length : "that one") + " with the arrow beside " + (own.length > 1 ? "them" : "it") + "." : "")
       : (m > 1 ? "They're all on one page. Open each one" : "Open it there") + (sel && sel.tip ? ", " + esc(sel.tip) + ", then" : " and") + " tap <b>Add to cart</b>.";
     return '<div class="panel"><div class="shophd' + (links.length ? "" : " solo") + '"><div class="main"><h2>' + (sel || s === "ck" ? esc(shopLabel(s)) : "Other eBay sellers") + "</h2>" + about.map((t) => '<div class="s">' + t + "</div>").join("") + '</div><div class="p num">' + money(cartTotal(on)) + "<small>" + plural(n, "card") + "</small></div></div>" +
       (links.length ? '<div class="cartcta">' + links.map((l, i) => '<a class="btn pri block" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + label(l, i) + "</a>").join("") + '<p class="note">' + how + "</p></div>" : "") +
@@ -2212,9 +2614,15 @@
       box.innerHTML = h;
     },
   };
+  // The deck entry a cart line is for: the deck it was added from, else any deck that calls for it.
+  function cartEntry(it){
+    const ds = [deckById(it.deck)].concat(state.decks).filter(Boolean);
+    for (const d of ds){ const e = d.entries.find((x) => { const c = deckEntryCard(x); return c && cartIdOf(c, x.finish, x.pick) === it.id; }); if (e) return { d, e }; }
+    return null;
+  }
   function cartItemHtml(id){
     const it = cartById(id); if (!it) return '<h2 id="sheetTitle">Not in your cart</h2>';
-    const c = getCard(it.k), at = shopOf(it), spec = c && isSpecial(c, it.finish);
+    const c = getCard(it.k), at = shopOf(it), spec = c && exact(it);
     const shop = (s) => {
       const o = offerAt(it, s), priced = o && o.price != null, name = s === "ebay" ? (o && o.seller ? o.seller + " on eBay" : "Any eBay seller") : shopLabel(s);
       const text = s === "ck" ? (priced ? esc(o.edition) + " · " + (COND[o.cond] || esc(o.cond)) + (o.stock ? " · " + o.stock + " in stock" : "") : o ? "Not in stock at last check" : "The cheapest copy they have")
@@ -2225,7 +2633,7 @@
     return '<h2 id="sheetTitle">' + esc(cartName(it)) + '</h2><p class="lead">' + (spec ? esc((c.flavor_name ? c.name + " · " : "") + c.set_name + " #" + c.cn + (it.finish !== "nonfoil" ? " · " + FINISH_LABEL[it.finish] : "")) : "Any printing") + "</p>" +
       '<div class="box"><h3 id="buyFrom">Buy it from</h3><div class="buyfrom" role="radiogroup" aria-labelledby="buyFrom">' + ["ck"].concat(Object.keys(sellers()), "ebay").map(shop).join("") + "</div></div>" +
       '<div class="box gap"><div class="qrow" style="border-top:0"><div class="lbl">How many</div>' + stepper("cartQty", id, it.qty, "How many to buy") + "</div></div>" +
-      '<div class="sheet-actions">' + (c ? '<button class="btn" data-act="cartCard" data-id="' + esc(id) + '">Card details</button>' : "") + '<button class="btn danger" data-act="cartRemove" data-id="' + esc(id) + '">Remove</button></div>';
+      '<div class="sheet-actions">' + (cartEntry(it) ? '<button class="btn soft" data-act="cartSwap" data-id="' + esc(id) + '">' + ICON.swap + "Swap</button>" : "") + (c ? '<button class="btn" data-act="cartCard" data-id="' + esc(id) + '">Card details</button>' : "") + '<button class="btn danger" data-act="cartRemove" data-id="' + esc(id) + '">Remove</button></div>';
   }
   function cartMenu(){
     const items = [
@@ -2577,6 +2985,7 @@
     const pub = Array.isArray(seed.decks) ? seed.decks : [], pubIds = new Set(pub.map((d) => d.id));
     // Devices set up before this existed don't know which decks were published; those carry a bracket and archetype.
     const prev = new Set(meta.pubDecks || state.decks.filter((d) => d.bracket != null && d.archetype).map((d) => d.id));
+    Object.keys(seed.cards || {}).forEach((k) => { if (!state.cards[k]) state.cards[k] = seed.cards[k]; });
     const changed = [], removed = [], pubStatus = meta.pubStatus || {};
     state.decks = state.decks.filter((d) => { if (prev.has(d.id) && !pubIds.has(d.id)){ removed.push(d.name); return false; } return true; });
     pub.forEach((sd) => {
@@ -2587,9 +2996,8 @@
       const lst = ld.status === "owned" ? "built" : ld.status, was = pubStatus[ld.id];
       if (sd.status && lst !== sd.status && (!lst || was === undefined || lst === was || (was === "owned" && lst === "built"))){ ld.status = sd.status; changed.push(sd.name); }
       if ((ld.updated || "") > (sd.updated || "") && prev.has(ld.id)) return;
-      if (JSON.stringify(ld.entries) !== JSON.stringify(sd.entries) || ld.name !== sd.name){ state.decks[i] = sd; changed.push(sd.name); }
+      if (JSON.stringify(ld.entries) !== JSON.stringify(sd.entries) || ld.name !== sd.name){ state.decks[i] = keepSwaps(sd, ld); if (JSON.stringify(ld.entries) !== JSON.stringify(sd.entries)) changed.push(sd.name); }
     });
-    Object.keys(seed.cards || {}).forEach((k) => { if (!state.cards[k]) state.cards[k] = seed.cards[k]; });
     // New published collection rows. A device that hasn't tracked the published collection yet already has every row
     // from the lists published before collection sync existed (the last was 2026-11-22), so it takes rows added after that.
     const prevColl = Array.isArray(meta.pubColl) ? new Set(meta.pubColl) : null;
@@ -3017,7 +3425,11 @@
     fToggle: (el) => { const g = el.dataset.g, v = el.dataset.v, a = coll.f[g]; const i = a.indexOf(v); if (i >= 0) a.splice(i, 1); else a.push(v); coll.shownFn = null; collScreen.update(); rerenderSheet(); },
     setSort: (el) => { prefs.sort = el.dataset.v; if (el.dataset.v === "price" || el.dataset.v === "added") prefs.dir = "desc"; else prefs.dir = "asc"; savePrefs(); coll.shownFn = null; refresh(); rerenderSheet(); },
     setDir: (el) => { prefs.dir = el.dataset.v; savePrefs(); coll.shownFn = null; refresh(); rerenderSheet(); },
-    card: (el) => openCard(el.dataset.k, el.dataset.ctx === "wish" ? { wish: true } : {}),
+    card: (el) => {
+      const w = el.dataset.want && deckWants().get(el.dataset.want);
+      if (w) openCard(w.e.set + ":" + w.e.cn, { deck: w.d.id, entry: w.e }); else openCard(el.dataset.k, el.dataset.ctx === "wish" ? { wish: true } : {});
+    },
+    gotWant: () => { const c = getCard(CS.k), w = c && wantFor(c); if (w) gotWant(w); },
     // search
     exSearch: (el) => { srch.q = el.dataset.v; const i = $("sQ"); if (i) i.value = srch.q; runSearch(srch.q); },
     retrySearch: () => runSearch(srch.q),
@@ -3028,9 +3440,31 @@
     cq: (el) => adjustColl(CS.k, el.dataset.f, +el.dataset.d),
     wq: (el) => adjustWish(CS.k, el.dataset.f, +el.dataset.d),
     acquire: (el) => { const c = getCard(CS.k); if (c) acquire(c.set, c.cn, el.dataset.f); },
-    prints: () => loadPrints(),
+    prints: () => { const x = curDeckEntry(); if (x) openSwap(x.d, x.e, "prints", "card"); else return loadPrints(); },
     pSwitch: (el) => switchPrinting(CS.k, el.dataset.k),
     pAdd: (el) => { const c = getCard(el.dataset.k); if (!c) return; const f = (c.finishes || []).indexOf("nonfoil") >= 0 ? "nonfoil" : ((c.finishes || [])[0] || "nonfoil"); const back = CS.k; CS.k = el.dataset.k; adjustColl(el.dataset.k, f, 1); CS.k = back; rerenderSheet(); },
+    // swap
+    swap: () => { const x = curDeckEntry(); if (x) openSwap(x.d, x.e, "cards", "card"); },
+    swapAt: (el) => { const d = deckById(dv.id); if (d) openSwap(d, d.entries[+el.dataset.i]); },
+    swTab: (el) => { SW.tab = el.dataset.v; rerenderSheet(); swapLoad(); },
+    swJob: (el) => { SW.job = +el.dataset.i; swapMore(); },
+    swMore: () => swapMore(),
+    swShow: () => { if (SW.more){ SW.more.shown += 15; rerenderSheet(); } },
+    swSort: (el) => { SW.sort = el.dataset.v; rerenderSheet(); },
+    swView: (el) => { SW.top = $("sheetBody").scrollTop; openCard(el.dataset.k, { swap: true, note: el.dataset.note }); },
+    swReturn: () => { openSheet(swapHtml, { wide: true }); $("sheetBody").scrollTop = SW.top; },
+    swToCard: () => openCard(SW.e.set + ":" + SW.e.cn, { deck: SW.d.id, entry: SW.e }),
+    swIn: (el) => swapIn(el.dataset.k, el.dataset.note),
+    swPrint: (el) => {
+      const c = ensureCard(el.dataset.k) || getCard(el.dataset.k), e = SW.e; if (!c) return;
+      const ne = Object.assign({}, e, { set: c.set, cn: c.cn, finish: el.dataset.f, pick: true }); delete ne.printing_inferred; delete ne.price_usd;
+      doSwap(ne, "Now it’s the " + c.set_name + (ne.finish === "nonfoil" ? "" : " " + FINISH_LABEL[ne.finish].toLowerCase()) + " printing.");
+    },
+    swAny: () => { const ne = Object.assign({}, SW.e); delete ne.pick; doSwap(ne, "Any printing will do again."); },
+    swBack: (el) => putBack(SW.d, +el.dataset.i),
+    swapLog: () => { const d = deckById(dv.id); if (d) openSheet(() => swapLogHtml(deckById(d.id) || d)); },
+    swUndo: (el) => { const d = deckById(el.dataset.id); if (d) putBack(d, +el.dataset.i); },
+    cartSwap: (el) => { const it = cartById(el.dataset.id), x = it && cartEntry(it); if (x) openSwap(x.d, x.e); },
     pUse: (el) => {
       const x = curDeckEntry(), c = ensureCard(el.dataset.k) || getCard(el.dataset.k); if (!x || !c) return;
       x.e.set = c.set; x.e.cn = c.cn; delete x.e.printing_inferred;
@@ -3051,11 +3485,11 @@
     },
     // cart
     goCart: () => closeSheet(() => { location.hash = "#/cart"; }),
-    cartAdd: () => { const c = ensureCard(CS.k) || getCard(CS.k); if (!c) return; cartPut(c, sheetFinish(c), 1); toast("Added to your cart.", { label: "Open", run: () => ACT.goCart() }); rerenderSheet(); refresh(); },
+    cartAdd: () => { const c = ensureCard(CS.k) || getCard(CS.k); if (!c) return; cartPut(c, sheetFinish(c), 1, (curDeckEntry() || { d: {} }).d.id, sheetPick()); toast("Added to your cart.", { label: "Open", run: () => ACT.goCart() }); rerenderSheet(); refresh(); },
     cartDeck: (el) => cartAddDeck(deckById(el.dataset.id)),
     cartWish: () => {
       let n = 0;
-      Object.values(state.wishlist).forEach((e) => { const c = getCard(e.set + ":" + e.cn); if (c && !cartFind(c, e.finish)){ cartPut(c, e.finish, e.qty); n += e.qty; } });
+      wishRows().forEach((r) => { const w = r.want; if (cartById(w ? w.id : cartIdOf(r.c, r.e.finish))) return; cartPut(r.c, r.e.finish, r.e.qty, w ? w.d.id : "", !!(w && w.e.pick)); n += r.e.qty; });
       toast(n ? "Added " + plural(n, "card") + " to your cart." : "They're all in your cart already.");
       location.hash = "#/cart";
     },
@@ -3065,7 +3499,7 @@
     cartQty: (el) => { const it = cartById(el.dataset.f); if (!it) return; it.qty = Math.max(1, it.qty + +el.dataset.d); it.on = true; cartEdited(); rerenderSheet(); },
     cartStore: (el) => { const it = cartById(el.dataset.id); if (!it) return; it.store = el.dataset.v; it.any = it.store === "ebay"; it.seen = false; cartEdited(); rerenderSheet(); },
     cartRemove: (el) => { const it = cartById(el.dataset.id); if (it) closeSheet(() => { withUndo("Removed " + cartName(it) + ".", () => { state.cart.items = state.cart.items.filter((x) => x !== it); cartEdited(); }); }); },
-    cartCard: (el) => { const it = cartById(el.dataset.id), c = it && getCard(it.k); if (c) openCard(it.k); },
+    cartCard: (el) => { const it = cartById(el.dataset.id), c = it && getCard(it.k), x = it && cartEntry(it); if (x) openCard(x.e.set + ":" + x.e.cn, { deck: x.d.id, entry: x.e }); else if (c) openCard(it.k); },
     cartOrdered: (el) => cartOrdered(el.dataset.v),
     cartUse: () => { if (cartPub) return cartLoad(cartPub, true); },
     cartKeep: () => { if (!cartPub) return; cartInfo(cartPub); state.cart.seed = cartPub.updated; save("cart"); refresh(); },
@@ -3216,7 +3650,7 @@
   // Links that leave for a shop still open normally: opening an eBay listing ticks it off, and the Claude link also copies the list.
   document.addEventListener("click", (e) => {
     const el = e.target.closest("a[data-seen],a[data-ask]"); if (!el) return;
-    if (el.dataset.ask !== undefined){ try { navigator.clipboard.writeText(cartAsk()).catch(() => {}); } catch(err){} return; }
+    if (el.dataset.ask !== undefined){ try { navigator.clipboard.writeText(el.dataset.ask === "swaps" ? swapAsk() : cartAsk()).catch(() => {}); } catch(err){} return; }
     const ids = el.dataset.seen.split("|");
     state.cart.items.forEach((it) => { if (ids.indexOf(it.id) >= 0) it.seen = true; });
     save("cart"); setTimeout(refresh, 600);

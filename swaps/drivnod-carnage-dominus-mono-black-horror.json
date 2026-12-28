@@ -1,0 +1,1447 @@
+[
+ {
+  "job": "Creature that makes all players sacrifice",
+  "for": [
+   "Fleshbag Marauder",
+   "Merciless Executioner",
+   "Plaguecrafter"
+  ],
+  "picks": [
+   [
+    "Accursed Marauder",
+    "One mana less, but each player must give up a nontoken creature, so you can't offer a token."
+   ],
+   [
+    "Demon's Disciple",
+    "Each player sacrifices a creature or planeswalker when it enters; give up a Spawn and Drivnod doubles death triggers."
+   ],
+   [
+    "Slum Reaper",
+    "One mana more; each player sacrifices a creature when it enters, and Drivnod doubles your death triggers."
+   ],
+   [
+    "Gravelighter",
+    "Flying body that makes each player sacrifice, or draws a card instead if a creature already died this turn."
+   ],
+   [
+    "Merchant of Venom",
+    "One mana more; makes each player sacrifice and grows with every permanent anyone sacrifices afterward."
+   ],
+   [
+    "Wasteland Raider",
+    "Makes each player sacrifice; paying 2 extra mana adds a copy, so everyone sacrifices again."
+   ]
+  ]
+ },
+ {
+  "job": "Bigger sacrifice effect on a creature",
+  "for": [
+   "Gaius van Baelsar",
+   "Goremand",
+   "Voracious Fell Beast"
+  ],
+  "picks": [
+   [
+    "Sheoldred // The True Scriptures",
+    "Only opponents sacrifice a nontoken creature or planeswalker, and it can later transform for much bigger effects."
+   ],
+   [
+    "Vile Mutilator",
+    "Seven mana and a sacrificed creature or enchantment; each opponent loses a nontoken enchantment and a nontoken creature."
+   ],
+   [
+    "Dusk Mangler",
+    "Seven mana; after you pay an extra cost, each opponent sacrifices a creature, discards and loses 4 life."
+   ],
+   [
+    "Abyssal Gorestalker",
+    "Each player sacrifices two creatures, so your tokens dying can set off doubled death triggers."
+   ],
+   [
+    "Shadowgrange Archfiend",
+    "Each opponent loses their strongest creature and you gain life equal to the biggest one's power."
+   ],
+   [
+    "Wasteland Raider",
+    "Two mana less than the six-mana ones, and each player, including you, sacrifices a creature."
+   ],
+   [
+    "Slum Reaper",
+    "Four mana; each player sacrifices a creature, so feed it a token for doubled death triggers."
+   ]
+  ]
+ },
+ {
+  "job": "Low-cost way to force a sacrifice",
+  "for": [
+   "Tithing Blade // Consuming Sepulcher"
+  ],
+  "picks": [
+   [
+    "Crude Bent Blade",
+    "An opponent sacrifices a creature when it enters, then it stays to make your creature stronger."
+   ],
+   [
+    "Accursed Marauder",
+    "Two-mana creature that makes each player sacrifice a nontoken creature, and can be sacrificed later itself."
+   ],
+   [
+    "Innocent Blood",
+    "One mana: each player sacrifices a creature, so give up a token and Drivnod doubles your death triggers."
+   ],
+   [
+    "Liliana's Triumph",
+    "Instant that makes every opponent sacrifice a creature while yours all stay."
+   ],
+   [
+    "Diabolic Edict",
+    "Instant that makes one player sacrifice a creature; you can even target yourself to trigger a death."
+   ],
+   [
+    "Mire in Misery",
+    "Each opponent sacrifices a creature or enchantment of their choice; you lose nothing."
+   ],
+   [
+    "Trial of Ambition",
+    "One opponent sacrifices a creature; the enchantment then stays on the battlefield."
+   ]
+  ]
+ },
+ {
+  "job": "Forces a sacrifice turn after turn",
+  "for": [
+   "Braids, Cabal Minion"
+  ],
+  "picks": [
+   [
+    "Sheoldred, Whispering One",
+    "Seven mana: opponents sacrifice a creature each of their upkeeps, and you bring one back on yours."
+   ],
+   [
+    "Call to the Grave",
+    "Each player sacrifices a non-Zombie creature every upkeep, so keep it fed with tokens."
+   ],
+   [
+    "Anowon, the Ruin Sage",
+    "Each of your upkeeps, every player sacrifices a creature that isn't a Vampire."
+   ],
+   [
+    "Archfiend of Depravity",
+    "Flying Demon that limits each opponent to two creatures at the end of their turns; yours are safe."
+   ],
+   [
+    "Smokestack",
+    "Each player sacrifices a permanent for each soot counter, which you choose whether to add."
+   ],
+   [
+    "Ruthless Winnower",
+    "Every player, you included, sacrifices a creature that isn't an Elf at their upkeep."
+   ]
+  ]
+ },
+ {
+  "job": "Makes opponents keep sacrificing",
+  "for": [
+   "Butcher of Malakir",
+   "Braids, Cabal Minion"
+  ],
+  "picks": [
+   [
+    "Grave Pact",
+    "Three mana less than Butcher: each of your creature deaths makes others sacrifice, twice with Drivnod."
+   ],
+   [
+    "Dictate of Erebos",
+    "Each of your creature deaths makes opponents sacrifice, twice with Drivnod, and you can cast it anytime."
+   ],
+   [
+    "Sheoldred, Whispering One",
+    "Opponents sacrifice a creature every one of their upkeeps, and your dead creatures return on yours."
+   ],
+   [
+    "Archfiend of Depravity",
+    "At each opponent's end step, they sacrifice all but two of their creatures."
+   ],
+   [
+    "Call to the Grave",
+    "Every player sacrifices a non-Zombie creature each upkeep, including you, so bring spare bodies."
+   ]
+  ]
+ },
+ {
+  "job": "Drains whenever any creature dies",
+  "for": [
+   "Blood Artist",
+   "Falkenrath Noble"
+  ],
+  "picks": [
+   [
+    "The Meathook Massacre",
+    "Your creature deaths cost opponents 1 life, theirs gain you 1, both doubled by Drivnod."
+   ],
+   [
+    "Vein Ripper",
+    "Flying six-mana Vampire: each creature death drains an opponent for 2, twice with Drivnod."
+   ],
+   [
+    "Dreadhound",
+    "Every creature death makes each opponent lose 1 life, twice with Drivnod, though you gain nothing."
+   ],
+   [
+    "Dingus Staff",
+    "Any creature death deals 2 damage to its controller, twice with Drivnod, including your own creatures."
+   ],
+   [
+    "Vengeful Dead",
+    "Only Zombie deaths count, such as this one or Gravecrawler; each opponent loses 1 life, doubled."
+   ]
+  ]
+ },
+ {
+  "job": "Drains when your creatures die",
+  "for": [
+   "Zulaport Cutthroat",
+   "Vengeful Bloodwitch",
+   "Bastion of Remembrance"
+  ],
+  "picks": [
+   [
+    "Funeral Room // Awakening Hall",
+    "Each of your creature deaths drains every opponent, doubled by Drivnod; late game it returns your creatures."
+   ],
+   [
+    "Susurian Voidborn",
+    "Creature or artifact deaths of yours drain one opponent, and Drivnod doubles the creature ones."
+   ],
+   [
+    "Vindictive Vampire",
+    "Your other creatures' deaths deal 1 damage to each opponent and gain you life, twice with Drivnod."
+   ],
+   [
+    "Marionette Apprentice",
+    "Your creatures and artifacts dying cost each opponent 1 life; Drivnod doubles the creature deaths."
+   ],
+   [
+    "The Meathook Massacre",
+    "Each opponent loses 1 life when your creatures die, twice with Drivnod; opposing deaths gain you life."
+   ],
+   [
+    "Kalastria Highborn",
+    "Only Vampire deaths count; you may pay one black mana to drain 2 life, twice with Drivnod."
+   ],
+   [
+    "Dreadhound",
+    "Six mana; every creature death, yours or theirs, makes each opponent lose 1 life, doubled."
+   ]
+  ]
+ },
+ {
+  "job": "Hurts opponents for each death",
+  "for": [
+   "Syr Konrad, the Grim"
+  ],
+  "picks": [
+   [
+    "Dreadhound",
+    "Any creature death makes each opponent lose 1 life, doubled, and it mills three on entry."
+   ],
+   [
+    "Vindictive Vampire",
+    "Deals 1 damage to each opponent when your other creatures die, doubled, and gains you life."
+   ],
+   [
+    "The Meathook Massacre",
+    "Your creature deaths cost each opponent 1 life, doubled, and it can clear the board on entry."
+   ],
+   [
+    "Sanguinary Priest",
+    "Your other creatures' deaths deal 1 damage to any target, twice with Drivnod."
+   ],
+   [
+    "Vein Ripper",
+    "Every creature death makes one opponent lose 2 life and gains you 2, twice with Drivnod."
+   ],
+   [
+    "Marionette Apprentice",
+    "Two mana; your dying creatures and artifacts each cost every opponent 1 life."
+   ]
+  ]
+ },
+ {
+  "job": "Finishes off your opponents",
+  "for": [
+   "Gray Merchant of Asphodel",
+   "Revel in Riches"
+  ],
+  "picks": [
+   [
+    "Exsanguinate",
+    "Each opponent loses X life and you gain all of it, where X is the extra mana you pay."
+   ],
+   [
+    "Kokusho, the Evening Star",
+    "When it dies each opponent loses 5 life and you gain it; Drivnod doubles that."
+   ],
+   [
+    "Vein Ripper",
+    "Six-mana flier that drains an opponent for 2 on every creature death, twice with Drivnod."
+   ],
+   [
+    "Great Unclean One",
+    "At your end step each opponent loses 2 life, adding Demons while they have less life than you."
+   ],
+   [
+    "Gruesome Fate",
+    "Each opponent loses 1 life for every creature you control, so use it with many tokens."
+   ],
+   [
+    "Mortal Combat",
+    "You win at your upkeep if twenty or more creature cards are in your graveyard, a hard goal."
+   ]
+  ]
+ },
+ {
+  "job": "Rewards opposing creatures dying",
+  "for": [
+   "Revel in Riches"
+  ],
+  "picks": [
+   [
+    "Massacre Wurm",
+    "Shrinks opposing creatures on entry, and each one that dies costs its owner 2 life, twice with Drivnod."
+   ],
+   [
+    "Harvester of Souls",
+    "Draw a card whenever another nontoken creature dies, yours or theirs, twice with Drivnod."
+   ],
+   [
+    "Padishah Emperor Shaddam IV",
+    "While you're monarch, pay 1 life for a Treasure when another nontoken creature dies, twice with Drivnod."
+   ],
+   [
+    "Vein Ripper",
+    "Each creature that dies drains 2 life from an opponent, twice with Drivnod."
+   ],
+   [
+    "The Meathook Massacre",
+    "Gains you 1 life per opposing creature death and drains for yours, both doubled by Drivnod."
+   ],
+   [
+    "Kothophed, Soul Hoarder",
+    "Draws you a card, for 1 life, whenever an opponent's permanent hits the graveyard, doubled for creature deaths."
+   ]
+  ]
+ },
+ {
+  "job": "Turns your creatures into extra mana",
+  "for": [
+   "Pitiless Plunderer",
+   "Ruthless Technomancer"
+  ],
+  "picks": [
+   [
+    "Warren Soultrader",
+    "Pay 1 life and sacrifice another creature for a Treasure, as often as you like."
+   ],
+   [
+    "Ashnod's Altar",
+    "Sacrifice any creature for two colorless mana, with no limit, triggering your death effects."
+   ],
+   [
+    "Sifter of Skulls",
+    "Your other nontoken creatures leave Scions when they die, two with Drivnod; each gives one mana."
+   ],
+   [
+    "Illuminor Szeras",
+    "Taps and sacrifices a creature for black mana equal to that creature's mana value."
+   ],
+   [
+    "Fain, the Broker",
+    "Sacrifices creatures for counters, and once untapped can turn a counter into a Treasure."
+   ],
+   [
+    "Shambling Ghast",
+    "One-mana body whose death can make a Treasure, and Drivnod gives you two choices."
+   ],
+   [
+    "Common Crook",
+    "Leaves a Treasure when it dies, two with Drivnod; it only works from its own death."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that fetches basic lands",
+  "for": [
+   "Burnished Hart"
+  ],
+  "picks": [
+   [
+    "Solemn Simulacrum",
+    "Puts a basic Swamp onto the battlefield, and draws when it dies, two with Drivnod."
+   ],
+   [
+    "Scampering Surveyor",
+    "Fetches one land straight onto the battlefield as it enters, with no extra mana needed."
+   ],
+   [
+    "Beamsaw Prospector",
+    "Leaves a Lander when it dies, two with Drivnod; each can later fetch a Swamp."
+   ],
+   [
+    "Dauntless Scrapbot",
+    "Makes a Lander that fetches a Swamp later, and empties opponents' graveyards on entry."
+   ],
+   [
+    "Pilgrim's Eye",
+    "Flying artifact creature that puts a Swamp into your hand, not onto the battlefield."
+   ],
+   [
+    "Canoptek Wraith",
+    "Unblockable; after it hits a player, pay 3 and sacrifice it for two Swamps."
+   ]
+  ]
+ },
+ {
+  "job": "Artifact that makes two or more mana",
+  "for": [
+   "Sol Ring"
+  ],
+  "picks": [
+   [
+    "Thran Dynamo",
+    "Four mana for an artifact that taps for three colorless mana."
+   ],
+   [
+    "Worn Powerstone",
+    "Three mana, enters tapped, then taps for two colorless mana like Sol Ring."
+   ],
+   [
+    "Hedron Archive",
+    "Taps for two colorless mana, and can be sacrificed later to draw two cards."
+   ],
+   [
+    "Sisay's Ring",
+    "Four mana for the same two colorless mana Sol Ring gives."
+   ],
+   [
+    "Ur-Golem's Eye",
+    "Four mana, then taps for two colorless mana each turn."
+   ]
+  ]
+ },
+ {
+  "job": "Two-mana artifact that taps for mana",
+  "for": [
+   "Arcane Signet",
+   "Mind Stone"
+  ],
+  "picks": [
+   [
+    "Charcoal Diamond",
+    "Enters tapped, then taps for the black mana your spells need."
+   ],
+   [
+    "Fellwar Stone",
+    "Taps for a color your opponents' lands could make, which may not include black."
+   ],
+   [
+    "Thought Vessel",
+    "Taps for one colorless mana and removes your hand size limit."
+   ],
+   [
+    "Prismatic Lens",
+    "Taps for colorless mana, or pay 1 as well to make black mana."
+   ],
+   [
+    "Jet Medallion",
+    "Instead of making mana, it makes each of your black spells cost 1 less."
+   ],
+   [
+    "Solar Transformer",
+    "Enters tapped; makes colorless mana, and its energy gives black mana up to three times."
+   ],
+   [
+    "Guardian Idol",
+    "Enters tapped, makes colorless mana, and can briefly become a creature you could sacrifice."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that taps for mana",
+  "for": [
+   "Foreboding Statue // Forsaken Thresher"
+  ],
+  "picks": [
+   [
+    "Ornithopter of Paradise",
+    "One mana less: a flying artifact creature that taps for any color."
+   ],
+   [
+    "Alloy Myr",
+    "Three-mana artifact creature that taps for any color, without any transforming."
+   ],
+   [
+    "Palladium Myr",
+    "Artifact creature that taps for two colorless mana."
+   ],
+   [
+    "Leaden Myr",
+    "Two-mana artifact creature that taps for black mana."
+   ],
+   [
+    "Illuminor Szeras",
+    "Taps and sacrifices another creature for black mana equal to its mana value."
+   ],
+   [
+    "Hedron Crawler",
+    "Small two-mana artifact creature that taps for one colorless mana."
+   ]
+  ]
+ },
+ {
+  "job": "Extra value on each of your turns",
+  "for": [
+   "Black Market Connections"
+  ],
+  "picks": [
+   [
+    "Phyrexian Arena",
+    "Draws one card every upkeep for 1 life, with no other choices."
+   ],
+   [
+    "Bitterblossom",
+    "A flying Faerie token every upkeep for 1 life, steady food for sacrifice outlets."
+   ],
+   [
+    "Unholy Annex // Ritual Chamber",
+    "Draws a card each end step; you lose 2 life unless you control a Demon."
+   ],
+   [
+    "Dreadhorde Invasion",
+    "Grows a Zombie Army each upkeep for 1 life, and remakes it after you sacrifice it."
+   ],
+   [
+    "Graveborn Muse",
+    "Each upkeep draws a card per Zombie you control, itself included, at 1 life each."
+   ],
+   [
+    "Lolth, Spider Queen",
+    "Draw a card for 1 life on your turn, or spend loyalty to make two Spiders."
+   ]
+  ]
+ },
+ {
+  "job": "Makes tokens when your creatures die",
+  "for": [
+   "Pawn of Ulamog"
+  ],
+  "picks": [
+   [
+    "Sifter of Skulls",
+    "Your other nontoken creatures leave a mana-making Scion when they die, two with Drivnod."
+   ],
+   [
+    "Ogre Slumlord",
+    "Each other nontoken creature death, yours or theirs, can make a Rat, two with Drivnod."
+   ],
+   [
+    "Headless Rider",
+    "Only your nontoken Zombies count, itself included, leaving 2/2 Zombies, doubled by Drivnod."
+   ],
+   [
+    "Xathrid Necromancer",
+    "Your Humans, itself included, leave tapped 2/2 Zombies when they die, doubled by Drivnod."
+   ],
+   [
+    "Liliana's Devotee",
+    "At your end step, if a creature died this turn, pay two mana for a 2/2 Zombie."
+   ]
+  ]
+ },
+ {
+  "job": "Leaves tokens behind when it dies",
+  "for": [
+   "Nested Shambler",
+   "Carrier Thrall",
+   "Wurmcoil Larva"
+  ],
+  "picks": [
+   [
+    "Doomed Dissenter",
+    "Leaves a 2/2 Zombie when it dies, two with Drivnod, ready to sacrifice again."
+   ],
+   [
+    "Infestation Sage",
+    "One-mana body that leaves a flying Insect when it dies, two with Drivnod."
+   ],
+   [
+    "Myr Sire",
+    "Two-mana artifact creature that leaves a 1/1 Myr behind, two with Drivnod."
+   ],
+   [
+    "Hobbling Zombie",
+    "Deathtouch body that leaves a 2/2 Zombie, two with Drivnod; those Zombies can't block."
+   ],
+   [
+    "Deathbloom Thallid",
+    "Leaves a 1/1 Saproling when it dies, two with Drivnod."
+   ],
+   [
+    "Tangled Colony",
+    "Leaves a Rat for each damage dealt to it that turn, so sacrificing it undamaged makes none."
+   ],
+   [
+    "Debtors' Transport",
+    "Six mana; leaves two flying Spirits when it dies, four with Drivnod."
+   ]
+  ]
+ },
+ {
+  "job": "Keeps supplying creatures to sacrifice",
+  "for": [
+   "Ophiomancer"
+  ],
+  "picks": [
+   [
+    "Bitterblossom",
+    "Makes a flying Faerie token at each of your upkeeps, at 1 life each time."
+   ],
+   [
+    "Jadar, Ghoulcaller of Nephalia",
+    "Makes a Zombie at your end step if the last one is gone; it can't block."
+   ],
+   [
+    "Dreadhorde Invasion",
+    "Each upkeep grows your Zombie Army, or makes a new one if you sacrificed it."
+   ],
+   [
+    "Lord Skitter, Sewer King",
+    "Makes a new Rat before combat on each of your turns."
+   ],
+   [
+    "Breeding Pit",
+    "Makes a Thrull at your end step, but costs two black mana every upkeep to keep."
+   ],
+   [
+    "Tevesh Szat, Doom of Fools",
+    "Five mana; makes two Thrulls at a time, or swaps a creature for two cards."
+   ]
+  ]
+ },
+ {
+  "job": "Draws cards when your creatures die",
+  "for": [
+   "Midnight Reaper",
+   "Grim Haruspex"
+  ],
+  "picks": [
+   [
+    "Skullclamp",
+    "Attach it to a 1/1 token: it dies and you draw two cards, four with Drivnod."
+   ],
+   [
+    "Dark Prophecy",
+    "Each of your creature deaths draws a card for 1 life, twice with Drivnod; needs three black."
+   ],
+   [
+    "Morbid Opportunist",
+    "Draws when other creatures die, but only once each turn."
+   ],
+   [
+    "Species Specialist",
+    "Name a creature type, then draw whenever one of that type dies, yours or theirs."
+   ],
+   [
+    "Harvester of Souls",
+    "Six mana; draws whenever another nontoken creature dies, including opponents', doubled by Drivnod."
+   ],
+   [
+    "Undead Augur",
+    "Draws for 1 life when it or another Zombie of yours dies, doubled by Drivnod."
+   ],
+   [
+    "Agent Venom",
+    "Draws for 1 life when your other nontoken creatures die, doubled, and can be cast anytime."
+   ],
+   [
+    "Liliana, Dreadhorde General",
+    "Six mana; draws a card for each of your creature deaths, twice with Drivnod."
+   ]
+  ]
+ },
+ {
+  "job": "Draws cards as opposing creatures die",
+  "for": [
+   "Massacre Girl, Known Killer"
+  ],
+  "picks": [
+   [
+    "Harvester of Souls",
+    "Draws for each other nontoken creature that dies, yours or theirs, twice with Drivnod."
+   ],
+   [
+    "Morbid Opportunist",
+    "Any other creature dying draws you a card, limited to once each turn."
+   ],
+   [
+    "Kothophed, Soul Hoarder",
+    "Draws for 1 life whenever an opponent's permanent hits the graveyard, doubled for creatures."
+   ],
+   [
+    "Species Specialist",
+    "Choose a creature type your opponents use, then draw when those creatures die, twice with Drivnod."
+   ],
+   [
+    "Mari, the Killing Quill",
+    "Exiles opposing creatures that die; your Assassins and Rogues hitting players turns those into cards."
+   ]
+  ]
+ },
+ {
+  "job": "Pays mana to sacrifice for a card",
+  "for": [
+   "Skullport Merchant",
+   "Vampiric Rites"
+  ],
+  "picks": [
+   [
+    "Witch's Cauldron",
+    "Pay two mana and sacrifice a creature to draw a card and gain 1 life."
+   ],
+   [
+    "Dockside Chef",
+    "Pay two mana and sacrifice an artifact or creature, itself included, to draw."
+   ],
+   [
+    "Ahriman",
+    "Flying deathtouch body; pay 3 and sacrifice another creature or artifact to draw."
+   ],
+   [
+    "Cirith Ungol Patrol",
+    "Five-mana body; each sacrifice draws a card and leaves a Food behind."
+   ],
+   [
+    "Spark Reaper",
+    "Pay 3 and sacrifice a creature to draw a card and gain 1 life."
+   ],
+   [
+    "Erebos, Bleak-Hearted",
+    "Pay 2 life to draw when your other creatures die, and it can sacrifice them too."
+   ]
+  ]
+ },
+ {
+  "job": "Sacrifices your things for extra cards",
+  "for": [
+   "Deadly Dispute"
+  ],
+  "picks": [
+   [
+    "Village Rites",
+    "One mana: sacrifice a creature to draw two cards, without the Treasure."
+   ],
+   [
+    "Corrupted Conviction",
+    "One-mana instant that turns a creature you were losing into two cards."
+   ],
+   [
+    "Fanatical Offering",
+    "Same cost and two cards, making a Map that helps a creature instead of a Treasure."
+   ],
+   [
+    "Costly Plunder",
+    "Sacrifice an artifact or creature at instant speed to draw two cards."
+   ],
+   [
+    "Plumb the Forbidden",
+    "Sacrifice any number of creatures, drawing a card and losing 1 life for each."
+   ],
+   [
+    "Altar's Reap",
+    "Sacrifice a creature at any time to draw two cards."
+   ]
+  ]
+ },
+ {
+  "job": "Draws a big batch of cards",
+  "for": [
+   "God-Eternal Bontu"
+  ],
+  "picks": [
+   [
+    "Disciple of Bolas",
+    "Sacrifice one creature to draw cards and gain life equal to its power."
+   ],
+   [
+    "Plumb the Forbidden",
+    "Instant: sacrifice any number of creatures, drawing and losing 1 life for each one."
+   ],
+   [
+    "Corpse Augur",
+    "When it dies, draw and lose life equal to the creature cards in one graveyard."
+   ],
+   [
+    "Liliana's Standard Bearer",
+    "Cast it after creatures die to draw a card for each of yours that died that turn."
+   ],
+   [
+    "Ambition's Cost",
+    "Simply draws three cards and costs you 3 life, with no sacrifices."
+   ],
+   [
+    "Skeletal Scrying",
+    "Exile cards from your graveyard to draw that many, losing 1 life each."
+   ],
+   [
+    "Decree of Pain",
+    "Eight mana: destroys all creatures and draws you a card for each one."
+   ]
+  ]
+ },
+ {
+  "job": "Keeps drawing as the game goes on",
+  "for": [
+   "Dread Presence"
+  ],
+  "picks": [
+   [
+    "Phyrexian Arena",
+    "Draws an extra card every upkeep for 1 life, with no Swamps needed."
+   ],
+   [
+    "Graveborn Muse",
+    "Draws a card per Zombie you control each upkeep, itself included, at 1 life each."
+   ],
+   [
+    "Seer's Sundial",
+    "Each land that enters lets you pay 2 to draw a card."
+   ],
+   [
+    "Unholy Annex // Ritual Chamber",
+    "Draws at your end step; with a Demon it drains opponents, otherwise you lose 2 life."
+   ],
+   [
+    "Mirror of Galadriel",
+    "Pay mana to scry and draw, one less for each legendary creature you control."
+   ]
+  ]
+ },
+ {
+  "job": "Gives cards when it dies",
+  "for": [
+   "Nothic"
+  ],
+  "picks": [
+   [
+    "Corpse Augur",
+    "Draws one card per creature card in a graveyard, losing that much life, twice with Drivnod."
+   ],
+   [
+    "Solemn Simulacrum",
+    "Fetches a Swamp on entry and draws a card when it dies, two with Drivnod."
+   ],
+   [
+    "Filigree Familiar",
+    "Three-mana artifact creature that draws a card when it dies, two with Drivnod."
+   ],
+   [
+    "Novice Occultist",
+    "Two mana; draws a card for 1 life when it dies, twice with Drivnod."
+   ],
+   [
+    "Undead Augur",
+    "Draws for 1 life when it or another of your Zombies dies, doubled by Drivnod."
+   ],
+   [
+    "Runed Servitor",
+    "Its death makes every player draw, so opponents benefit too; Drivnod doubles it."
+   ]
+  ]
+ },
+ {
+  "job": "Sacrifices creatures without using mana",
+  "for": [
+   "Viscera Seer",
+   "Carrion Feeder",
+   "Woe Strider",
+   "Umbral Collar Zealot",
+   "Yahenni, Undying Partisan"
+  ],
+  "picks": [
+   [
+    "Bloodflow Connoisseur",
+    "Sacrifice any number of creatures for free, gaining a lasting counter each time."
+   ],
+   [
+    "Nantuko Husk",
+    "Free sacrifices give it +2/+2 until end of turn; it's a Zombie for Gravecrawler."
+   ],
+   [
+    "Phyrexian Ghoul",
+    "Free sacrifices make it bigger for the turn, and it's a Zombie for Gravecrawler."
+   ],
+   [
+    "Bloodthrone Vampire",
+    "Two mana; each free sacrifice gives it +2/+2 until end of turn."
+   ],
+   [
+    "Vampire Aristocrat",
+    "Three-mana creature that sacrifices others for free to grow until end of turn."
+   ],
+   [
+    "Altar of Dementia",
+    "Free sacrifice artifact that mills a player, which can fill your own graveyard."
+   ],
+   [
+    "Ashnod's Altar",
+    "Free to activate, and each creature sacrificed gives you two colorless mana."
+   ],
+   [
+    "Yawgmoth, Thran Physician",
+    "Pay 1 life to sacrifice a creature, shrinking another creature and drawing a card."
+   ],
+   [
+    "Warren Soultrader",
+    "A Zombie that sacrifices for 1 life each, giving you a Treasure every time."
+   ]
+  ]
+ },
+ {
+  "job": "Sacrifices creatures to hurt opponents",
+  "for": [
+   "Priest of Forgotten Gods",
+   "Gríma Wormtongue"
+  ],
+  "picks": [
+   [
+    "Bontu the Glorified",
+    "Pay two mana per sacrifice to drain each opponent for 1, any number of times."
+   ],
+   [
+    "Blasting Station",
+    "Sacrifice a creature for 1 damage anywhere; it untaps whenever a creature enters."
+   ],
+   [
+    "Sadistic Hypnotist",
+    "Sacrifices creatures to make a player discard two cards, only when you could cast a sorcery."
+   ],
+   [
+    "Attrition",
+    "Pay one black mana and sacrifice a creature to destroy a nonblack creature."
+   ],
+   [
+    "Phyrexian Plaguelord",
+    "Sacrifice creatures for free to give a creature -1/-1 each time."
+   ],
+   [
+    "Yawgmoth, Thran Physician",
+    "Pay 1 life and sacrifice to put a -1/-1 counter on a creature and draw."
+   ]
+  ]
+ },
+ {
+  "job": "Sacrifices creatures to shrink theirs",
+  "for": [
+   "Chittering Witch"
+  ],
+  "picks": [
+   [
+    "Phyrexian Plaguelord",
+    "Free sacrifices each give -1/-1, or sacrifice itself to give -4/-4."
+   ],
+   [
+    "Yawgmoth, Thran Physician",
+    "Each sacrifice costs 1 life, puts a -1/-1 counter on a creature and draws a card."
+   ],
+   [
+    "Erebos, Bleak-Hearted",
+    "Pay two mana and sacrifice another creature to give a creature -2/-1."
+   ],
+   [
+    "Attrition",
+    "Pay one black mana and sacrifice a creature to destroy a nonblack creature outright."
+   ],
+   [
+    "Plagued Rusalka",
+    "One-mana outlet: pay one black mana and sacrifice a creature to give -1/-1."
+   ]
+  ]
+ },
+ {
+  "job": "Land that sacrifices your creatures",
+  "for": [
+   "High Market"
+  ],
+  "picks": [
+   [
+    "Phyrexian Tower",
+    "Sacrifice a creature for two black mana instead of 1 life."
+   ],
+   [
+    "Lazotep Quarry",
+    "Sacrifice a creature for one mana of any color, triggering your death effects."
+   ],
+   [
+    "Miren, the Moaning Well",
+    "Pay 3 to sacrifice a creature and gain life equal to its toughness."
+   ],
+   [
+    "Hostile Hostel // Creeping Inn",
+    "Pay 1 and sacrifice a creature, only at sorcery speed; the third time transforms it."
+   ],
+   [
+    "Fountainport",
+    "Sacrifices tokens only: pay 2 and give one up to draw a card."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that comes back to be resacrificed",
+  "for": [
+   "Reassembling Skeleton",
+   "Gravecrawler",
+   "Bloodghast",
+   "Haunt of the Dead Marshes"
+  ],
+  "picks": [
+   [
+    "Nether Traitor",
+    "When another of your creatures dies, pay one black mana to bring it back."
+   ],
+   [
+    "Tenacious Dead",
+    "When it dies, pay two mana and it comes back tapped, ready to sacrifice again."
+   ],
+   [
+    "Dread Wanderer",
+    "Returns for three mana, but only if you have one card or fewer in hand."
+   ],
+   [
+    "Sanitarium Skeleton",
+    "Pay three mana to get it back to your hand, then cast it again."
+   ],
+   [
+    "Despoiler of Souls",
+    "Returns by paying two black mana and exiling two other creature cards from your graveyard."
+   ],
+   [
+    "Relentless Dead",
+    "When it dies, pay one black mana to return it to your hand."
+   ],
+   [
+    "Bloodsoaked Champion",
+    "Returns for two mana on turns when you have attacked."
+   ],
+   [
+    "Forsaken Miner",
+    "Returns for one black mana when you target an opponent or something of theirs."
+   ]
+  ]
+ },
+ {
+  "job": "Returns creature cards to your hand",
+  "for": [
+   "Unseal the Necropolis"
+  ],
+  "picks": [
+   [
+    "Soul Salvage",
+    "Returns up to two of your creature cards to hand, without milling anyone."
+   ],
+   [
+    "Macabre Waltz",
+    "Two mana: take back two creature cards, then discard one card."
+   ],
+   [
+    "Morgue Theft",
+    "Returns one creature card, and can be cast again later from your graveyard."
+   ],
+   [
+    "Gathering of Darkness",
+    "Returns one creature card and builds a Goblin Army you can sacrifice."
+   ],
+   [
+    "Phyrexian Reclamation",
+    "Stays on the battlefield: pay two mana and 2 life for each creature card."
+   ],
+   [
+    "Raise Dead",
+    "One mana to return a single creature card to your hand."
+   ],
+   [
+    "Cemetery Recruitment",
+    "Returns one creature card, drawing a card too if it's a Zombie."
+   ]
+  ]
+ },
+ {
+  "job": "Brings creatures back onto the battlefield",
+  "for": [
+   "Rewrite Regrets",
+   "Ruthless Technomancer"
+  ],
+  "picks": [
+   [
+    "Victimize",
+    "Sacrifice one creature to return two from your graveyard, a death Drivnod doubles."
+   ],
+   [
+    "Animate Dead",
+    "Two mana to take a creature from any graveyard; it gets -1/-0."
+   ],
+   [
+    "Zombify",
+    "Returns any one of your creature cards to the battlefield, with no size limit."
+   ],
+   [
+    "Reanimate",
+    "One mana to take a creature from any graveyard, losing life equal to its mana value."
+   ],
+   [
+    "Stitch Together",
+    "Returns a creature to your hand, or to the battlefield with seven cards in your graveyard."
+   ],
+   [
+    "Dread Return",
+    "Returns a creature, and can be cast again from the graveyard by sacrificing three creatures."
+   ],
+   [
+    "Summon Undead",
+    "May mill three first, then returns one of your creatures to the battlefield."
+   ],
+   [
+    "Defossilize",
+    "Returns your creature and lets it explore twice, giving cards or counters."
+   ]
+  ]
+ },
+ {
+  "job": "Shrinks every creature to clear the board",
+  "for": [
+   "Black Sun's Zenith",
+   "Toxic Deluge"
+  ],
+  "picks": [
+   [
+    "Languish",
+    "All creatures get -4/-4; Drivnod has 3 toughness, so it dies too."
+   ],
+   [
+    "Infest",
+    "All creatures get -2/-2, which Drivnod survives to double your death triggers."
+   ],
+   [
+    "Drown in Sorrow",
+    "All creatures get -2/-2, sparing Drivnod, and you may move your top card to the bottom."
+   ],
+   [
+    "Mutilate",
+    "Shrinks everything by your Swamp count, which is large in this deck."
+   ],
+   [
+    "Yahenni's Expertise",
+    "All creatures get -3/-3, Drivnod too, then you may cast a spell costing 3 or less free."
+   ],
+   [
+    "The Meathook Massacre",
+    "You choose how much to shrink, and it stays to drain when your creatures die."
+   ],
+   [
+    "Massacre Wurm",
+    "Creature that gives only opponents' creatures -2/-2, then punishes each of their deaths."
+   ]
+  ]
+ },
+ {
+  "job": "Destroys every creature",
+  "for": [
+   "Villainous Wrath"
+  ],
+  "picks": [
+   [
+    "Damnation",
+    "Four mana to destroy all creatures, without also making an opponent lose life."
+   ],
+   [
+    "Deadly Tempest",
+    "Destroys all creatures, and each player loses life for each one they lost."
+   ],
+   [
+    "Decree of Pain",
+    "Eight mana: destroys everything and draws you a card per creature destroyed."
+   ],
+   [
+    "Bontu's Last Reckoning",
+    "Three mana to destroy all creatures, but your lands stay tapped next turn."
+   ],
+   [
+    "Crux of Fate",
+    "Destroys every creature that isn't a Dragon, or every Dragon."
+   ]
+  ]
+ },
+ {
+  "job": "Exiles an opposing creature",
+  "for": [
+   "Final Vengeance",
+   "Gravkill"
+  ],
+  "picks": [
+   [
+    "Eaten Alive",
+    "One mana if you sacrifice a creature, or five without, to exile a creature or planeswalker."
+   ],
+   [
+    "Feed the Serpent",
+    "Instant that exiles a creature or planeswalker, with nothing to sacrifice."
+   ],
+   [
+    "Vraska's Contempt",
+    "Exiles a creature or planeswalker at instant speed and gains you 2 life."
+   ],
+   [
+    "Eat to Extinction",
+    "Same cost as Gravkill: exiles a creature or planeswalker, then lets you check your top card."
+   ],
+   [
+    "Baleful Mastery",
+    "Exiles a creature or planeswalker; pay less if you let an opponent draw."
+   ]
+  ]
+ },
+ {
+  "job": "Removes a creature or enchantment",
+  "for": [
+   "Feed the Swarm"
+  ],
+  "picks": [
+   [
+    "Withering Torment",
+    "Instant that destroys a creature or enchantment for 2 life."
+   ],
+   [
+    "Mire in Misery",
+    "Each opponent chooses a creature or enchantment to sacrifice, costing you no life."
+   ],
+   [
+    "Pharika's Libation",
+    "Instant: an opponent sacrifices a creature or an enchantment, whichever you pick."
+   ],
+   [
+    "Meteor Golem",
+    "Seven mana creature that destroys any nonland permanent of an opponent on entry."
+   ],
+   [
+    "Lunatic Pandora",
+    "Later pay 6 and sacrifice it to destroy any nonland permanent."
+   ],
+   [
+    "Giant's Boulder",
+    "Makes mana early, then pay 7 to destroy any permanent."
+   ]
+  ]
+ },
+ {
+  "job": "Instant that shrinks one creature",
+  "for": [
+   "Wither and Bloom",
+   "Dubious Delicacy"
+  ],
+  "picks": [
+   [
+    "Last Gasp",
+    "Two-mana instant giving -3/-3, the same size as the card it replaces."
+   ],
+   [
+    "Grasp of Darkness",
+    "Gives -4/-4 at instant speed, using two black mana."
+   ],
+   [
+    "Tragic Slip",
+    "Gives -1/-1, or -13/-13 if a creature has died this turn, which you can arrange."
+   ],
+   [
+    "Defile",
+    "Gets -1/-1 per Swamp you control, so it grows large in this deck."
+   ],
+   [
+    "Disfigure",
+    "One mana for -2/-2 at instant speed."
+   ],
+   [
+    "Gollum's Bite",
+    "One mana for -2/-2, with an extra use later from your graveyard."
+   ],
+   [
+    "Dismember",
+    "Gives -5/-5, and you may pay 4 life instead of its two black mana."
+   ]
+  ]
+ },
+ {
+  "job": "Puts creature cards into your graveyard",
+  "for": [
+   "Buried Alive"
+  ],
+  "picks": [
+   [
+    "Unmarked Grave",
+    "Puts one card that isn't legendary straight into your graveyard, ready to return."
+   ],
+   [
+    "Vile Entomber",
+    "Deathtouch creature that puts any one card from your deck into the graveyard."
+   ],
+   [
+    "Corpse Connoisseur",
+    "Puts a creature card in your graveyard on entry, and can return once itself."
+   ],
+   [
+    "Stitcher's Supplier",
+    "Mills three on entry and on death; Drivnod doubles the death one, but it is random."
+   ],
+   [
+    "Final Parting",
+    "One card goes to your hand and another to your graveyard."
+   ],
+   [
+    "Lively Dirge",
+    "Puts one card in your graveyard, and can also return small creatures for more mana."
+   ]
+  ]
+ },
+ {
+  "job": "Searches your deck for any card",
+  "for": [
+   "Diabolic Tutor"
+  ],
+  "picks": [
+   [
+    "Diabolic Intent",
+    "Two mana less, but you must sacrifice a creature, which triggers your death effects."
+   ],
+   [
+    "Grim Tutor",
+    "One mana less, but you also lose 3 life."
+   ],
+   [
+    "Demonic Bargain",
+    "Exiles the top thirteen cards first, then finds any card left."
+   ],
+   [
+    "Mausoleum Secrets",
+    "Instant that finds a black card, limited by creature cards in your graveyard."
+   ],
+   [
+    "Wishclaw Talisman",
+    "Finds a card on your turn, then an opponent gets the Talisman."
+   ],
+   [
+    "Dark Petition",
+    "One mana more, but gives three black mana back with two instants or sorceries in your graveyard."
+   ],
+   [
+    "Rune-Scarred Demon",
+    "Seven mana for a flying Demon that finds any card when it enters."
+   ]
+  ]
+ },
+ {
+  "job": "Land that draws you cards",
+  "for": [
+   "Castle Locthwain"
+  ],
+  "picks": [
+   [
+    "War Room",
+    "Pay 3 and 1 life to draw one card in this one-color deck."
+   ],
+   [
+    "Arch of Orazca",
+    "Once you control ten permanents, pay 5 to draw a card."
+   ],
+   [
+    "Bonders' Enclave",
+    "Pay 3 to draw while you control a creature with power 4 or more."
+   ],
+   [
+    "Barren Moor",
+    "A black land you can discard for one black mana to draw instead."
+   ],
+   [
+    "Fountainport",
+    "Pay 2 and sacrifice a token to draw, a use for spare tokens."
+   ],
+   [
+    "Blasted Landscape",
+    "Colorless land you can discard for 2 mana to draw a new card."
+   ]
+  ]
+ },
+ {
+  "job": "Land that makes creature tokens",
+  "for": [
+   "Westvale Abbey // Ormendahl, Profane Prince"
+  ],
+  "picks": [
+   [
+    "Gargoyle Castle",
+    "Turns into a flying 3/4 Gargoyle token when you pay 5 and sacrifice it."
+   ],
+   [
+    "Foundry of the Consuls",
+    "Pay 5 and sacrifice it for two flying Thopters to feed your outlets."
+   ],
+   [
+    "Spawning Bed",
+    "Pay 6 and sacrifice it for three Scions that also give mana."
+   ],
+   [
+    "Urza's Factory",
+    "Pay 7 to make a 2/2 artifact creature, as often as you can afford."
+   ],
+   [
+    "Fountainport",
+    "Pay 3 and 1 life for a Fish token; it can also trade tokens for cards."
+   ],
+   [
+    "Mirrex",
+    "Pay 3 to make a small Mite token that can't block."
+   ]
+  ]
+ },
+ {
+  "job": "Land that fetches Swamps",
+  "for": [
+   "Evolving Wilds",
+   "Myriad Landscape",
+   "Shire Terrace"
+  ],
+  "picks": [
+   [
+    "Terramorphic Expanse",
+    "Works just like Evolving Wilds: sacrifice it for a tapped basic Swamp."
+   ],
+   [
+    "Fabled Passage",
+    "Fetches a Swamp, and untaps it if you then control four or more lands."
+   ],
+   [
+    "Ash Barrens",
+    "Makes colorless mana, or pay 1 and discard it to put a Swamp in hand."
+   ],
+   [
+    "Promising Vein",
+    "Taps for colorless mana until you pay 1 and sacrifice it for a tapped Swamp."
+   ],
+   [
+    "Escape Tunnel",
+    "Fetches a tapped Swamp, or instead helps a small creature avoid blockers."
+   ],
+   [
+    "Warped Landscape",
+    "Taps for colorless mana until you pay 2 and sacrifice it for a tapped Swamp."
+   ]
+  ]
+ }
+]

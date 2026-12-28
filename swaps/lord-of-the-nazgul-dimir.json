@@ -1,0 +1,1508 @@
+[
+ {
+  "job": "Big flyer that thins enemy creatures",
+  "for": [
+   "Archfiend of Depravity",
+   "Witch-king, Bringer of Ruin"
+  ],
+  "picks": [
+   [
+    "Voracious Fell Beast",
+    "Flying attacker that makes every opponent sacrifice a creature when it arrives, and gives you Food."
+   ],
+   [
+    "Sheoldred, Whispering One",
+    "Seven mana, no flying: opponents sacrifice a creature each their upkeep, and you return one of yours each upkeep."
+   ],
+   [
+    "Butcher of Malakir",
+    "Seven mana flyer: whenever your creatures die, including Wraith tokens, each opponent sacrifices a creature."
+   ],
+   [
+    "Overseer of the Damned",
+    "Seven mana flyer that can destroy a creature when it arrives and makes Zombies as opposing creatures die."
+   ],
+   [
+    "Harvester of Misery",
+    "Shrinks all other creatures by 2 when it arrives, which your 3/3 Wraith tokens survive; menace, not flying."
+   ],
+   [
+    "Shadowgrange Archfiend",
+    "Makes each opponent sacrifice their biggest creature and gains you life; it has no flying."
+   ]
+  ]
+ },
+ {
+  "job": "Punishes creatures that attack you",
+  "for": [
+   "Witch-king of Angmar"
+  ],
+  "picks": [
+   [
+    "Revenge of Ravens",
+    "Every creature that attacks you costs its controller 1 life and gains you 1."
+   ],
+   [
+    "Dictate of Erebos",
+    "Can be cast at instant speed; whenever your creatures die, such as blockers, each opponent sacrifices one."
+   ],
+   [
+    "Grave Pact",
+    "Each time one of your creatures dies blocking or otherwise, every opponent sacrifices a creature."
+   ],
+   [
+    "Aetherize",
+    "An instant that sends all attacking creatures back to their owners' hands and makes a Wraith."
+   ],
+   [
+    "Cunning Rhetoric",
+    "Whenever an opponent attacks you, you take the top card of their library to use yourself."
+   ],
+   [
+    "Head of the Hunt",
+    "A 4/3 you can cast during an attack; opposing creatures that would die are exiled and give you Wolves."
+   ]
+  ]
+ },
+ {
+  "job": "Draws cards when you cast spells",
+  "for": [
+   "Archmage Emeritus"
+  ],
+  "picks": [
+   [
+    "Archmage of Runes",
+    "One mana more, but your instants and sorceries also cost 1 less."
+   ],
+   [
+    "Windrider Wizard",
+    "Three mana flyer that swaps a card for a new one each time you cast an instant or sorcery."
+   ],
+   [
+    "Kindred Discovery",
+    "Naming Wraith draws a card whenever a Wraith enters or attacks, so each new token draws."
+   ],
+   [
+    "Jace's Sanctum",
+    "Scries instead of drawing, and makes every instant and sorcery cost 1 less."
+   ],
+   [
+    "Talrand, Sky Summoner",
+    "Gives a 2/2 flying Drake for each instant or sorcery instead of a card."
+   ],
+   [
+    "Murmuring Mystic",
+    "Gives a small flying Bird for each instant or sorcery instead of a card."
+   ]
+  ]
+ },
+ {
+  "job": "Lets you cast spells at instant speed",
+  "for": [
+   "Gandalf, Friend of the Shire"
+  ],
+  "picks": [
+   [
+    "High Fae Trickster",
+    "A flying creature with flash that lets you cast all your spells at instant speed."
+   ],
+   [
+    "Valley Floodcaller",
+    "Three mana creature with flash that lets noncreature spells be cast at instant speed."
+   ],
+   [
+    "Vedalken Orrery",
+    "An artifact that lets every spell be cast at instant speed; it draws no cards."
+   ],
+   [
+    "Leyline of Anticipation",
+    "Lets every spell be cast at instant speed, and can start on the battlefield for free."
+   ],
+   [
+    "Borne Upon a Wind",
+    "One-time version: your spells act like instants this turn, draws a card and makes a Wraith."
+   ],
+   [
+    "Quicken",
+    "One mana instant that lets your next sorcery be cast at instant speed, and draws a card."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that keeps drawing you cards",
+  "for": [
+   "Gandalf, Friend of the Shire"
+  ],
+  "picks": [
+   [
+    "Windrider Wizard",
+    "Flyer that can swap a card for a new one each time you cast an instant or sorcery."
+   ],
+   [
+    "Morbid Opportunist",
+    "Draws a card when other creatures die, once each turn, instead of from tempting."
+   ],
+   [
+    "Midnight Reaper",
+    "Draws when your nontoken creatures die, dealing 1 damage to you each time."
+   ],
+   [
+    "Scroll Thief",
+    "Draws a card each time it deals combat damage to a player."
+   ],
+   [
+    "Grazilaxx, Illithid Scholar",
+    "Draws when your creatures hit, and can return blocked ones to your hand."
+   ],
+   [
+    "Curiosity Crafter",
+    "Flyer that draws a card whenever one of your Wraith tokens hits a player."
+   ],
+   [
+    "Archmage of Runes",
+    "One mana more: draws for each instant or sorcery and makes them cost 1 less."
+   ]
+  ]
+ },
+ {
+  "job": "Sacrifices something to draw two",
+  "for": [
+   "Deadly Dispute",
+   "Eviscerator's Insight",
+   "Village Rites",
+   "Nasty End"
+  ],
+  "picks": [
+   [
+    "Corrupted Conviction",
+    "One mana instant: sacrifice a creature, such as a Wraith token, to draw two cards."
+   ],
+   [
+    "Costly Plunder",
+    "Instant that sacrifices an artifact or creature to draw two cards."
+   ],
+   [
+    "Altar's Reap",
+    "Instant that sacrifices a creature to draw two cards for two mana."
+   ],
+   [
+    "Fanatical Offering",
+    "Instant that sacrifices an artifact or creature for two cards and a Map token."
+   ],
+   [
+    "Reckoner's Bargain",
+    "Instant that draws two and gains life equal to the sacrificed card's mana value; tokens give none."
+   ],
+   [
+    "Plumb the Forbidden",
+    "Instant that can sacrifice several Wraith tokens at once, drawing a card and losing 1 life for each."
+   ]
+  ]
+ },
+ {
+  "job": "Instant that digs for two cards",
+  "for": [
+   "Dig Through Time",
+   "Fact or Fiction",
+   "Sauron's Ransom"
+  ],
+  "picks": [
+   [
+    "Memory Deluge",
+    "Instant that keeps two cards from the top four, and can be cast again later for more."
+   ],
+   [
+    "Behold the Multiverse",
+    "Instant that scries 2 and draws two, and can be set aside early to cast later."
+   ],
+   [
+    "Glimmer of Genius",
+    "Four mana instant that scries 2, then draws two cards."
+   ],
+   [
+    "Chemister's Insight",
+    "Instant that draws two, and can be cast again by discarding a card for a second Wraith."
+   ],
+   [
+    "Thirst for Knowledge",
+    "Three mana instant that draws three, then discards two unless you discard an artifact."
+   ],
+   [
+    "Jace's Ingenuity",
+    "Five mana instant that simply draws three cards."
+   ],
+   [
+    "Unfathomable Truths",
+    "Five mana instant that draws three and makes a small Eldrazi token, plus Lord's Wraith."
+   ]
+  ]
+ },
+ {
+  "job": "Sorcery that draws cards",
+  "for": [
+   "Night's Whisper",
+   "Pirate's Prize"
+  ],
+  "picks": [
+   [
+    "Sign in Blood",
+    "Draws two for two black mana at 2 life, or can finish off a low opponent."
+   ],
+   [
+    "Read the Bones",
+    "Scries 2 before drawing two, for one mana more than Night's Whisper and 2 life."
+   ],
+   [
+    "Deep Analysis",
+    "Draws two now and two more later from the graveyard, giving two Wraiths."
+   ],
+   [
+    "Ambition's Cost",
+    "Four mana to draw three cards, losing 3 life."
+   ],
+   [
+    "Arwen's Gift",
+    "Scries 2 and draws two, and costs less with two legendary creatures."
+   ],
+   [
+    "Mordor Muster",
+    "Two mana to draw a card and grow an Army, at 1 life."
+   ],
+   [
+    "Decode Transmissions",
+    "Draws two; if something left the battlefield this turn, opponents lose the life instead of you."
+   ]
+  ]
+ },
+ {
+  "job": "Boosts your creature tokens",
+  "for": [
+   "Gothmog, Morgul Lieutenant"
+  ],
+  "picks": [
+   [
+    "Vizier of the Scorpion",
+    "Smaller creature that makes a Zombie Army and gives only your Zombie tokens deathtouch, not Wraiths."
+   ],
+   [
+    "Gleaming Overseer",
+    "Makes a Zombie Army and gives your Zombie tokens hexproof and menace, but not Wraiths."
+   ],
+   [
+    "Eternal Skylord",
+    "Grows a Zombie Army and gives your Zombie tokens flying, but not your Wraiths."
+   ],
+   [
+    "Warg Rider",
+    "Grows an Orc Army every combat and gives your other Orcs menace."
+   ],
+   [
+    "Dreadhorde Invasion",
+    "Grows a Zombie Army every upkeep for two mana, at 1 life each time."
+   ],
+   [
+    "March from the Black Gate",
+    "Two mana enchantment that starts an Orc Army and grows it when it attacks."
+   ]
+  ]
+ },
+ {
+  "job": "Drains opponents using your creatures",
+  "for": [
+   "Mirkwood Bats"
+  ],
+  "picks": [
+   [
+    "Nadier's Nightblade",
+    "Drains each opponent whenever one of your tokens leaves, such as a Wraith dying."
+   ],
+   [
+    "Zulaport Cutthroat",
+    "Two mana: each of your creatures that dies drains every opponent for 1."
+   ],
+   [
+    "Bastion of Remembrance",
+    "An enchantment that makes a Soldier and drains opponents whenever your creatures die."
+   ],
+   [
+    "Marionette Apprentice",
+    "Each of your creatures or artifacts that goes to the graveyard costs opponents 1 life."
+   ],
+   [
+    "Vindictive Vampire",
+    "Whenever another creature of yours dies, each opponent takes 1 damage and you gain 1."
+   ],
+   [
+    "Blood Artist",
+    "Every creature that dies, yours or theirs, drains one player for 1 life."
+   ]
+  ]
+ },
+ {
+  "job": "Rewards creatures hitting players",
+  "for": [
+   "Grim Hireling"
+  ],
+  "picks": [
+   [
+    "Prosperous Thief",
+    "Makes Treasure only when Ninjas or Rogues hit, so your Wraiths do not count."
+   ],
+   [
+    "Rapacious Guest",
+    "Makes a Food when your creatures hit a player, and drains an opponent when it leaves."
+   ],
+   [
+    "Coastal Piracy",
+    "Draws cards instead of Treasures each time your creatures hit an opponent."
+   ],
+   [
+    "Goldvein Pick",
+    "An Equipment: only the creature holding it makes a Treasure when it hits."
+   ],
+   [
+    "Thopter Spy Network",
+    "Makes flying Thopters if you control an artifact, and draws when artifact creatures hit."
+   ],
+   [
+    "Reconnaissance Mission",
+    "Draws a card for each creature that hits a player, instead of Treasures."
+   ]
+  ]
+ },
+ {
+  "job": "Keeps the Ring tempting you",
+  "for": [
+   "Elrond, Lord of Rivendell",
+   "Call of the Ring"
+  ],
+  "picks": [
+   [
+    "One Ring to Rule Them All",
+    "Tempts once, then later destroys all nonlegendary creatures, including your Wraith tokens."
+   ],
+   [
+    "Uruk-hai Berserker",
+    "A three mana creature that tempts the Ring once when it enters."
+   ],
+   [
+    "Scroll of Isildur",
+    "Tempts once, can borrow an artifact, then stuns creatures and draws cards."
+   ],
+   [
+    "Dreadful as the Storm",
+    "Instant that tempts the Ring, makes a creature 5/5 for the turn and makes a Wraith."
+   ],
+   [
+    "Glorious Gale",
+    "Instant that counters a creature spell, and tempts only if that creature was legendary."
+   ],
+   [
+    "Gollum's Bite",
+    "Instant that shrinks a creature, then tempts once more later from your graveyard."
+   ]
+  ]
+ },
+ {
+  "job": "Creature for your Wraith army",
+  "for": [
+   "Nazgûl"
+  ],
+  "picks": [
+   [
+    "Venomous Changeling",
+    "Counts as a Wraith with deathtouch, so it joins your nine, but does not tempt the Ring."
+   ],
+   [
+    "Uruk-hai Berserker",
+    "Tempts the Ring when it enters like Nazgûl, but is an Orc and adds no counters."
+   ],
+   [
+    "Moonglove Changeling",
+    "Counts as a Wraith and can pay one black mana to gain deathtouch; it does not tempt."
+   ],
+   [
+    "Ghostly Changeling",
+    "Counts as a Wraith and can grow during a turn; it does not tempt the Ring."
+   ],
+   [
+    "Mistwalker",
+    "A flying blue creature that counts as a Wraith; it does not tempt the Ring."
+   ],
+   [
+    "Changeling Outcast",
+    "One mana creature that counts as a Wraith, cannot be blocked and cannot block."
+   ],
+   [
+    "Canoptek Wraith",
+    "A Wraith that cannot be blocked and can later trade itself for two basic lands."
+   ],
+   [
+    "Rangers of Ithilien",
+    "Takes a weaker creature when it enters, then tempts; it is not a Wraith."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that keeps coming back",
+  "for": [
+   "Gollum, Patient Plotter"
+  ],
+  "picks": [
+   [
+    "Reassembling Skeleton",
+    "Returns from the graveyard for two mana, ready to be sacrificed again."
+   ],
+   [
+    "Sanitarium Skeleton",
+    "Returns to your hand for three mana, giving steady fodder for sacrifices."
+   ],
+   [
+    "Bloodsoaked Champion",
+    "One mana attacker that returns after you attack, though it cannot block."
+   ],
+   [
+    "Nether Traitor",
+    "When another creature of yours dies, pay one black mana to bring it back."
+   ],
+   [
+    "Bloodghast",
+    "Returns by itself whenever you play a land, but cannot block."
+   ],
+   [
+    "Shambling Cie'th",
+    "A 3/3 that can return to your hand when you cast a noncreature spell."
+   ]
+  ]
+ },
+ {
+  "job": "Searches your deck for a card",
+  "for": [
+   "Ringsight"
+  ],
+  "picks": [
+   [
+    "Diabolic Tutor",
+    "Four mana to find any card; it does not tempt the Ring but still makes a Wraith."
+   ],
+   [
+    "Grim Tutor",
+    "Finds any card for three mana at the cost of 3 life."
+   ],
+   [
+    "Demonic Bargain",
+    "Finds any card, but first exiles the top thirteen cards of your library."
+   ],
+   [
+    "Diabolic Intent",
+    "Two mana to find any card, but you must sacrifice a creature such as a Wraith token."
+   ],
+   [
+    "Mastermind's Acquisition",
+    "Sorcery that finds any card in your library for four mana."
+   ],
+   [
+    "Solve the Equation",
+    "Sorcery that finds only an instant or sorcery, ready to make your next Wraith."
+   ]
+  ]
+ },
+ {
+  "job": "Instant that destroys a creature",
+  "for": [
+   "Murderous Rider // Swift End",
+   "Bitter Triumph",
+   "Hero's Downfall",
+   "Infernal Grasp",
+   "Go for the Throat"
+  ],
+  "picks": [
+   [
+    "Feed the Cycle",
+    "Destroys a creature or planeswalker; also pay one black mana or clear three graveyard cards."
+   ],
+   [
+    "Murder",
+    "Destroys any creature for three mana with no other cost; it cannot hit planeswalkers."
+   ],
+   [
+    "Cast Down",
+    "Two mana instant that destroys any creature that is not legendary."
+   ],
+   [
+    "Heartless Act",
+    "Destroys a creature with no counters, or removes up to three counters from one."
+   ],
+   [
+    "Power Word Kill",
+    "Destroys a creature unless it is an Angel, Demon, Devil or Dragon."
+   ],
+   [
+    "Eliminate",
+    "Destroys a creature or planeswalker with mana value 3 or less."
+   ],
+   [
+    "Withering Torment",
+    "Destroys a creature or enchantment for three mana and 2 life."
+   ],
+   [
+    "Shoot the Sheriff",
+    "Two mana instant; it misses Assassins, Mercenaries, Pirates, Rogues and Warlocks."
+   ],
+   [
+    "Pongify",
+    "One mana to destroy any creature, but its owner gets a 3/3 Ape."
+   ]
+  ]
+ },
+ {
+  "job": "Makes opponents sacrifice",
+  "for": [
+   "Sheoldred's Edict"
+  ],
+  "picks": [
+   [
+    "Liliana's Triumph",
+    "Instant: each opponent sacrifices a creature of their choice, tokens allowed."
+   ],
+   [
+    "Soul Shatter",
+    "Instant that takes each opponent's creature or planeswalker with the highest mana value."
+   ],
+   [
+    "Vona's Hunger",
+    "Instant that makes each opponent sacrifice a creature, or half once you have ten permanents."
+   ],
+   [
+    "Accursed Marauder",
+    "A creature, so no Wraith: each player, you too, sacrifices a nontoken creature."
+   ],
+   [
+    "Crude Bent Blade",
+    "An Equipment that makes one opponent sacrifice a creature when it enters; no Wraith."
+   ],
+   [
+    "Vraska's Fall",
+    "Instant: each opponent sacrifices a creature or planeswalker and gets a poison counter."
+   ]
+  ]
+ },
+ {
+  "job": "Sorcery that removes a creature",
+  "for": [
+   "Claim the Precious",
+   "Lash of the Balrog",
+   "Drown in Ichor"
+  ],
+  "picks": [
+   [
+    "Bone Shards",
+    "One mana, discarding a card or sacrificing a creature, to destroy a creature or planeswalker."
+   ],
+   [
+    "Eaten Alive",
+    "Exiles a creature or planeswalker; sacrifice a Wraith token or pay four mana extra."
+   ],
+   [
+    "Deadly Precision",
+    "Destroys a creature; pay four extra or sacrifice an artifact or creature."
+   ],
+   [
+    "Bone Splinters",
+    "One mana to destroy a creature, sacrificing one of yours such as a Wraith token."
+   ],
+   [
+    "Ruinous Path",
+    "Destroys a creature or planeswalker for three mana, with no other cost."
+   ],
+   [
+    "Reave Soul",
+    "Two mana to destroy a creature with power 3 or less."
+   ],
+   [
+    "Spread the Sickness",
+    "Five mana to destroy a creature, then add to your counters."
+   ]
+  ]
+ },
+ {
+  "job": "Removes a creature or enchantment",
+  "for": [
+   "Feed the Swarm"
+  ],
+  "picks": [
+   [
+    "Withering Torment",
+    "Instant for one mana more, always costing 2 life instead of the target's mana value."
+   ],
+   [
+    "Mire in Misery",
+    "Each opponent chooses and sacrifices a creature or enchantment, so you do not pick."
+   ],
+   [
+    "Extract the Truth",
+    "Makes an opponent sacrifice an enchantment, or discards a creature or enchantment from hand."
+   ],
+   [
+    "Ravenform",
+    "Blue sorcery that exiles an artifact or creature, leaving a 1/1 flying Bird; no enchantments."
+   ],
+   [
+    "Into the Roil",
+    "Instant that returns any nonland permanent to hand, including enchantments, only for a while."
+   ],
+   [
+    "Blink of an Eye",
+    "Instant that returns a nonland permanent to hand, and draws a card if you pay more."
+   ]
+  ]
+ },
+ {
+  "job": "Adds to your counters",
+  "for": [
+   "Drown in Ichor"
+  ],
+  "picks": [
+   [
+    "Tezzeret's Gambit",
+    "Draws two cards, then adds another counter to anything that already has one."
+   ],
+   [
+    "Experimental Augury",
+    "Instant that picks one of three cards and adds to your counters."
+   ],
+   [
+    "Contentious Plan",
+    "Two mana sorcery that adds to your counters and draws a card."
+   ],
+   [
+    "Steady Progress",
+    "Instant that adds to your counters and draws a card."
+   ],
+   [
+    "Grim Affliction",
+    "Instant that puts a -1/-1 counter on a creature, then adds to all counters you pick."
+   ],
+   [
+    "Whisper of the Dross",
+    "One mana instant that gives -1/-1 and adds to your counters."
+   ]
+  ]
+ },
+ {
+  "job": "Returns a creature to its owner's hand",
+  "for": [
+   "Soothing of Sméagol"
+  ],
+  "picks": [
+   [
+    "Unsummon",
+    "One mana to return any creature, even a token; it does not tempt the Ring."
+   ],
+   [
+    "Into the Roil",
+    "Returns any nonland permanent, and draws a card if you pay two more."
+   ],
+   [
+    "Snap",
+    "Returns a creature and untaps two lands, so it can cost you nothing."
+   ],
+   [
+    "Peel from Reality",
+    "Returns one of your Nazgûl to replay and one opposing creature together."
+   ],
+   [
+    "Unsubstantiate",
+    "Returns a creature, or a spell that is still being cast, to its owner's hand."
+   ],
+   [
+    "Repulse",
+    "Three mana to return a creature and draw a card."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that removes a creature on arrival",
+  "for": [
+   "Ringwraiths"
+  ],
+  "picks": [
+   [
+    "Ravenous Chupacabra",
+    "Four mana creature that destroys an opposing creature when it arrives; not a Wraith."
+   ],
+   [
+    "Noxious Gearhulk",
+    "Destroys another creature when it arrives and gains you life equal to its toughness."
+   ],
+   [
+    "Shriekmaw",
+    "Destroys a nonartifact, nonblack creature, and can be cast for two mana without staying."
+   ],
+   [
+    "Nekrataal",
+    "Four mana creature that destroys a nonartifact, nonblack creature when it arrives."
+   ],
+   [
+    "Harvester of Misery",
+    "Shrinks all other creatures by 2 when it arrives, including yours."
+   ],
+   [
+    "Meteor Golem",
+    "Seven mana, but destroys any nonland permanent an opponent controls."
+   ]
+  ]
+ },
+ {
+  "job": "Gets a creature back from your graveyard",
+  "for": [
+   "Sam's Desperate Rescue"
+  ],
+  "picks": [
+   [
+    "Raise Dead",
+    "Same one mana return to your hand, without tempting the Ring."
+   ],
+   [
+    "Unearth",
+    "Puts a creature of mana value 3 or less, like Nazgûl, straight onto the battlefield."
+   ],
+   [
+    "Stitch Together",
+    "Returns a creature to hand, or onto the battlefield with seven cards in your graveyard."
+   ],
+   [
+    "Reanimate",
+    "Puts any creature from any graveyard onto the battlefield, costing life equal to its mana value."
+   ],
+   [
+    "Victimize",
+    "Sacrifice a Wraith token to return two creatures to the battlefield tapped."
+   ],
+   [
+    "Gathering of Darkness",
+    "Returns a creature to your hand and grows a Goblin Army, for four mana."
+   ],
+   [
+    "Soul Manipulation",
+    "Instant that returns a creature card, counters a creature spell, or both."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that copies your creature",
+  "for": [
+   "Spark Double"
+  ],
+  "picks": [
+   [
+    "Mirror Image",
+    "Three mana copy of your creature, but a copy of Lord stays legendary, so only one stays."
+   ],
+   [
+    "Glasspool Mimic // Glasspool Shore",
+    "Copies your creature, or can be played as a land; legendary copies stay legendary."
+   ],
+   [
+    "Phantasmal Image",
+    "Two mana copy of any creature, lost if anything targets it; legends stay legendary."
+   ],
+   [
+    "Clone",
+    "Copies any creature on the battlefield; a copy of your own legend cannot stay."
+   ],
+   [
+    "Sakashima the Impostor",
+    "Copies any creature under a new name, so a second Lord can stay."
+   ],
+   [
+    "Irenicus's Vile Duplication",
+    "Sorcery that makes a flying, nonlegendary copy of your creature, so it also makes a Wraith."
+   ],
+   [
+    "Stunt Double",
+    "Copies any creature and can be cast at instant speed; legends stay legendary."
+   ]
+  ]
+ },
+ {
+  "job": "Instant that copies your creature",
+  "for": [
+   "Cackling Counterpart"
+  ],
+  "picks": [
+   [
+    "Fated Infatuation",
+    "Copies your creature at instant speed for three blue mana, with scry 2 on your turn."
+   ],
+   [
+    "See Double",
+    "Copies a creature, or a spell, at instant speed for four mana."
+   ],
+   [
+    "Three Steps Ahead",
+    "Instant that can copy your creature, counter a spell or draw, paying for each."
+   ],
+   [
+    "Quasiduplicate",
+    "Sorcery version that can be cast again by discarding a card."
+   ],
+   [
+    "Multiversal Recruitment",
+    "Sorcery whose copy is not legendary, so it can double Lord, and can be recast."
+   ],
+   [
+    "Irenicus's Vile Duplication",
+    "Sorcery whose copy flies and is not legendary, so it can double Lord."
+   ]
+  ]
+ },
+ {
+  "job": "Sorcery that makes copies",
+  "for": [
+   "Rite of Replication"
+  ],
+  "picks": [
+   [
+    "Multiversal Recruitment",
+    "Copies your creature without the legendary rule, and can be cast again later."
+   ],
+   [
+    "Quasiduplicate",
+    "Three mana copy of your creature, cast again later by discarding a card."
+   ],
+   [
+    "Irenicus's Vile Duplication",
+    "One flying, nonlegendary copy of your creature, including Lord."
+   ],
+   [
+    "Replication Technique",
+    "Copies anything you control, and you may double it by giving an opponent one too."
+   ],
+   [
+    "Stolen Identity",
+    "Copies any creature or artifact, and can repeat when the carrying creature hits."
+   ],
+   [
+    "Saheeli's Artistry",
+    "Copies an artifact, a creature, or both at once for six mana."
+   ],
+   [
+    "Mirage Mockery",
+    "Copies one of your creatures; pay more to copy both an artifact and a non-artifact creature."
+   ]
+  ]
+ },
+ {
+  "job": "Makes your creatures leave and return",
+  "for": [
+   "Ghostly Flicker"
+  ],
+  "picks": [
+   [
+    "Displace",
+    "Three mana instant that replays up to two of your creatures, but not lands."
+   ],
+   [
+    "Illusionist's Stratagem",
+    "Replays up to two creatures and draws a card, for four mana."
+   ],
+   [
+    "Blur",
+    "Replays one creature and draws a card at instant speed."
+   ],
+   [
+    "Essence Flux",
+    "One mana instant that replays one creature, so Nazgûl tempts again."
+   ],
+   [
+    "Siren's Ruse",
+    "Two mana instant that replays one of your creatures."
+   ],
+   [
+    "Teferi's Time Twist",
+    "Removes your permanent until the end step, then returns it, with a counter if a creature."
+   ]
+  ]
+ },
+ {
+  "job": "Counters any spell",
+  "for": [
+   "Counterspell",
+   "Arcane Denial"
+  ],
+  "picks": [
+   [
+    "Mana Leak",
+    "Two mana instant that counters a spell unless its owner pays 3."
+   ],
+   [
+    "Saw It Coming",
+    "Counters any spell for three mana, or can be set aside early to cast later."
+   ],
+   [
+    "Dissipate",
+    "Counters any spell and exiles it, for three mana."
+   ],
+   [
+    "Dream Fracture",
+    "Counters any spell and draws you a card; its owner draws one too."
+   ],
+   [
+    "Memory Lapse",
+    "Counters a spell but puts it on top of their library, so they redraw it."
+   ],
+   [
+    "Didn't Say Please",
+    "Counters any spell and puts three cards from their library into their graveyard."
+   ],
+   [
+    "Cancel",
+    "Counters any spell for three mana, with nothing extra."
+   ]
+  ]
+ },
+ {
+  "job": "Counters a noncreature spell",
+  "for": [
+   "An Offer You Can't Refuse"
+  ],
+  "picks": [
+   [
+    "Negate",
+    "Counters any noncreature spell for two mana and gives the opponent nothing."
+   ],
+   [
+    "Swan Song",
+    "One mana to counter an instant, sorcery or enchantment; its owner gets a 2/2 Bird."
+   ],
+   [
+    "Spell Pierce",
+    "One mana, but the opponent can pay 2 to save their spell."
+   ],
+   [
+    "Countersquall",
+    "Counters a noncreature spell and makes its owner lose 2 life."
+   ],
+   [
+    "Stubborn Denial",
+    "One mana; the opponent can pay 1 unless you control a creature with power 4 or more."
+   ]
+  ]
+ },
+ {
+  "job": "Big counter that pays you back",
+  "for": [
+   "Spell Swindle"
+  ],
+  "picks": [
+   [
+    "Hurl into History",
+    "Counters an artifact or creature spell and gets you a free spell of equal cost or less."
+   ],
+   [
+    "Desertion",
+    "Counters any spell, and takes it for yourself if it is an artifact or creature."
+   ],
+   [
+    "Mystic Confluence",
+    "Choose three times between countering unless they pay 3, returning a creature, or drawing."
+   ],
+   [
+    "Rewind",
+    "Counters any spell and untaps up to four lands for another instant."
+   ],
+   [
+    "Silumgar's Command",
+    "Choose two: counter a noncreature spell, return something, shrink a creature, or destroy a planeswalker."
+   ]
+  ]
+ },
+ {
+  "job": "Flexible counter with a second use",
+  "for": [
+   "Confusticate and Bebother"
+  ],
+  "picks": [
+   [
+    "Supreme Will",
+    "Counter a spell unless they pay 3, or pick one of the top four cards."
+   ],
+   [
+    "Three Steps Ahead",
+    "Pay for what you need: counter a spell, copy your creature, or draw two, discard one."
+   ],
+   [
+    "Make Disappear",
+    "Counter unless they pay 2; sacrifice a Wraith token to get a second copy."
+   ],
+   [
+    "Soul Manipulation",
+    "Counters a creature spell, returns your creature from the graveyard, or both."
+   ],
+   [
+    "Muddle the Mixture",
+    "Counters an instant or sorcery, or can be traded for another two mana card."
+   ],
+   [
+    "Geistlight Snare",
+    "Counters unless they pay 3; it has no card draw option."
+   ],
+   [
+    "Mystic Confluence",
+    "Two more mana to counter, return creatures or draw, in any mix of three."
+   ]
+  ]
+ },
+ {
+  "job": "One mana instant that draws",
+  "for": [
+   "Brainstorm",
+   "Consider",
+   "Opt"
+  ],
+  "picks": [
+   [
+    "Otherworldly Gaze",
+    "Sorts your top three cards and can be cast twice for two Wraiths, but draws nothing."
+   ],
+   [
+    "Thought Scour",
+    "Draws a card and puts two cards into a graveyard, yours if you like."
+   ],
+   [
+    "Think Twice",
+    "Two mana to draw, then three more later for a second card and Wraith."
+   ],
+   [
+    "Impulse",
+    "Two mana to take the best of your top four cards."
+   ],
+   [
+    "Obsessive Search",
+    "One mana to draw a card at instant speed."
+   ],
+   [
+    "Peek",
+    "Draws a card and lets you look at an opponent's hand."
+   ],
+   [
+    "Anticipate",
+    "Two mana to take one of your top three cards."
+   ]
+  ]
+ },
+ {
+  "job": "Instant that draws and discards",
+  "for": [
+   "Frantic Search"
+  ],
+  "picks": [
+   [
+    "Catalog",
+    "Draws two and discards one for three mana, without untapping lands."
+   ],
+   [
+    "Thirst for Knowledge",
+    "Draws three, then discards two, or just one artifact card."
+   ],
+   [
+    "Forbidden Alchemy",
+    "Keeps one of the top four and can be cast again later with black mana."
+   ],
+   [
+    "Radical Idea",
+    "Draws a card, and can be cast again by discarding a card."
+   ],
+   [
+    "A Little Chat",
+    "Takes one of two cards; sacrifice a Wraith token to do it twice."
+   ],
+   [
+    "Ancient Excavation",
+    "Swaps your whole hand for new cards, or can be discarded early to find a land."
+   ]
+  ]
+ },
+ {
+  "job": "One mana sorcery that draws",
+  "for": [
+   "Birthday Escape",
+   "Preordain",
+   "Flow State"
+  ],
+  "picks": [
+   [
+    "Ponder",
+    "Rearranges or shuffles your top three cards, then draws one."
+   ],
+   [
+    "Serum Visions",
+    "Draws a card first, then lets you sort your next two."
+   ],
+   [
+    "Sleight of Hand",
+    "Takes the better of your top two cards."
+   ],
+   [
+    "Portent",
+    "Rearranges a player's top three cards, and you draw at the next upkeep."
+   ],
+   [
+    "Strategic Planning",
+    "Two mana to keep one of three cards and put the others in your graveyard."
+   ],
+   [
+    "Contentious Plan",
+    "Two mana to draw a card and add to your counters."
+   ],
+   [
+    "Mordor Muster",
+    "Draws a card and grows an Army, for two mana and 1 life."
+   ]
+  ]
+ },
+ {
+  "job": "Shrinks all non-Wraith creatures",
+  "for": [
+   "Crippling Fear"
+  ],
+  "picks": [
+   [
+    "Kindred Dominance",
+    "Choose Wraith to destroy every other creature, for seven mana."
+   ],
+   [
+    "Eyeblight Massacre",
+    "Gives -2/-2 to non-Elf creatures; your 3/3 tokens survive, Nazgûl only with counters."
+   ],
+   [
+    "Drown in Sorrow",
+    "All creatures get -2/-2, which 3/3 Wraith tokens survive."
+   ],
+   [
+    "Infest",
+    "All creatures get -2/-2; your 3/3 tokens survive."
+   ],
+   [
+    "Golden Demise",
+    "All creatures get -2/-2, or only opposing ones once you have ten permanents."
+   ],
+   [
+    "Languish",
+    "All creatures get -4/-4, so your unboosted Wraith tokens die too."
+   ],
+   [
+    "Damnation",
+    "Destroys every creature, including your Wraiths."
+   ]
+  ]
+ },
+ {
+  "job": "Small shrink on many creatures",
+  "for": [
+   "The Black Breath"
+  ],
+  "picks": [
+   [
+    "Cower in Fear",
+    "Instant that gives only opposing creatures -1/-1, without tempting the Ring."
+   ],
+   [
+    "Marsh Casualties",
+    "Hits one player's creatures for -1/-1, or -2/-2 if you pay three more."
+   ],
+   [
+    "Shrivel",
+    "Two mana, but your own creatures get -1/-1 too."
+   ],
+   [
+    "Nausea",
+    "Gives every creature -1/-1, yours included, for two mana."
+   ],
+   [
+    "Arms of Hadar",
+    "Gives one player's creatures -2/-2 for four mana."
+   ],
+   [
+    "Massacre Girl",
+    "A creature that shrinks all others, more each time one dies; no Wraith."
+   ]
+  ]
+ },
+ {
+  "job": "Two mana artifact that makes mana",
+  "for": [
+   "Arcane Signet",
+   "Talisman of Dominance"
+  ],
+  "picks": [
+   [
+    "Dimir Signet",
+    "Pay one mana and tap it to get one blue and one black."
+   ],
+   [
+    "Fellwar Stone",
+    "Makes a color that your opponents' lands could make."
+   ],
+   [
+    "Mind Stone",
+    "Makes colorless mana, and can later be traded for a card."
+   ],
+   [
+    "Charcoal Diamond",
+    "Enters tapped and makes only black mana."
+   ],
+   [
+    "Sky Diamond",
+    "Enters tapped and makes only blue mana."
+   ],
+   [
+    "Thought Vessel",
+    "Makes colorless mana and removes your hand size limit."
+   ],
+   [
+    "Solar Transformer",
+    "Enters tapped, makes colorless mana, and any color three times using its energy."
+   ]
+  ]
+ },
+ {
+  "job": "Three mana artifact that makes mana",
+  "for": [
+   "Inherited Envelope"
+  ],
+  "picks": [
+   [
+    "Commander's Sphere",
+    "Makes blue or black, and can be sacrificed for a card; no tempting."
+   ],
+   [
+    "Darksteel Ingot",
+    "Makes any color and cannot be destroyed."
+   ],
+   [
+    "Chromatic Lantern",
+    "Makes any color and lets your lands do the same."
+   ],
+   [
+    "Relic of Legends",
+    "Makes any color, and your legendary creatures can tap for mana too."
+   ],
+   [
+    "Coalition Relic",
+    "Makes any color and can store mana for your next turn."
+   ],
+   [
+    "Worn Powerstone",
+    "Enters tapped and makes two colorless mana."
+   ]
+  ]
+ },
+ {
+  "job": "Early burst of mana",
+  "for": [
+   "Sol Ring"
+  ],
+  "picks": [
+   [
+    "Dimir Signet",
+    "Turns one mana into one blue and one black; smaller boost than Sol Ring."
+   ],
+   [
+    "Fellwar Stone",
+    "Two mana for one colored mana, matching your opponents' lands."
+   ],
+   [
+    "Mind Stone",
+    "Two mana for one colorless, and can later become a card."
+   ],
+   [
+    "Dark Ritual",
+    "One black mana becomes three, once, and it makes a Wraith."
+   ],
+   [
+    "Worn Powerstone",
+    "Three mana, enters tapped, then makes two colorless like Sol Ring."
+   ],
+   [
+    "Thought Vessel",
+    "Two mana for one colorless and no hand size limit."
+   ]
+  ]
+ },
+ {
+  "job": "Gives extra resources every turn",
+  "for": [
+   "Black Market Connections"
+  ],
+  "picks": [
+   [
+    "Phyrexian Arena",
+    "Draws an extra card every upkeep for 1 life."
+   ],
+   [
+    "Bitterblossom",
+    "Makes a flying Faerie token every upkeep for 1 life."
+   ],
+   [
+    "Dreadhorde Invasion",
+    "Grows a Zombie Army every upkeep for 1 life."
+   ],
+   [
+    "Underworld Connections",
+    "Turns one of your lands into a way to pay 1 life and draw."
+   ],
+   [
+    "Staff of Compleation",
+    "Pay life for a mana, a card or more counters, one choice at a time."
+   ],
+   [
+    "Mazemind Tome",
+    "Scries or draws a few times, then leaves and gains you 4 life."
+   ]
+  ]
+ },
+ {
+  "job": "Land that empties a graveyard",
+  "for": [
+   "Bojuka Bog"
+  ],
+  "picks": [
+   [
+    "Scavenger Grounds",
+    "Colorless land that can later be sacrificed to exile all graveyards."
+   ],
+   [
+    "Soul-Guide Lantern",
+    "An artifact, not a land: exiles graveyard cards and can be traded for a card."
+   ],
+   [
+    "Stone of Erech",
+    "An artifact that exiles dying opposing creatures, and later a whole graveyard."
+   ],
+   [
+    "Suffer the Past",
+    "An instant, not a land: exiles cards from a graveyard and drains life."
+   ],
+   [
+    "Nihil Spellbomb",
+    "An artifact that exiles one player's graveyard and can draw a card."
+   ],
+   [
+    "Tormod's Crypt",
+    "A free artifact that exiles one player's graveyard when you choose."
+   ]
+  ]
+ },
+ {
+  "job": "Blue-black dual land",
+  "for": [
+   "Choked Estuary",
+   "Command Tower",
+   "Darkslick Shores",
+   "Drowned Catacomb",
+   "Shipwreck Marsh",
+   "Sunken Hollow",
+   "Underground River"
+  ],
+  "picks": [
+   [
+    "Watery Grave",
+    "An Island Swamp that enters untapped if you pay 2 life."
+   ],
+   [
+    "Gloomlake Verge",
+    "Always makes blue, and black too if you control an Island or Swamp."
+   ],
+   [
+    "Morphic Pool",
+    "Enters untapped while you have two or more opponents."
+   ],
+   [
+    "Clearwater Pathway // Murkwater Pathway",
+    "Enters untapped, but you choose blue or black for good."
+   ],
+   [
+    "Tainted Isle",
+    "Makes colorless, or blue or black once you control a Swamp."
+   ],
+   [
+    "Exotic Orchard",
+    "Makes the colors that your opponents' lands could make."
+   ],
+   [
+    "Dismal Backwater",
+    "Enters tapped and gains you 1 life."
+   ],
+   [
+    "Dimir Guildgate",
+    "Enters tapped and taps for blue or black."
+   ]
+  ]
+ },
+ {
+  "job": "Dual land that helps your draws",
+  "for": [
+   "Temple of Deceit"
+  ],
+  "picks": [
+   [
+    "Undercity Sewers",
+    "Enters tapped and surveils 1, and counts as an Island Swamp."
+   ],
+   [
+    "Fetid Pools",
+    "Island Swamp that enters tapped, or can be discarded early for a new card."
+   ],
+   [
+    "Sinister Hideout",
+    "Enters tapped, and can later pay four mana to surveil 1."
+   ],
+   [
+    "Restless Reef",
+    "Enters tapped and can later become a 4/4 attacker; no scry."
+   ],
+   [
+    "Creeping Tar Pit",
+    "Enters tapped and can later become an attacker that cannot be blocked."
+   ],
+   [
+    "Jwar Isle Refuge",
+    "Enters tapped and gains you 1 life instead of scrying."
+   ]
+  ]
+ },
+ {
+  "job": "Land that helps your Wraiths",
+  "for": [
+   "Path of Ancestry"
+  ],
+  "picks": [
+   [
+    "Minas Morgul, Dark Fortress",
+    "Makes black, and can turn a creature into a Wraith with shadow."
+   ],
+   [
+    "Secluded Courtyard",
+    "Choose Wraith for any color when casting or using your Wraith creatures."
+   ],
+   [
+    "Unclaimed Territory",
+    "Choose Wraith to get any color for Wraith creature spells."
+   ],
+   [
+    "Three Tree City",
+    "Choose Wraith to make much more mana as your Wraiths multiply."
+   ],
+   [
+    "Study Hall",
+    "Colored mana costs one extra, but scries when used to cast Lord, more each recast."
+   ],
+   [
+    "Exotic Orchard",
+    "Enters untapped, making colors your opponents' lands could make."
+   ]
+  ]
+ }
+]

@@ -1,0 +1,1827 @@
+[
+ {
+  "job": "Artifact that makes colorless mana",
+  "for": [
+   "Sol Ring"
+  ],
+  "picks": [
+   [
+    "Mind Stone",
+    "Makes one colorless mana and can later be traded for a card; it goes to the graveyard as an artifact."
+   ],
+   [
+    "Worn Powerstone",
+    "Two colorless mana like Sol Ring, but it costs three and arrives tapped."
+   ],
+   [
+    "Thran Dynamo",
+    "Three colorless mana from a four-mana artifact, helping the big Wurms come out much sooner."
+   ],
+   [
+    "Hedron Archive",
+    "Two colorless mana for four, and you can later give it up to draw two cards."
+   ],
+   [
+    "Thought Vessel",
+    "One colorless mana for two, and you can keep any number of cards in hand."
+   ],
+   [
+    "Solar Transformer",
+    "One colorless mana, plus three uses of any color; it enters tapped and only gives one mana."
+   ]
+  ]
+ },
+ {
+  "job": "Artifact that makes colored mana",
+  "for": [
+   "Arcane Signet",
+   "Cultivator's Caravan"
+  ],
+  "picks": [
+   [
+    "Talisman of Curiosity",
+    "Two mana artifact for green or blue; using a color costs you 1 life."
+   ],
+   [
+    "Talisman of Impulse",
+    "Two mana artifact for red or green; using a color costs you 1 life."
+   ],
+   [
+    "Fellwar Stone",
+    "Two mana artifact that copies the colors your opponents' lands can make."
+   ],
+   [
+    "Giant's Boulder",
+    "One mana artifact that sorts your top two cards, then pays one mana to filter into any color."
+   ],
+   [
+    "Commander's Sphere",
+    "Any of your colors for three, and it can be sacrificed for a card to feed delirium."
+   ],
+   [
+    "Chromatic Lantern",
+    "Makes any color and lets every one of your lands do the same."
+   ],
+   [
+    "Solar Transformer",
+    "Gives any color three times using energy, then only colorless; it enters tapped."
+   ],
+   [
+    "Simic Signet",
+    "Pay one, get green and blue; another artifact type for delirium."
+   ]
+  ]
+ },
+ {
+  "job": "Early card that speeds up your mana",
+  "for": [
+   "Arboreal Grazer"
+  ],
+  "picks": [
+   [
+    "Sakura-Tribe Scout",
+    "Tap it to put a land from your hand onto the battlefield, turn after turn, for extra landfall."
+   ],
+   [
+    "Elvish Pioneer",
+    "Puts a basic land from your hand onto the battlefield tapped, once, for an early landfall."
+   ],
+   [
+    "Skyshroud Ranger",
+    "Taps to play an extra land from your hand, but only when you could cast a sorcery."
+   ],
+   [
+    "Wolfwillow Haven",
+    "An enchantment on a land that adds an extra green mana each time you tap it."
+   ],
+   [
+    "Llanowar Elves",
+    "Taps for green mana every turn instead of putting a land down."
+   ],
+   [
+    "Birds of Paradise",
+    "Taps for any color and flies, but it does not give you a landfall trigger."
+   ],
+   [
+    "Walking Atlas",
+    "Two mana artifact creature that taps to put a land from your hand onto the battlefield."
+   ]
+  ]
+ },
+ {
+  "job": "Early card that fetches a land",
+  "for": [
+   "Farseek",
+   "Nature's Lore",
+   "Three Visits"
+  ],
+  "picks": [
+   [
+    "Rampant Growth",
+    "Fetches a basic land tapped; it cannot find your Forest duals, but works the same otherwise."
+   ],
+   [
+    "Dance of the Tumbleweeds",
+    "Puts a basic or Desert onto the battlefield, and extra mana adds a big Elemental creature."
+   ],
+   [
+    "Edge of Autumn",
+    "Fetches a basic while you have four or fewer lands; later, sacrifice a land to draw instead."
+   ],
+   [
+    "Search for Tomorrow",
+    "Set aside for one green mana on turn one, it delivers an untapped basic land two turns later."
+   ],
+   [
+    "Wayfarer's Bauble",
+    "An artifact you later sacrifice to fetch a basic land; it adds a card type for delirium."
+   ],
+   [
+    "Khalni Heart Expedition",
+    "After three land drops, sacrifice it to fetch two basic lands."
+   ]
+  ]
+ },
+ {
+  "job": "Fetches two lands at once",
+  "for": [
+   "Cultivate",
+   "Kodama's Reach",
+   "Map the Frontier",
+   "Hour of Promise"
+  ],
+  "picks": [
+   [
+    "Skyshroud Claim",
+    "Finds two Forest cards, including your duals, so one spell gives two landfall triggers."
+   ],
+   [
+    "Explosive Vegetation",
+    "Puts two basic lands straight onto the battlefield tapped for two landfall triggers."
+   ],
+   [
+    "Migration Path",
+    "Two basic lands onto the battlefield, or discard it for a new card when lands are plentiful."
+   ],
+   [
+    "Circuitous Route",
+    "Two basic lands onto the battlefield tapped, both counting for landfall right away."
+   ],
+   [
+    "Ranger's Path",
+    "Puts two Forest cards onto the battlefield tapped, and your Forest duals count."
+   ],
+   [
+    "Nissa's Pilgrimage",
+    "Three mana: one basic Forest to the battlefield and the other to your hand."
+   ],
+   [
+    "Entish Restoration",
+    "Sacrifice a land for two basics, or three if you control a big Wurm or Beast."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that fetches a land",
+  "for": [
+   "Sakura-Tribe Elder",
+   "Wood Elves"
+  ],
+  "picks": [
+   [
+    "Farhaven Elf",
+    "Brings a basic land onto the battlefield tapped when it arrives, with a small body left over."
+   ],
+   [
+    "Springbloom Druid",
+    "Sacrifice a land on arrival for two basics: two landfall triggers and a land in the graveyard."
+   ],
+   [
+    "Solemn Simulacrum",
+    "Fetches a basic, then draws a card when it dies; adds artifact and creature types for delirium."
+   ],
+   [
+    "Yavimaya Elder",
+    "Fills your hand with two basic lands when it dies, and can sacrifice itself to draw."
+   ],
+   [
+    "Satyr Wayfinder",
+    "Looks at four cards, takes a land and puts the rest in the graveyard, which helps delirium quickly."
+   ]
+  ]
+ },
+ {
+  "job": "Trades a land for two new ones",
+  "for": [
+   "Roiling Regrowth"
+  ],
+  "picks": [
+   [
+    "Harrow",
+    "Instant: sacrifice a land for two basics that enter untapped, so you can use them immediately."
+   ],
+   [
+    "Entish Restoration",
+    "Same trade at instant speed, and a creature with 4 power makes it three lands."
+   ],
+   [
+    "Springbloom Druid",
+    "The same trade on a creature, which can later count toward delirium."
+   ],
+   [
+    "Scapeshift",
+    "Trade any number of lands for that many others, a huge turn for landfall and Deserts."
+   ],
+   [
+    "Edge of Autumn",
+    "Sacrifice a land to draw a card, or fetch a basic early in the game."
+   ],
+   [
+    "Khalni Heart Expedition",
+    "After three land drops, sacrifice it to fetch two basic lands onto the battlefield."
+   ]
+  ]
+ },
+ {
+  "job": "Extra mana from lands entering",
+  "for": [
+   "Lotus Cobra"
+  ],
+  "picks": [
+   [
+    "Nissa, Resurgent Animist",
+    "Every land adds one mana, and the second each turn also finds an Elf or Elemental."
+   ],
+   [
+    "Amulet of Vigor",
+    "Your tapped lands untap as they enter, so Deserts can be used right away."
+   ],
+   [
+    "Tiller Engine",
+    "When a land enters tapped, untap it, or tap an opposing permanent instead."
+   ],
+   [
+    "Sarinth Greatwurm",
+    "Six mana Wurm; every land entering gives you a Powerstone, for artifacts and abilities."
+   ],
+   [
+    "Omnath, Locus of the Void",
+    "Every land adds two colorless mana, but Omnath costs seven to cast."
+   ],
+   [
+    "Nissa, Worldsoul Speaker",
+    "Each land gives energy, which you save up to cast creatures and other permanents without mana."
+   ]
+  ]
+ },
+ {
+  "job": "Makes use of the top card",
+  "for": [
+   "Coiling Oracle"
+  ],
+  "picks": [
+   [
+    "Courser of Kruphix",
+    "Lets you play lands off the top with the card revealed, before delirium is even on."
+   ],
+   [
+    "Augur of Autumn",
+    "Look at the top card any time and play lands from there, helping Muad'Dib start early."
+   ],
+   [
+    "Satyr Wayfinder",
+    "Digs through four cards for a land and sends the rest to the graveyard."
+   ],
+   [
+    "Radha, Heart of Keld",
+    "Plays lands from the top of your library, and can become a huge attacker late."
+   ],
+   [
+    "Oracle of Mul Daya",
+    "Extra land each turn, and lands can be played straight from the revealed top card."
+   ],
+   [
+    "Adventurous Impulse",
+    "One mana to take a creature or land from your top three cards."
+   ]
+  ]
+ },
+ {
+  "job": "Lets you play extra lands",
+  "for": [
+   "Exploration",
+   "Aesi, Tyrant of Gyre Strait",
+   "Chani, Blade of Sietch Tabr"
+  ],
+  "picks": [
+   [
+    "Dryad of the Ilysian Grove",
+    "Extra land each turn, and your lands make every color by gaining every basic type."
+   ],
+   [
+    "Azusa, Lost but Seeking",
+    "Two extra lands each turn, great when Muad'Dib is feeding you lands off the top."
+   ],
+   [
+    "Wayward Swordtooth",
+    "Extra land each turn on a three mana Dinosaur that attacks only once you have ten permanents."
+   ],
+   [
+    "Icetill Explorer",
+    "Extra land each turn, lands from the graveyard, and each land mills a card."
+   ],
+   [
+    "Oracle of Mul Daya",
+    "Extra land each turn and plays lands from the top, stacking with Muad'Dib."
+   ],
+   [
+    "Loot, Exuberant Explorer",
+    "Extra land each turn, and late mana can put a creature from your top six into play."
+   ],
+   [
+    "Mina and Denn, Wildborn",
+    "Extra land each turn, and can return a land to hand so it enters again."
+   ],
+   [
+    "Burgeoning",
+    "One mana: whenever an opponent plays a land, you may put one down too."
+   ]
+  ]
+ },
+ {
+  "job": "Draws cards as lands enter",
+  "for": [
+   "Tatyova, Benthic Druid",
+   "Aesi, Tyrant of Gyre Strait"
+  ],
+  "picks": [
+   [
+    "Tireless Tracker",
+    "Each land makes a Clue you can pay to draw, and drawing that way grows the Tracker."
+   ],
+   [
+    "Seer's Sundial",
+    "Pay two whenever a land enters to draw a card."
+   ],
+   [
+    "Horn of Greed",
+    "Each land any player plays draws that player a card; lands fetched from libraries do not count."
+   ],
+   [
+    "Valakut Exploration",
+    "Each land exiles your top card to play; unused cards become damage to opponents."
+   ],
+   [
+    "Roil Cartographer",
+    "Gathers energy from each land and spends six to draw three cards."
+   ],
+   [
+    "Ior Ruin Expedition",
+    "After three land drops, sacrifice it to draw two cards."
+   ]
+  ]
+ },
+ {
+  "job": "Plays lands from your graveyard",
+  "for": [
+   "Ramunap Excavator"
+  ],
+  "picks": [
+   [
+    "Crucible of Worlds",
+    "The same ability on an artifact, which is harder for opponents to remove than a creature."
+   ],
+   [
+    "Conduit of Worlds",
+    "Play lands from your graveyard, and sometimes cast a creature or other permanent from there too."
+   ],
+   [
+    "Icetill Explorer",
+    "Does the same, adds an extra land each turn, and mills with every land."
+   ],
+   [
+    "Perennial Behemoth",
+    "Five mana to replay lands, and it can return briefly from the graveyard itself."
+   ],
+   [
+    "Ancient Greenwarden",
+    "Replays lands and makes your landfall abilities happen twice."
+   ]
+  ]
+ },
+ {
+  "job": "Brings lands back to your hand",
+  "for": [
+   "Life from the Loam"
+  ],
+  "picks": [
+   [
+    "Groundskeeper",
+    "Returns basic lands to hand, one at a time, for two mana each."
+   ],
+   [
+    "Nature's Spiral",
+    "Gets back one permanent card, so it can take a Desert or a fallen creature."
+   ],
+   [
+    "Ancestral Communion",
+    "Returns a permanent card, twice if you cast it while you control Muad'Dib."
+   ],
+   [
+    "Eccentric Farmer",
+    "Mills three and returns one land to your hand, on a creature."
+   ],
+   [
+    "Peerless Recycling",
+    "Instant that returns one permanent card, or two if you give an opponent a card."
+   ],
+   [
+    "Wrenn and Seven",
+    "Fills your hand with lands from the top four and puts the rest in the graveyard."
+   ]
+  ]
+ },
+ {
+  "job": "Returns all your lands at once",
+  "for": [
+   "Splendid Reclamation",
+   "World Shaper"
+  ],
+  "picks": [
+   [
+    "Aftermath Analyst",
+    "Mills three now; later, four mana and sacrificing it returns every land."
+   ],
+   [
+    "Lumra, Bellow of the Woods",
+    "Mills four, returns every land, and stays as a creature as big as your land count."
+   ],
+   [
+    "The Mending of Dominaria",
+    "Mills and regains creatures for two turns, then returns every land to the battlefield."
+   ],
+   [
+    "Wreck and Rebuild",
+    "Returns just one land after milling five, or destroys an artifact or enchantment instead."
+   ],
+   [
+    "Scaretiller",
+    "Returns one land each time it becomes tapped, a slower drip instead of all at once."
+   ]
+  ]
+ },
+ {
+  "job": "Rewards lands going to your graveyard",
+  "for": [
+   "Titania, Protector of Argoth"
+  ],
+  "picks": [
+   [
+    "Turntimber Sower",
+    "Makes a small Plant when lands reach your graveyard from anywhere, including Muad'Dib's mills."
+   ],
+   [
+    "Crawling Sensation",
+    "Makes an Insect when lands reach your graveyard, once a turn, and can mill you each upkeep."
+   ],
+   [
+    "Multani, Yavimaya's Avatar",
+    "Grows with every land you control and every land card in your graveyard."
+   ],
+   [
+    "Aftermath Analyst",
+    "Turns the lands piled in your graveyard into one huge landfall turn."
+   ],
+   [
+    "Lumra, Bellow of the Woods",
+    "Mills four on arrival and brings every land in your graveyard back."
+   ],
+   [
+    "Dunes of the Dead",
+    "A Desert that leaves a 2/2 Zombie when it goes from the battlefield to your graveyard."
+   ]
+  ]
+ },
+ {
+  "job": "Rewards your Deserts",
+  "for": [
+   "Desert Warfare"
+  ],
+  "picks": [
+   [
+    "Ramunap Hydra",
+    "Reach, vigilance and trample; grows with a Desert on the battlefield and another in the graveyard."
+   ],
+   [
+    "Sidewinder Naga",
+    "Three mana creature that gets stronger and tramples once you have a Desert."
+   ],
+   [
+    "Gilded Cerodon",
+    "With a Desert around, each attack stops one creature from blocking."
+   ],
+   [
+    "Wall of Forgotten Pharaohs",
+    "A blocker that pings for 1 damage each turn once you have a Desert."
+   ],
+   [
+    "Cactarantula",
+    "Large reach creature that costs less with a Desert and draws you cards when targeted."
+   ],
+   [
+    "Unquenchable Thirst",
+    "With a Desert around, taps an opposing creature and keeps it tapped."
+   ]
+  ]
+ },
+ {
+  "job": "Mills cards to fuel delirium",
+  "for": [
+   "Dune Chanter",
+   "Hedge Shredder",
+   "World Shaper"
+  ],
+  "picks": [
+   [
+    "Aftermath Analyst",
+    "Mills three on arrival, and can later return all your lands."
+   ],
+   [
+    "Satyr Wayfinder",
+    "Reveals four, keeps a land, and puts the rest in the graveyard."
+   ],
+   [
+    "Six",
+    "Mills three on each attack and lets you cast permanents from your graveyard by discarding lands."
+   ],
+   [
+    "Crawling Sensation",
+    "Mills two each upkeep and makes an Insect when lands reach your graveyard."
+   ],
+   [
+    "Grapple with the Past",
+    "Instant that mills three, then can take back a creature or land."
+   ],
+   [
+    "Malevolent Rumble",
+    "Looks at four, keeps a permanent, puts the rest in the graveyard and leaves a small creature token."
+   ],
+   [
+    "Icetill Explorer",
+    "Mills with every land that enters, and lets you play lands from the graveyard."
+   ],
+   [
+    "Hedron Crab",
+    "Every land you play can mill three of your own cards."
+   ]
+  ]
+ },
+ {
+  "job": "Makes your lands tap for any color",
+  "for": [
+   "Dune Chanter"
+  ],
+  "picks": [
+   [
+    "Chromatic Lantern",
+    "All your lands make any color, without turning them into Deserts."
+   ],
+   [
+    "Dryad of the Ilysian Grove",
+    "Your lands gain every basic type, so they make every color, plus an extra land drop."
+   ],
+   [
+    "Yavimaya, Cradle of Growth",
+    "Every land also becomes a Forest, which adds green mana only, not every color."
+   ],
+   [
+    "Nylea's Presence",
+    "One land gains every basic type, and you draw a card."
+   ],
+   [
+    "Prismatic Omen",
+    "Your lands become every basic type, so each one makes any color."
+   ],
+   [
+    "Planar Nexus",
+    "A single land that counts as a Desert and can pay one to make any color."
+   ]
+  ]
+ },
+ {
+  "job": "Finds a creature or land you need",
+  "for": [
+   "Traverse the Ulvenwald"
+  ],
+  "picks": [
+   [
+    "Adventurous Impulse",
+    "One mana to take a creature or land from your top three cards."
+   ],
+   [
+    "Winding Way",
+    "Choose creature or land and take every one among your top four; the rest go to the graveyard."
+   ],
+   [
+    "Malevolent Rumble",
+    "Takes any permanent from your top four and sends the rest to the graveyard."
+   ],
+   [
+    "Commune with the Gods",
+    "Digs five cards for a creature or enchantment and fills the graveyard."
+   ],
+   [
+    "Mulch",
+    "Keeps every land among your top four and puts the rest in the graveyard."
+   ],
+   [
+    "Grapple with the Past",
+    "Mills three, then returns a creature or land to your hand."
+   ]
+  ]
+ },
+ {
+  "job": "Makes creature tokens from landfall",
+  "for": [
+   "Omnath, Locus of Rage",
+   "Rampaging Baloths",
+   "Scute Swarm",
+   "Avenger of Zendikar"
+  ],
+  "picks": [
+   [
+    "Zendikar's Roil",
+    "Every land makes a 2/2 Elemental, on an enchantment that survives creature wipes."
+   ],
+   [
+    "Greensleeves, Maro-Sorcerer",
+    "Every land makes a 3/3 Badger, and Greensleeves is as big as your land count."
+   ],
+   [
+    "Sporemound",
+    "Every land makes a 1/1 Saproling."
+   ],
+   [
+    "Nesting Dragon",
+    "Every land makes a Dragon Egg that hatches into a flying Dragon when it dies."
+   ],
+   [
+    "Dragonback Assault",
+    "Damages every creature on arrival, then each land makes a 4/4 flying Dragon."
+   ],
+   [
+    "Phylath, World Sculptor",
+    "Makes Plants for your basic lands, then each land grows one Plant by four counters."
+   ],
+   [
+    "The Lost and the Damned",
+    "Makes a 3/3 when a land arrives from anywhere but your hand, or you cast from the top."
+   ]
+  ]
+ },
+ {
+  "job": "Boosts creatures when lands enter",
+  "for": [
+   "Chani, Blade of Sietch Tabr"
+  ],
+  "picks": [
+   [
+    "Bristly Bill, Spine Sower",
+    "Each land puts a +1/+1 counter on a creature, and late mana doubles all counters."
+   ],
+   [
+    "Retreat to Kazandu",
+    "Each land gives a +1/+1 counter or 2 life."
+   ],
+   [
+    "Syndicate Liquidators",
+    "Each land puts two +1/+1 counters on one of your creatures."
+   ],
+   [
+    "Amanda Grayson, Logic's Link",
+    "Each land adds two +1/+1 counters to one of your creatures."
+   ],
+   [
+    "Earthbender Ascension",
+    "Fetches a land, then after enough landfall adds counters and trample."
+   ],
+   [
+    "Evolution Sage",
+    "Each land adds another counter to anything that already has one."
+   ],
+   [
+    "Glacier Godmaw",
+    "Each land gives your whole team +1/+1, vigilance and haste for the turn."
+   ]
+  ]
+ },
+ {
+  "job": "Adds a burst of damage to close games",
+  "for": [
+   "Moraug, Fury of Akoum"
+  ],
+  "picks": [
+   [
+    "Overwhelming Stampede",
+    "One big turn: your creatures trample and grow by your largest creature's power."
+   ],
+   [
+    "End-Raze Forerunners",
+    "Arrives and gives your other creatures +2/+2, vigilance and trample for the turn."
+   ],
+   [
+    "Triumph of the Hordes",
+    "One turn where your creatures trample and deal poison; ten poison knocks a player out."
+   ],
+   [
+    "Akoum Hellkite",
+    "Each land deals damage to any target, double for Mountains such as your duals."
+   ],
+   [
+    "Spitfire Lagac",
+    "Each land deals 1 damage to every opponent, no attacking needed."
+   ],
+   [
+    "Tunneling Geopede",
+    "Each land deals 1 damage to every opponent, at only three mana."
+   ]
+  ]
+ },
+ {
+  "job": "Gives you something extra per land",
+  "for": [
+   "Territory Culler",
+   "Tireless Provisioner"
+  ],
+  "picks": [
+   [
+    "Tireless Tracker",
+    "Each land makes a Clue for drawing cards later, adding artifacts for delirium."
+   ],
+   [
+    "Courser of Kruphix",
+    "Gains 1 life per land and lets you play lands from the top."
+   ],
+   [
+    "Hedron Crab",
+    "Each land can mill three of your own cards, so Muad'Dib keeps digging."
+   ],
+   [
+    "Retreat to Coralhelm",
+    "Each land lets you scry 1, or tap or untap a creature."
+   ],
+   [
+    "Zimone, Mystery Unraveler",
+    "First land each turn makes a face-down 2/2 and puts a card in the graveyard."
+   ],
+   [
+    "Grazing Gladehart",
+    "Each land can gain you 2 life."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that grows with your lands",
+  "for": [
+   "Mirkwood Pathmaker",
+   "Ulvenwald Hydra"
+  ],
+  "picks": [
+   [
+    "Ashaya, Soul of the Wild",
+    "As big as your land count, and your nontoken creatures become lands too."
+   ],
+   [
+    "Multani, Yavimaya's Avatar",
+    "Trample and reach, counting lands both on the battlefield and in your graveyard."
+   ],
+   [
+    "Molimo, Maro-Sorcerer",
+    "A trampling giant as big as your land count, for seven mana."
+   ],
+   [
+    "Lumra, Bellow of the Woods",
+    "As big as your land count and returns your graveyard lands on arrival."
+   ],
+   [
+    "Vinelasher Kudzu",
+    "Starts small and gains a +1/+1 counter for every land."
+   ],
+   [
+    "Undergrowth Champion",
+    "Gains a counter per land, and counters absorb damage."
+   ]
+  ]
+ },
+ {
+  "job": "Makes your token army stronger",
+  "for": [
+   "Sandstorm Salvager"
+  ],
+  "picks": [
+   [
+    "Overrun",
+    "One turn of +3/+3 and trample for every creature you control."
+   ],
+   [
+    "Overwhelming Stampede",
+    "Gives the whole team trample and a boost equal to your biggest creature's power."
+   ],
+   [
+    "Glacier Godmaw",
+    "Each land gives all your creatures +1/+1, vigilance and haste."
+   ],
+   [
+    "Second Harvest",
+    "Copies every token you control instead of boosting them."
+   ],
+   [
+    "Parallel Lives",
+    "Doubles all the tokens you create from then on."
+   ],
+   [
+    "Primal Rage",
+    "Simply gives all your creatures trample for two mana."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that removes a threat",
+  "for": [
+   "Sand Strangler"
+  ],
+  "picks": [
+   [
+    "Kogla, the Titan Ape",
+    "Fights a creature on arrival and breaks artifacts or enchantments when it attacks."
+   ],
+   [
+    "Yoshimaru, Scrappy Stray",
+    "Makes another of your creatures fight one of theirs; works best with big creatures."
+   ],
+   [
+    "Reclamation Sage",
+    "Destroys an artifact or enchantment on arrival instead of a creature."
+   ],
+   [
+    "Meteor Golem",
+    "Destroys any opposing nonland permanent, but costs seven mana."
+   ],
+   [
+    "Akoum Hellkite",
+    "Each land lets this flier deal 1 or 2 damage to any target."
+   ],
+   [
+    "Spikeshot Goblin",
+    "Pays one red to shoot damage equal to its power at any target."
+   ],
+   [
+    "Dungeon Geists",
+    "Taps an opposing creature and keeps it tapped while you control the Geists."
+   ]
+  ]
+ },
+ {
+  "job": "Creature that finds Deserts",
+  "for": [
+   "Outcaster Greenblade"
+  ],
+  "picks": [
+   [
+    "Spinewoods Armadillo",
+    "Discard it for two mana to find a Desert or basic and gain 3 life."
+   ],
+   [
+    "Shefet Monitor",
+    "Cycle it to put a Desert or basic onto the battlefield at instant speed."
+   ],
+   [
+    "Silver Deputy",
+    "Puts a Desert or basic on top of your library, ready for Muad'Dib to use."
+   ],
+   [
+    "Farhaven Elf",
+    "Finds only basics, but puts one straight onto the battlefield."
+   ],
+   [
+    "Solemn Simulacrum",
+    "Fetches a basic onto the battlefield and draws a card when it dies."
+   ]
+  ]
+ },
+ {
+  "job": "Big creature that fits Deserts",
+  "for": [
+   "Colossal Rattlewurm"
+  ],
+  "picks": [
+   [
+    "Ramunap Hydra",
+    "Four mana with reach, vigilance and trample; grows with Deserts in play and graveyard."
+   ],
+   [
+    "Shifting Ceratops",
+    "Four mana 5/4 that cannot be countered and can gain trample or haste."
+   ],
+   [
+    "Cactarantula",
+    "A 6/5 that costs one less with a Desert and blocks fliers."
+   ],
+   [
+    "Spinewoods Armadillo",
+    "A 7/7 with reach and ward, or discard it to find a Desert or basic."
+   ],
+   [
+    "Shefet Monitor",
+    "A 6/5 that can instead be cycled to put a Desert onto the battlefield."
+   ],
+   [
+    "Wayward Swordtooth",
+    "A 5/5 for three that also gives an extra land drop, attacking only later."
+   ]
+  ]
+ },
+ {
+  "job": "Sorcery or instant that draws cards",
+  "for": [
+   "Compulsive Research"
+  ],
+  "picks": [
+   [
+    "Harmonize",
+    "Draws three cards with no discard, using green mana."
+   ],
+   [
+    "Chart a Course",
+    "Two cards for two mana; discard one unless you attacked."
+   ],
+   [
+    "Urban Evolution",
+    "Draws three and lets you play an extra land the same turn."
+   ],
+   [
+    "Deep Analysis",
+    "Draws two, and can be used again from the graveyard if Muad'Dib mills it."
+   ],
+   [
+    "Frantic Search",
+    "Draw two, discard two, then untap lands so it costs you little mana."
+   ],
+   [
+    "Think Twice",
+    "Draw a card now and another later from the graveyard."
+   ],
+   [
+    "Concentrate",
+    "Simply draws three cards for four mana."
+   ]
+  ]
+ },
+ {
+  "job": "Draws cards from your biggest creature",
+  "for": [
+   "Return of the Wildspeaker"
+  ],
+  "picks": [
+   [
+    "Rishkar's Expertise",
+    "Draw cards equal to your biggest creature's power, then cast a spell for free."
+   ],
+   [
+    "Soul's Majesty",
+    "Draws cards equal to one creature's power."
+   ],
+   [
+    "Momentous Fall",
+    "Instant: sacrifice a creature to draw its power and gain life."
+   ],
+   [
+    "Life's Legacy",
+    "Two mana: sacrifice a creature and draw cards equal to its power."
+   ],
+   [
+    "Hunter's Insight",
+    "Instant: when the chosen creature deals combat damage, draw that many cards."
+   ],
+   [
+    "Greater Good",
+    "Sacrifice creatures to draw their power, then discard three, which feeds delirium."
+   ]
+  ]
+ },
+ {
+  "job": "Keeps drawing when big creatures arrive",
+  "for": [
+   "Garruk's Uprising"
+  ],
+  "picks": [
+   [
+    "Elemental Bond",
+    "Draws whenever a creature with 3 or more power enters, a lower bar."
+   ],
+   [
+    "Temur Ascendancy",
+    "Gives haste and draws when creatures with 4 power enter."
+   ],
+   [
+    "Kiora, Behemoth Beckoner",
+    "Draws for big creatures and can untap a land or creature."
+   ],
+   [
+    "Colossal Majesty",
+    "Draws each upkeep while you control a creature with 4 or more power."
+   ],
+   [
+    "Beast Whisperer",
+    "Draws a card whenever you cast any creature spell."
+   ],
+   [
+    "Guardian Project",
+    "Draws when a nontoken creature with a new name arrives."
+   ]
+  ]
+ },
+ {
+  "job": "Keeps enemy attackers off you",
+  "for": [
+   "Reverend Mother Jessica"
+  ],
+  "picks": [
+   [
+    "Geode Rager",
+    "Each land goads all of one player's creatures, sending them at others."
+   ],
+   [
+    "Trench Behemoth",
+    "Each land forces an opposing creature to attack; it does not choose who."
+   ],
+   [
+    "Deluge Virtuoso",
+    "Taps an opposing creature with a stun counter, so it stays down a turn."
+   ],
+   [
+    "Guardian of Tazeem",
+    "Flying blocker; each land taps an opposing creature."
+   ],
+   [
+    "Dungeon Geists",
+    "Locks down one opposing creature for as long as you keep the Geists."
+   ],
+   [
+    "Sea Hag // Aquatic Ingress",
+    "Shrinks opposing creatures' power for a turn when it arrives."
+   ]
+  ]
+ },
+ {
+  "job": "Saves your creatures in response",
+  "for": [
+   "Heroic Intervention"
+  ],
+  "picks": [
+   [
+    "Tamiyo's Safekeeping",
+    "One mana to protect a single permanent from targeting and destruction, plus 2 life."
+   ],
+   [
+    "Tyvar's Stand",
+    "Protects one creature and pumps it with any spare mana."
+   ],
+   [
+    "Snakeskin Veil",
+    "One creature gets a +1/+1 counter and cannot be targeted by opponents this turn."
+   ],
+   [
+    "Blossoming Defense",
+    "One mana: +2/+2 and hexproof for one creature."
+   ],
+   [
+    "Inspiring Call",
+    "Creatures with +1/+1 counters become indestructible and each draws you a card."
+   ],
+   [
+    "Wrap in Vigor",
+    "Saves all your creatures from most destroy effects for two mana."
+   ],
+   [
+    "Lazotep Plating",
+    "Gives you and everything you control hexproof, but not protection from board wipes."
+   ],
+   [
+    "Chase Inspiration",
+    "One blue mana gives your creature +0/+3 and hexproof."
+   ]
+  ]
+ },
+ {
+  "job": "Equipment that protects a creature",
+  "for": [
+   "Lightning Greaves",
+   "Swiftfoot Boots"
+  ],
+  "picks": [
+   [
+    "Whispersilk Cloak",
+    "Shroud plus cannot be blocked, though it gives no haste."
+   ],
+   [
+    "Champion's Helm",
+    "+2/+2, and hexproof when worn by a legend like Muad'Dib."
+   ],
+   [
+    "Mithril Coat",
+    "Can appear at instant speed to make a legendary creature indestructible."
+   ],
+   [
+    "Darksteel Plate",
+    "Makes a creature indestructible; it does not stop targeted exile."
+   ],
+   [
+    "Neurok Stealthsuit",
+    "Shroud that can jump to another creature for two blue mana."
+   ],
+   [
+    "Illvoi Light Jammer",
+    "Appears at instant speed, grants hexproof that turn and then +1/+2."
+   ]
+  ]
+ },
+ {
+  "job": "Equipment that makes a big attacker",
+  "for": [
+   "Blackblade Reforged"
+  ],
+  "picks": [
+   [
+    "Champion's Helm",
+    "A smaller boost of +2/+2, with hexproof for your legendary commander."
+   ],
+   [
+    "Commander's Plate",
+    "+3/+3 and protection from white and black on your commander."
+   ],
+   [
+    "Adventuring Gear",
+    "One mana equipment giving +2/+2 for the turn with each land."
+   ],
+   [
+    "Skyclave Pick-Axe",
+    "Attaches on arrival and gives +2/+2 for each land that enters that turn."
+   ],
+   [
+    "Sword of the Animist",
+    "+1/+1, and fetches a basic land each time the creature attacks."
+   ],
+   [
+    "The Black Arrow",
+    "A small +1/+1 boost with reach, plus 1 damage when it arrives."
+   ],
+   [
+    "Goldvein Pick",
+    "+1/+1 and a Treasure whenever the creature hits a player."
+   ]
+  ]
+ },
+ {
+  "job": "Gets rid of any permanent",
+  "for": [
+   "Beast Within",
+   "Chaos Warp"
+  ],
+  "picks": [
+   [
+    "Song of the Dryads",
+    "Turns any permanent into a plain Forest, though removing the enchantment undoes it."
+   ],
+   [
+    "Imprisoned in the Moon",
+    "Turns a creature, land or planeswalker into a plain land; it cannot hit artifacts."
+   ],
+   [
+    "Reality Shift",
+    "Exiles a creature only, leaving its owner a face-down 2/2."
+   ],
+   [
+    "Resculpt",
+    "Exiles an artifact or creature and leaves a 4/4 in its place."
+   ],
+   [
+    "Pongify",
+    "One mana to destroy a creature, which leaves behind a 3/3 Ape."
+   ],
+   [
+    "Meteor Golem",
+    "Destroys any opposing nonland permanent when it arrives, for seven mana."
+   ],
+   [
+    "World Breaker",
+    "Exiles an artifact, enchantment or land when cast, and leaves a big reach body."
+   ]
+  ]
+ },
+ {
+  "job": "Breaks an artifact or enchantment",
+  "for": [
+   "Abrade",
+   "Krosan Grip"
+  ],
+  "picks": [
+   [
+    "Return to Nature",
+    "Destroys an artifact or enchantment, or exiles a card from a graveyard."
+   ],
+   [
+    "Wilt",
+    "Same effect for two mana, or cycle it when there is nothing to break."
+   ],
+   [
+    "Nature's Claim",
+    "One mana, but the owner gains 4 life."
+   ],
+   [
+    "Reclamation Sage",
+    "Does it on a creature that stays around afterwards."
+   ],
+   [
+    "Crushing Vines",
+    "Destroys an artifact or a flying creature; it cannot hit enchantments."
+   ],
+   [
+    "Force of Vigor",
+    "Destroys two at once, and can be free on an opponent's turn."
+   ],
+   [
+    "Haywire Mite",
+    "A creature that later exiles a noncreature artifact or enchantment."
+   ]
+  ]
+ },
+ {
+  "job": "Clears many enemy threats at once",
+  "for": [
+   "Cyclonic Rift"
+  ],
+  "picks": [
+   [
+    "River's Rebuke",
+    "Returns every nonland permanent of one player, at six mana and only on your turn."
+   ],
+   [
+    "Aetherize",
+    "Instant that sends all attacking creatures back to their owners' hands."
+   ],
+   [
+    "Whelming Wave",
+    "Returns all creatures to hand, yours too, though Aesi stays as a Serpent."
+   ],
+   [
+    "Evacuation",
+    "Instant that returns every creature, including your own."
+   ],
+   [
+    "Blasphemous Act",
+    "13 damage to every creature, often very low cost on a crowded board."
+   ],
+   [
+    "Chain Reaction",
+    "Damages every creature by the number of creatures on the battlefield."
+   ],
+   [
+    "Desert Sandstorm",
+    "1 damage to each creature, enough to sweep small tokens, including your own."
+   ]
+  ]
+ },
+ {
+  "job": "Counters a spell",
+  "for": [
+   "Counterspell",
+   "Arcane Denial",
+   "Swan Song",
+   "Sinister Sabotage"
+  ],
+  "picks": [
+   [
+    "Negate",
+    "Stops any spell that is not a creature, such as a board wipe."
+   ],
+   [
+    "An Offer You Can't Refuse",
+    "One mana against noncreature spells; the caster gets two Treasures."
+   ],
+   [
+    "Mana Leak",
+    "Stops any spell unless its owner pays three more."
+   ],
+   [
+    "Dissolve",
+    "Counters anything and lets you move an unwanted top card to the bottom."
+   ],
+   [
+    "Didn't Say Please",
+    "Counters any spell, then the owner mills three."
+   ],
+   [
+    "Three Steps Ahead",
+    "Counters a spell, and with more mana also draws cards or copies a creature."
+   ],
+   [
+    "Glorious Gale",
+    "Counters creature spells only, so it cannot stop removal or board wipes."
+   ],
+   [
+    "Geistlight Snare",
+    "Counters unless they pay three, and costs less with an enchantment out."
+   ]
+  ]
+ },
+ {
+  "job": "Giant creature that ends the game",
+  "for": [
+   "Shai-Hulud"
+  ],
+  "picks": [
+   [
+    "Worldspine Wurm",
+    "A 15/15 trampler that splits into three 5/5 Wurms when it dies."
+   ],
+   [
+    "Ghalta, Primal Hunger",
+    "A 12/12 trampler that gets much easier to cast with big creatures out."
+   ],
+   [
+    "Apex Devastator",
+    "A 10/10 that casts four extra spells for free when you cast it."
+   ],
+   [
+    "End-Raze Forerunners",
+    "Turns your whole army into trampling attackers the moment it arrives."
+   ],
+   [
+    "Koma, Cosmos Serpent",
+    "Cannot be countered and makes a new 3/3 Serpent every upkeep."
+   ],
+   [
+    "Terastodon",
+    "A 9/9 that can destroy three noncreature permanents on arrival."
+   ],
+   [
+    "Crash of Rhinos",
+    "A plain 8/4 trampler with no extra abilities."
+   ]
+  ]
+ },
+ {
+  "job": "Builds up a board that wins late",
+  "for": [
+   "Sandwurm Convergence"
+  ],
+  "picks": [
+   [
+    "Zendikar's Roil",
+    "Each land adds a 2/2 Elemental, growing an army over several turns."
+   ],
+   [
+    "Primeval Bounty",
+    "Creature spells, other spells and lands each give you a bonus."
+   ],
+   [
+    "Nesting Dragon",
+    "Each land leaves an egg that becomes a flying Dragon when it dies."
+   ],
+   [
+    "Starship Enterprise",
+    "Lands charge it until it flies, then its hits draw cards."
+   ],
+   [
+    "Koma, Cosmos Serpent",
+    "A new 3/3 Serpent at every player's upkeep."
+   ],
+   [
+    "Bestial Incursion",
+    "A 4/4 trampling Beast now and another later from the graveyard."
+   ]
+  ]
+ },
+ {
+  "job": "Puts creatures into play another way",
+  "for": [
+   "Quicksilver Amulet"
+  ],
+  "picks": [
+   [
+    "Elvish Piper",
+    "One green mana per creature, but the Piper must survive a turn first."
+   ],
+   [
+    "Sneak Attack",
+    "One red mana puts in a hasty creature that is sacrificed at turn's end."
+   ],
+   [
+    "Dramatic Entrance",
+    "Instant that puts one green creature from your hand onto the battlefield."
+   ],
+   [
+    "Through the Breach",
+    "One surprise hasty attacker, sacrificed at the end of the turn."
+   ],
+   [
+    "Ilharg, the Raze-Boar",
+    "Each attack brings a creature from hand in attacking, then returns it to hand."
+   ],
+   [
+    "Monster Manual // Zoological Study",
+    "Pay two mana and tap it to put a creature from your hand into play, repeatedly."
+   ]
+  ]
+ },
+ {
+  "job": "Red-green dual land",
+  "for": [
+   "Stomping Ground",
+   "Karplusan Forest"
+  ],
+  "picks": [
+   [
+    "Cinder Glade",
+    "A Mountain Forest your fetching spells can find; untapped once you control two basic lands."
+   ],
+   [
+    "Sheltered Thicket",
+    "A Mountain Forest that enters tapped and can be cycled for a card later."
+   ],
+   [
+    "Commercial District",
+    "A Mountain Forest that enters tapped and lets you put your top card in the graveyard."
+   ],
+   [
+    "Rootbound Crag",
+    "Untapped if you already control a Mountain or Forest, but it has no land types."
+   ],
+   [
+    "Game Trail",
+    "Untapped if you show a Mountain or Forest from your hand."
+   ],
+   [
+    "Highland Forest",
+    "A Mountain Forest your fetching spells can find; it always enters tapped."
+   ],
+   [
+    "Raging Ravine",
+    "Enters tapped, and can later become a 3/3 attacking creature."
+   ]
+  ]
+ },
+ {
+  "job": "Green-blue dual land",
+  "for": [
+   "Breeding Pool",
+   "Yavimaya Coast"
+  ],
+  "picks": [
+   [
+    "Hedge Maze",
+    "A Forest Island that enters tapped and lets you put your top card in the graveyard."
+   ],
+   [
+    "Rain-Slicked Copse",
+    "A Forest Island that enters tapped and can be cycled when you have enough lands."
+   ],
+   [
+    "Sodden Verdure",
+    "A Forest Island your fetching spells can find; untapped once you control two basic lands."
+   ],
+   [
+    "Hinterland Harbor",
+    "Untapped if you already control a Forest or Island."
+   ],
+   [
+    "Vineglimmer Snarl",
+    "Untapped if you show a Forest or Island from your hand."
+   ],
+   [
+    "Rimewood Falls",
+    "A Forest Island that enters tapped, findable by your Forest and Island searches."
+   ],
+   [
+    "Dreamroot Cascade",
+    "Untapped once you control two other lands, with no land types."
+   ]
+  ]
+ },
+ {
+  "job": "Blue-red dual land",
+  "for": [
+   "Steam Vents",
+   "Shivan Reef"
+  ],
+  "picks": [
+   [
+    "Thundering Falls",
+    "An Island Mountain that enters tapped and lets you put your top card in the graveyard."
+   ],
+   [
+    "Scorched Geyser",
+    "An Island Mountain that Farseek can find; untapped once you control two basics."
+   ],
+   [
+    "Coastal Peak",
+    "An Island Mountain that enters tapped and can be cycled for a card."
+   ],
+   [
+    "Sulfur Falls",
+    "Untapped if you already control an Island or Mountain."
+   ],
+   [
+    "Frostboil Snarl",
+    "Untapped if you show an Island or Mountain from your hand."
+   ],
+   [
+    "Volatile Fjord",
+    "An Island Mountain that Farseek can find; it always enters tapped."
+   ],
+   [
+    "Temple of Epiphany",
+    "Enters tapped and lets you check the top card, moving it to the bottom if unwanted."
+   ]
+  ]
+ },
+ {
+  "job": "Land for all three colors",
+  "for": [
+   "Ketria Triome",
+   "Frontier Bivouac"
+  ],
+  "picks": [
+   [
+    "Path of Ancestry",
+    "Enters tapped and taps for any of your three colors."
+   ],
+   [
+    "Bountiful Landscape",
+    "Sacrifice it for a basic Forest, Island or Mountain, or cycle it for a card."
+   ],
+   [
+    "Rupture Spire",
+    "Enters tapped, costs one mana when it arrives, then makes any color."
+   ],
+   [
+    "Transguild Promenade",
+    "Enters tapped, costs one mana when it arrives, then makes any color."
+   ],
+   [
+    "Opal Palace",
+    "Makes colorless, or pay one for your colors; it also strengthens a recast Muad'Dib."
+   ],
+   [
+    "Thriving Grove",
+    "Enters tapped and makes green or one other color you pick, so only two."
+   ],
+   [
+    "Thriving Isle",
+    "Enters tapped and makes blue or one other color you pick, so only two."
+   ]
+  ]
+ },
+ {
+  "job": "Land that makes any of your colors",
+  "for": [
+   "Command Tower",
+   "Exotic Orchard"
+  ],
+  "picks": [
+   [
+    "Path of Ancestry",
+    "Any of your colors, but it enters tapped."
+   ],
+   [
+    "Reflecting Pool",
+    "Makes whatever colors your other lands can make, and enters untapped."
+   ],
+   [
+    "City of Brass",
+    "Any color and untapped, but each tap costs you 1 life."
+   ],
+   [
+    "Unknown Shores",
+    "Untapped colorless mana, or pay one extra for any color."
+   ],
+   [
+    "Opal Palace",
+    "Pay one for your colors, and each recast Muad'Dib arrives bigger."
+   ],
+   [
+    "Crossroads Village",
+    "Enters tapped and makes only the one color you pick."
+   ]
+  ]
+ },
+ {
+  "job": "Sacrifice it to fetch a basic land",
+  "for": [
+   "Evolving Wilds",
+   "Terramorphic Expanse",
+   "Fabled Passage",
+   "Prismatic Vista"
+  ],
+  "picks": [
+   [
+    "Escape Tunnel",
+    "Fetches a basic tapped like Evolving Wilds, or makes a small creature unblockable."
+   ],
+   [
+    "Shire Terrace",
+    "Makes colorless mana until you pay one and sacrifice it for a basic land."
+   ],
+   [
+    "Promising Vein",
+    "Makes colorless mana now; later pay one and sacrifice it for a basic."
+   ],
+   [
+    "Riveteers Overlook",
+    "Fetches a basic Forest or Mountain tapped right away and gains 1 life; no Islands."
+   ],
+   [
+    "Bountiful Landscape",
+    "Fetches a basic Forest, Island or Mountain tapped, or cycles for a card."
+   ],
+   [
+    "Ash Barrens",
+    "Discard it for one mana to put a basic land in hand; no landfall from that."
+   ],
+   [
+    "Mountain Valley",
+    "Enters tapped, then fetches any Mountain or Forest card, duals included, untapped."
+   ],
+   [
+    "Warped Landscape",
+    "Makes colorless mana, or pay two and sacrifice it for a basic."
+   ]
+  ]
+ },
+ {
+  "job": "Sacrifice it for extra lands",
+  "for": [
+   "Myriad Landscape"
+  ],
+  "picks": [
+   [
+    "Blighted Woodland",
+    "Pay four and sacrifice it for any two basic lands."
+   ],
+   [
+    "Krosan Verge",
+    "Fetches a Forest card, duals included; its Plains search finds nothing in this deck."
+   ],
+   [
+    "Thawing Glaciers",
+    "Fetches a basic again and again, returning to your hand so it can re-enter."
+   ],
+   [
+    "Promising Vein",
+    "Fetches only one basic, but costs just one mana to use."
+   ],
+   [
+    "Shire Terrace",
+    "Fetches one basic for one mana and a sacrifice, for an extra landfall."
+   ]
+  ]
+ },
+ {
+  "job": "Desert or land that fixes colors",
+  "for": [
+   "Bristling Backwoods",
+   "Eroded Canyon",
+   "Lush Oasis",
+   "Conduit Pylons",
+   "Painted Bluffs",
+   "Mirage Mesa"
+  ],
+  "picks": [
+   [
+    "Planar Nexus",
+    "Counts as a Desert and every other nonbasic land type; pay one for any color."
+   ],
+   [
+    "Survivors' Encampment",
+    "A Desert that taps for any color if you also tap one of your creatures."
+   ],
+   [
+    "Lazotep Quarry",
+    "A Desert that makes any color only by sacrificing a creature; otherwise colorless."
+   ],
+   [
+    "Thriving Isle",
+    "Not a Desert, but makes blue or one other color you choose."
+   ],
+   [
+    "Thriving Grove",
+    "Not a Desert, but makes green or one other color you choose."
+   ],
+   [
+    "Unknown Shores",
+    "Not a Desert; taps for colorless, or pay one for any color."
+   ]
+  ]
+ },
+ {
+  "job": "Land you can cycle for a card",
+  "for": [
+   "Desert of the Fervent",
+   "Desert of the Indomitable",
+   "Desert of the Mindful"
+  ],
+  "picks": [
+   [
+    "Tranquil Thicket",
+    "Green land that cycles for one green; not a Desert."
+   ],
+   [
+    "Lonely Sandbar",
+    "Blue land that cycles for one blue; not a Desert."
+   ],
+   [
+    "Forgotten Cave",
+    "Red land that cycles for one red; not a Desert."
+   ],
+   [
+    "Slippery Karst",
+    "Green land that cycles for two; not a Desert."
+   ],
+   [
+    "Remote Isle",
+    "Blue land that cycles for two; not a Desert."
+   ],
+   [
+    "Smoldering Crater",
+    "Red land that cycles for two; not a Desert."
+   ],
+   [
+    "Sheltered Thicket",
+    "Red and green with Mountain and Forest types, cycles for two; not a Desert."
+   ]
+  ]
+ },
+ {
+  "job": "Desert you sacrifice for an effect",
+  "for": [
+   "Hashep Oasis",
+   "Ipnu Rivulet",
+   "Ramunap Ruins"
+  ],
+  "picks": [
+   [
+    "Scavenger Grounds",
+    "Sacrifice a Desert to exile every graveyard, including yours, so time it carefully."
+   ],
+   [
+    "Grasping Dunes",
+    "Sacrifices itself to put a -1/-1 counter on a creature; colorless mana only."
+   ],
+   [
+    "Cradle of the Accursed",
+    "Sacrifices itself to make a 2/2 Zombie; colorless mana only."
+   ],
+   [
+    "Lazotep Quarry",
+    "Sacrifice a Desert to copy a creature in your graveyard as a 4/4 Zombie."
+   ],
+   [
+    "Dunes of the Dead",
+    "Leaves a 2/2 Zombie behind when you sacrifice it with one of your other Deserts."
+   ]
+  ]
+ },
+ {
+  "job": "Desert with a small bonus",
+  "for": [
+   "Sunscorched Desert"
+  ],
+  "picks": [
+   [
+    "Desert",
+    "Can deal 1 damage to an attacking creature at the end of combat, repeatedly."
+   ],
+   [
+    "Dunes of the Dead",
+    "Leaves a 2/2 Zombie when it goes from the battlefield to the graveyard."
+   ],
+   [
+    "Grasping Dunes",
+    "Later sacrifice it to shrink a creature with a -1/-1 counter."
+   ],
+   [
+    "Cradle of the Accursed",
+    "Later sacrifice it to make a 2/2 Zombie."
+   ],
+   [
+    "Hostile Desert",
+    "Exile a land card from your graveyard to turn it into a 3/4 creature."
+   ],
+   [
+    "Arid Archway",
+    "Returns a land to your hand so it can enter again, and taps for two colorless."
+   ]
+  ]
+ }
+]

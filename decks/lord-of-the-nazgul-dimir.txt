@@ -8,7 +8,7 @@ created: 2026-10-09
 updated: 2026-11-22
 
 # Commander
-1 Lord of the Nazgûl (ltc) 60 // Each instant or sorcery makes a 3/3 menace Wraith; Ring tempts from Nazgûl grow Wraiths, and nine Wraiths become 9/9.
+1 Lord of the Nazgûl (ltc) 60 // Each instant or sorcery makes a 3/3 menace Wraith; Ring tempts from Nazgûl grow Wraiths, and nine Wraiths become 9/9 for the turn.
 
 # Finishers
 1 Archfiend of Depravity (e01) 31 // Flying 5/4 that limits each opponent to two creatures at their end step.
@@ -41,8 +41,8 @@ updated: 2026-11-22
 2 Nazgûl (ltr) 100 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
 1 Nazgûl (ltr) 336 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
 1 Nazgûl (ltr) 332 // Deathtouch Wraith that tempts the Ring on entering and grows every Wraith with +1/+1 counters.
-1 Witch-king of Angmar (ltr) 114 *F* // Flying Wraith that tempts the Ring and punishes creatures that deal combat damage to you.
-1 Ringsight (ltr) 220 // Tempts the Ring and tutors a card sharing a color with Lord, triggering Lord as a sorcery.
+1 Witch-king of Angmar (ltr) 114 *F* // Flying Wraith; when creatures damage you in combat, each opponent sacrifices one of them and the Ring tempts you.
+1 Ringsight (ltr) 220 // Tempts the Ring and finds a card that shares a color with your legendary creature, triggering Lord as a sorcery.
 1 Call of the Ring (ltr) 79 // Tempts the Ring each upkeep, growing Wraiths, and lets you pay 2 life to draw when choosing a Ring-bearer.
 
 # Removal
@@ -78,7 +78,7 @@ updated: 2026-11-22
 1 Confusticate and Bebother (hob) 35 // Instant that triggers Lord for a Wraith: counter a spell unless they pay 4, or draw two and discard one.
 
 # Cantrips
-1 Brainstorm (plst) MKC-96 ? // Cheap instant that draws three and triggers Lord for one mana.
+1 Brainstorm (plst) MKC-96 ? // One mana instant that draws three, puts two back on top, and triggers Lord.
 1 Consider (tdc) 148 // One-mana instant that surveils and draws while triggering Lord.
 1 Frantic Search (tdc) 153 // Instant that digs two cards deep and untaps lands, so it often pays for itself.
 1 Opt (otc) 104 // One-mana instant that smooths draws and triggers Lord.
@@ -95,7 +95,7 @@ updated: 2026-11-22
 1 Inherited Envelope (ltr) 242 // Mana rock that tempts the Ring when it enters and taps for any color.
 1 Sol Ring (otc) 267 // Taps for two colorless mana to cast spells early.
 1 Talisman of Dominance (fic) 364 // Taps for blue or black, or colorless without damage.
-1 Black Market Connections (msc) 155 ? // A Treasure every turn for 1 life, plus an extra card or a 3/2 body when you want them.
+1 Black Market Connections (msc) 155 ? // A Treasure on each of your turns for 1 life, plus an extra card or a 3/2 body when you want them.
 
 # Lands
 1 Bojuka Bog (soc) 363 // Enters tapped and exiles a graveyard, and taps for black mana.
@@ -103,7 +103,7 @@ updated: 2026-11-22
 1 Command Tower (frc) 22 // Fixes blue and black mana.
 1 Darkslick Shores (otc) 281 // Fixes blue and black mana, entering untapped early.
 1 Drowned Catacomb (drc) 152 // Fixes blue and black mana.
-1 Path of Ancestry (soc) 393 // Taps for blue or black, and scries when spending mana on a Wraith creature spell.
+1 Path of Ancestry (soc) 393 // Enters tapped, taps for blue or black, and scries when its mana casts a Wraith or Noble creature.
 1 Shipwreck Marsh (fra) 189 // Fixes blue and black mana.
 1 Sunken Hollow (ltc) 335 // Fixes blue and black mana as an Island Swamp.
 1 Temple of Deceit (drc) 176 // Fixes blue and black mana and scries 1.
