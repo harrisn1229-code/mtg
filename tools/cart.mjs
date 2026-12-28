@@ -19,6 +19,7 @@
 
    Card Kingdom fills a cart from one link (its deck builder); eBay has no such link, so each card carries a listing. No dependencies. */
 
+import { readFileSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -62,7 +63,7 @@ if (cmd === "new"){
   const it = parse(line), ex = known(it);
   if (ex) ex.qty += it.qty; else cart.items.push(it);
 }); else if (cmd === "list"){
-  const lines = (await readFile(0, "utf8")).split("\n").map((l) => l.trim()).filter((l) => /^\d+x?\s+\S/i.test(l)); if (!lines.length) die("No card lines on stdin. One per line: 1 Sol Ring");
+  const lines = readFileSync(0, "utf8").split("\n").map((l) => l.trim()).filter((l) => /^\d+x?\s+\S/i.test(l)); if (!lines.length) die("No card lines on stdin. One per line: 1 Sol Ring");
   const items = lines.map((l) => { const it = parse(l), ex = known(it); return ex ? Object.assign({}, ex, { qty: it.qty }) : it; });
   cart.items = items;
 } else if (cmd === "remove") args.forEach((n) => { const it = find(n); cart.items = cart.items.filter((x) => x !== it); });
