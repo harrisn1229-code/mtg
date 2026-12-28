@@ -336,7 +336,7 @@ test("Ramunap Hydra: +1/+1 as long as there is a Desert card in your graveyard (
 
 // ------------------------------------------------------------------ Jessica, Blackblade
 test("Reverend Mother Jessica: attacking taps up to one lesser-power creature of each opponent and goads it; prowess triggers twice", () => {
-  const g = setup({ p0: { battlefield: ["Reverend Mother Jessica"] }, p1: { battlefield: ["Llanowar Elves", "Primeval Titan"] } });
+  const g = setup({ p0: { battlefield: ["Reverend Mother Jessica"] }, p1: { battlefield: ["Llanowar Elves", "Rampaging Baloths"] } });
   toMain(g);
   const jess = one(g, "Reverend Mother Jessica");
   jess.sick = false;
@@ -347,7 +347,7 @@ test("Reverend Mother Jessica: attacking taps up to one lesser-power creature of
   g.respond({ attacks: [{ obj: jess.id, defender: cand.defenders[0] }] });
   assert.equal(g.request.kind, "choose");
   const labels = g.request.options.map((o) => o.label);
-  assert.ok(labels.some((l) => l.includes("Llanowar Elves")) && !labels.some((l) => l.includes("Primeval")), "only creatures with lesser power: " + labels.join(","));
+  assert.ok(labels.some((l) => l.includes("Llanowar Elves")) && !labels.some((l) => l.includes("Baloths")), "only creatures with lesser power: " + labels.join(","));
   choose(g, "Llanowar Elves");
   resolveAll(g);
   const elves = byName(g, "Llanowar Elves", "battlefield", 1)[0];

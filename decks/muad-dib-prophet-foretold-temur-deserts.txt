@@ -5,7 +5,7 @@ archetype: Deserts / landfall / play from the top of the library
 bracket: 3
 status: building
 created: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-27
 
 # Commander
 1 Muad'Dib, Prophet Foretold (sld) 2918 *F* // See the top card any time; every land drop can mill a card, and once four card types sit in your graveyard you can play lands and cast spells straight off the top of your library.
@@ -91,7 +91,7 @@ updated: 2026-12-22
 # Finishers
 1 Shai-Hulud (sld) 2920 // Indestructible 12/12 trampler; on entering it wipes every artifact and enchantment and fetches you a land for each player hit.
 1 Sandwurm Convergence (sld) 2922 // Fliers can't attack you, and a 5/5 Wurm arrives every end step.
-1 Primeval Titan (ima) 183 // Fetches two lands on entering and attacking — grab the utility Deserts.
+1 Ulvenwald Hydra (m3c) 250 // Fetches any land when it enters, like a utility Desert, for a landfall trigger. It's as big as your land count, and reach lets it block fliers.
 1 Quicksilver Amulet (sld) 2924 // The Thumper: {4} puts a creature from your hand onto the battlefield — calls Shai-Hulud or Avenger in at instant speed.
 
 # Lands
