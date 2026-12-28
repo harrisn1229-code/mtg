@@ -2154,7 +2154,7 @@
     const c = getCard(it.k), o = offerAt(it, s), pr = cartPrice(it), spec = c && isSpecial(c, it.finish), one = s === "ebay" && o;
     const warn = (t) => '<span class="warn">' + t + "</span>";
     const sub = it.have ? warn("You have this now")
-      : s === "ck" ? (o && o.stock === 0 ? warn("Not in stock at last check") : spec && !(o && o.edition) ? warn("Will be the cheapest printing") : o && o.edition ? (o.cond && o.cond !== "NM" ? cap(COND[o.cond] || esc(o.cond)) + " · " : "") + esc(o.edition) : "Any printing")
+      : s === "ck" ? (o && o.stock === 0 ? warn("Not in stock at last check") : spec && !(o && o.edition) ? warn("Will be the cheapest printing") : o && o.edition ? (o.stock === 1 && o.price >= 5 ? "Last one · " : "") + (o.cond && o.cond !== "NM" ? cap(COND[o.cond] || esc(o.cond)) + " · " : "") + esc(o.edition) : "Any printing")
       : o ? esc(one && o.seller ? o.seller + (o.rating ? " (" + o.rating + ")" : "") : (o.what || "Picked listing").replace(/^Near mint · /, "")) : s === "ebay" ? "Opens a search, top-rated sellers" : "Price not checked there yet";
     // Under the price: shipping when it's extra, else what the other shop charges.
     const l = listing(it), ck = (state.cart.info[it.id] || {}).ck, small = one && o.ship ? "+" + money(o.ship) + " ship" : it.have || spec ? (one ? "free ship" : "")
