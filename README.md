@@ -22,8 +22,11 @@ The Play tab runs your decks against an AI opponent with rules enforced (Command
 Lists > Cart is what you're about to buy, one section per shop. "Buy missing" on a deck fills it, and any card can be added from its sheet.
 
 - Card Kingdom takes the whole list in one link: its deck builder (`cardkingdom.com/builder?c=1 Sol Ring%0A1 Farseek`) opens with the list filled in, picks the cheapest copy of each card and adds them all to the cart there.
-- Two or three big eBay sellers count as shops too (`sellers` in `data/cart.json`: well rated, lots sold, fair prices, one shipping charge). eBay has no link that fills a cart, so the button opens that seller's page showing only your cards.
+- A few big eBay sellers count as shops too (`sellers` in `data/cart.json`: well rated, lots sold, fair prices, one shipping charge). eBay has no link that fills a cart, so the button opens that seller's page showing only your cards.
 - A card none of them has goes under Other eBay sellers and opens its own listing, or a search of top-rated sellers when none is picked.
+- Once Claude has put the eBay cards in the real eBay cart (`tools/cart.mjs added`), one "Your eBay cart" button replaces those pages.
+
+How cards are split: compare every card at both shops, and buy it on eBay when that saves more than 50 cents after shipping and a seller's discount. Close calls stay at Card Kingdom, because its cart fills in one tap, and its order should stay over $75 so it ships free. Someone who isn't one of the shops has to save more than $2.50 on a card, or be the only one who has it. Cards under $1 at Card Kingdom stay there, since eBay prices start at $0.99. Near mint on eBay. Each row shows the other shop's price, and `node tools/cart.mjs show` flags anything that's cheaper on the other side.
 
 Tap a card to buy it from another shop. `data/cart.json` is the cart Claude publishes: the list, those sellers, Card Kingdom's price and stock, and the picked eBay listings. Edit it with `tools/cart.mjs` (its header lists the commands) and push. The app loads it on its own, or offers it when the cart was changed on the phone since. Changes made on the phone stay on the phone; "Send this list to Claude" passes them back.
 

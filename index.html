@@ -393,7 +393,7 @@
   .crow .main{flex:1;min-width:0}
   .crow .n{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .crow .s{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .crow .warn{color:var(--warn);font-weight:600}
+  .crow .warn,.cartcta .warn{color:var(--warn);font-weight:600}
   .crow .p{flex:none;text-align:right;font-weight:650;font-size:15px;font-variant-numeric:tabular-nums}
   .crow .p small{display:block;font-weight:500;font-size:11.5px;color:var(--muted)}
   .crow .go{flex:none;width:44px;height:52px;margin-right:-12px;display:grid;place-items:center;color:var(--accent-text)}
@@ -2039,13 +2039,29 @@
     const c = getCard(it.k);
     return { p: c ? cardPrice(c, it.finish) : null, sure: false };
   }
-  // A seller ships everything you buy from them together. Anyone else is one listing, one shipping charge.
-  function cartShip(items){
-    const by = {};
-    items.forEach((it) => { const s = shopOf(it); if (s === "ebay") by[it.id] = (offerAt(it, s) || {}).ship || 0; else if (s !== "ck") by[s] = sellers()[s].ship || 0; });
-    return Object.values(by).reduce((a, n) => a + n, 0);
+  // What a list costs at one shop. A seller ships everything you buy from them together, and some take a percentage off
+  // bigger orders. Anyone else is one listing, one shipping charge.
+  const shopOff = (sel, sum) => sel && sel.off && sum >= (sel.over || 0) ? Math.round(sum * sel.off) / 100 : 0;
+  function shopTotal(s, items){
+    const sum = items.reduce((a, it) => a + (cartPrice(it).p || 0) * it.qty, 0), sel = sellers()[s];
+    return s === "ck" ? sum : sel ? sum - shopOff(sel, sum) + (items.length ? sel.ship || 0 : 0) : sum + items.reduce((a, it) => a + ((offerAt(it, s) || {}).ship || 0), 0);
   }
-  const cartTotal = (items) => items.reduce((a, it) => a + (cartPrice(it).p || 0) * it.qty, 0) + cartShip(items);
+  // What's left of a seller's prices once your order there is big enough for their discount.
+  const offRate = (s) => { const sel = sellers()[s]; return sel && sel.off && cartItems(s).reduce((a, it) => a + (cartPrice(it).p || 0) * it.qty, 0) >= (sel.over || 0) ? 1 - sel.off / 100 : 1; };
+  function cartTotal(items){
+    const by = {};
+    items.forEach((it) => { const s = shopOf(it); (by[s] = by[s] || []).push(it); });
+    return Object.keys(by).reduce((a, s) => a + shopTotal(s, by[s]), 0);
+  }
+  // Card Kingdom's price for a card, when its copy is the same thing: a Dune card's regular printing isn't.
+  function ckPrice(it){ const c = getCard(it.k), o = (state.cart.info[it.id] || {}).ck; return o && !(c && isSpecial(c, it.finish)) && o.price != null ? o.price : null; }
+  // How much less the eBay cards cost, shipping included, than the same cards would at Card Kingdom.
+  function cartSaves(){
+    const same = cartItems().filter((it) => shopOf(it) !== "ck" && ckPrice(it) != null && cartPrice(it).sure);
+    return same.reduce((a, it) => a + ckPrice(it) * it.qty, 0) - cartTotal(same);
+  }
+  // Cards Claude has put in your real eBay cart.
+  const inEbay = (it) => { const s = shopOf(it), o = s !== "ck" && offerAt(it, s); return !!(o && o.added); };
   const cartLine = (it) => { const c = getCard(it.k); return it.qty + " " + (c ? shopName(c) : it.name); };
   function ckLinks(items){
     const out = [];
@@ -2072,7 +2088,7 @@
   }
   function cartAsk(){
     const own = Object.keys(sellers()).map(shopLabel);
-    return "Build my card cart from this list. Use Card Kingdom" + (own.length ? " and my eBay shops (" + own.join(", ") + ")" : " and one or two big, well-rated eBay sellers") + ", keep as many cards as you can at each, and only pick another seller for a card none of them has. Check prices and stock, then update the cart in my cards app.\n\n" +
+    return "Build my card cart from this list. Compare Card Kingdom with " + (own.length ? "my eBay shops (" + own.join(", ") + ")" : "one or two big, well-rated eBay sellers") + " card by card, and move a card to eBay when that saves more than 50 cents. Keep the Card Kingdom order over $75 so it ships free. Only pick another seller for a card my shops don't have or when that saves more than $2.50. Then update the cart in my cards app.\n\n" +
       cartItems().map((it) => { const c = getCard(it.k); return cartLine(it) + (c && isSpecial(c, it.finish) ? " (" + c.set + ") " + c.cn + (it.finish !== "nonfoil" ? " " + it.finish : "") : ""); }).join("\n");
   }
 
@@ -2104,7 +2120,7 @@
   // Prices and listings from a published cart, kept for any of those cards you add later.
   function cartInfo(pub){
     const C = state.cart; C.info = {}; C.checked = pub.checked || ""; C.sellers = pub.sellers || {};
-    pub.items.forEach((p) => { const c = getCard(pubKey(p)); C.info[c ? cartIdOf(c, p.finish) : "n:" + fold(p.name)] = { store: p.store, ck: p.ck, ebay: p.ebay }; });
+    pub.items.forEach((p) => { const c = getCard(pubKey(p)); C.info[c ? cartIdOf(c, p.finish) : "n:" + fold(p.name)] = { name: p.name, store: p.store, ck: p.ck, ebay: p.ebay }; });
   }
   async function cartLoad(pub, quiet){
     const need = pub.items.filter((p) => !getCard(pubKey(p)));
@@ -2139,24 +2155,36 @@
     const warn = (t) => '<span class="warn">' + t + "</span>";
     const sub = it.have ? warn("You have this now")
       : s === "ck" ? (o && o.stock === 0 ? warn("Not in stock at last check") : spec && !(o && o.edition) ? warn("Will be the cheapest printing") : o && o.edition ? (o.cond && o.cond !== "NM" ? cap(COND[o.cond] || esc(o.cond)) + " · " : "") + esc(o.edition) : "Any printing")
-      : o ? esc(one && o.seller ? o.seller + (o.rating ? " (" + o.rating + ")" : "") : (o.what || "Picked listing").replace(/^Near mint · /, "")) : s === "ebay" ? "Opens a search, top-rated sellers" : "Not checked there yet";
+      : o ? esc(one && o.seller ? o.seller + (o.rating ? " (" + o.rating + ")" : "") : (o.what || "Picked listing").replace(/^Near mint · /, "")) : s === "ebay" ? "Opens a search, top-rated sellers" : "Price not checked there yet";
+    // Under the price: shipping when it's extra, else what the other shop charges.
+    const l = listing(it), ck = (state.cart.info[it.id] || {}).ck, small = one && o.ship ? "+" + money(o.ship) + " ship" : it.have || spec ? (one ? "free ship" : "")
+      : s === "ck" ? (l && l.price != null ? "eBay " + money(l.price * it.qty * offRate(l.seller)) : "") : ckPrice(it) != null ? "CK " + money(ckPrice(it) * it.qty) : ck && ck.stock === 0 ? "not at CK" : one ? "free ship" : "";
     const link = s === "ck" ? "" : '<a class="go" href="' + esc(shopLink(it, s)) + '" target="_blank" rel="noopener" data-seen="' + esc(it.id) + '" aria-label="Open ' + esc(cartName(it)) + ' on eBay">' + (it.seen ? ICON.check : ICON.ext) + "</a>";
     return '<div class="crow' + (it.on ? "" : " off") + (it.seen ? " seen" : "") + '"><button class="ck" role="checkbox" aria-checked="' + !!it.on + '" data-act="cartOn" data-id="' + esc(it.id) + '" aria-label="Buy ' + esc(cartName(it)) + '"><i>' + ICON.check + "</i></button>" +
       '<button class="body" data-act="cartItem" data-id="' + esc(it.id) + '"><span class="thumb">' + cimg(c, "small") + '</span><span class="main"><div class="n">' + (it.qty > 1 ? it.qty + "× " : "") + esc(cartName(it)) + '</div><div class="s">' + sub + "</div></span>" +
-      '<span class="p">' + (pr.p == null ? "—" : (pr.sure ? "" : "~") + money(pr.p * it.qty)) + (one ? "<small>" + (o.ship ? "+" + money(o.ship) : "free ship") + "</small>" : "") + "</span></button>" + link + "</div>";
+      '<span class="p">' + (pr.p == null ? "—" : (pr.sure ? "" : "~") + money(pr.p * it.qty * offRate(s))) + (small ? "<small>" + small + "</small>" : "") + "</span></button>" + link + "</div>";
   }
   // One shop: who it is, one button for all your cards there, the cards, and "I ordered these".
   function shopPanel(s, list){
-    const on = list.filter((it) => it.on), n = qtyOf(on), sel = sellers()[s];
-    const links = !on.length ? [] : s === "ck" ? ckLinks(on) : sel ? sellerLinks(s, on) : [];
-    const about = s === "ck" ? [cartTotal(on) >= CK_FREE ? "Free shipping" : "Free shipping over $" + CK_FREE] : sel ? ["eBay · " + esc(sel.rating) + " positive · " + esc(sel.sold) + " sold", sel.ship ? money(sel.ship) + " shipping for the whole order" : "Free shipping"] : ["Cards none of your shops have. Each one opens its listing."];
-    const label = (l, i) => s === "ck" ? "Fill my Card Kingdom cart" + (links.length > 1 ? ", part " + (i + 1) + " of " + links.length : "") : links.length > 1 ? "Open " + (i ? "the next " : "the first ") + plural(l.n, "card") : "Open my " + plural(n, "card").replace(/^1 /, "") + " there";
+    const on = list.filter((it) => it.on), n = qtyOf(on), sel = sellers()[s], left = on.filter((it) => !inEbay(it)), m = qtyOf(left);
+    const links = !left.length ? [] : s === "ck" ? ckLinks(left) : sel ? sellerLinks(s, left) : [];
+    const about = s === "ck" ? [cartTotal(on) >= CK_FREE ? "Free shipping" : "Free shipping over $" + CK_FREE] : sel ? ["eBay · " + esc(sel.rating) + " positive · " + esc(sel.sold) + " sold", sel.ship ? money(sel.ship) + " shipping for the whole order" : "Free shipping"].concat(sel.off ? [sel.off + "% off orders over $" + sel.over + (offRate(s) < 1 ? ", taken off here" : "")] : []) : ["Cards your shops don't have, or charge more for."];
+    const label = (l, i) => s === "ck" ? "Fill my Card Kingdom cart" + (links.length > 1 ? ", part " + (i + 1) + " of " + links.length : "") : links.length > 1 ? "Open " + (i ? "the next " : "the first ") + plural(l.n, "card") : m < n ? "Open the other " + plural(m, "card").replace(/^1 /, "") + " there" : "Open my " + plural(m, "card").replace(/^1 /, "") + " there";
     const how = s === "ck" ? "There, tap <b>Find Cards</b>, then <b>Add Items to Cart</b>. It picks the cheapest copy of each card. Untick “G (Heavy Play)” first to skip worn ones."
-      : (n > 1 ? "They're all on one page. Open each one" : "Open it there") + (sel && sel.tip ? ", " + esc(sel.tip) + ", then" : " and") + " tap <b>Add to cart</b>.";
+      : (m > 1 ? "They're all on one page. Open each one" : "Open it there") + (sel && sel.tip ? ", " + esc(sel.tip) + ", then" : " and") + " tap <b>Add to cart</b>.";
     return '<div class="panel"><div class="shophd' + (links.length ? "" : " solo") + '"><div class="main"><h2>' + (sel || s === "ck" ? esc(shopLabel(s)) : "Other eBay sellers") + "</h2>" + about.map((t) => '<div class="s">' + t + "</div>").join("") + '</div><div class="p num">' + money(cartTotal(on)) + "<small>" + plural(n, "card") + "</small></div></div>" +
       (links.length ? '<div class="cartcta">' + links.map((l, i) => '<a class="btn pri block" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + label(l, i) + "</a>").join("") + '<p class="note">' + how + "</p></div>" : "") +
       list.map((it) => cartRow(it, s)).join("") +
       (n ? '<button class="row" data-act="cartOrdered" data-v="' + esc(s) + '">' + ICON.check + '<div class="main"><div class="t">I ordered these</div><div class="s">Moves them to your collection</div></div></button>' : "") + "</div>";
+  }
+  // The real eBay cart, once Claude has filled it: one button for every seller's cards, and what to take out if you've changed your mind here.
+  function ebayPanel(){
+    const C = state.cart, on = cartItems().filter(inEbay), ids = new Set(on.map((it) => it.id)), have = new Set(C.items.filter((it) => it.have).map((it) => it.id));
+    const extra = Object.keys(C.info).filter((id) => C.info[id].ebay && C.info[id].ebay.added && !ids.has(id) && !have.has(id)).map((id) => { const it = cartById(id); return it ? cartName(it) : C.info[id].name || ""; }).filter(Boolean);
+    if (!on.length && !extra.length) return "";
+    const day = Object.values(C.info).map((i) => (i.ebay && i.ebay.added) || "").sort().pop();
+    return '<div class="panel"><div class="shophd"><div class="main"><h2>Your eBay cart</h2><div class="s">' + plural(new Set(on.map((it) => listing(it).seller || it.id)).size, "seller") + ", one checkout</div></div>" + '<div class="p num">' + money(cartTotal(on)) + "<small>" + plural(qtyOf(on), "card") + "</small></div></div>" +
+      '<div class="cartcta"><a class="btn pri block" href="https://cart.ebay.com" target="_blank" rel="noopener">Review and check out on eBay</a><p class="note">Claude put these in your eBay cart on ' + esc(fmtDate(day)) + ". Prices can change until you check out." + (extra.length ? ' <b class="warn">Take out there too:</b> ' + esc(extra.join(", ")) + "." : "") + "</p></div></div>";
   }
   const cartScreen = {
     mount(){
@@ -2175,9 +2203,10 @@
         box.innerHTML = h + emptyHtml("Your cart is empty", "Add the cards a deck is missing, or open any card and tap Add to cart.", "<br>" + (d ? deckCartBtn(d).replace("missing<", "missing for " + esc(shortDeck(d.name)) + "<").replace("btn sm soft", "btn pri") : '<a class="btn pri" href="#/decks">Your decks</a>'));
         return;
       }
-      h += '<div class="summary num"><span><b>' + cartCount() + "</b> card" + (cartCount() === 1 ? "" : "s") + "</span><span>about <b>" + money(cartTotal(cartItems())) + "</b></span>" + (C.checked ? "<span>checked " + esc(fmtDate(C.checked)) + "</span>" : "") + "</div>";
+      h += '<div class="summary num"><span><b>' + cartCount() + "</b> card" + (cartCount() === 1 ? "" : "s") + "</span><span>about <b>" + money(cartTotal(cartItems())) + "</b></span>" + (cartSaves() >= 1 ? "<span>eBay saves <b>" + money(cartSaves()) + "</b></span>" : "") + (C.checked ? "<span>checked " + esc(fmtDate(C.checked)) + "</span>" : "") + "</div>";
       const byPrice = (a, b) => (b.on - a.on) || (cartPrice(b).p || 0) - (cartPrice(a).p || 0) || cartName(a).localeCompare(cartName(b));
-      ["ck"].concat(Object.keys(sellers()), "ebay").forEach((s) => { const list = C.items.filter((it) => shopOf(it) === s).sort(byPrice); if (list.length) h += shopPanel(s, list); });
+      let eb = false;
+      ["ck"].concat(Object.keys(sellers()), "ebay").forEach((s) => { const list = C.items.filter((it) => shopOf(it) === s).sort(byPrice); if (s !== "ck" && !eb){ eb = true; h += ebayPanel(); } if (list.length) h += shopPanel(s, list); });
       h += '<div class="sect"><h2>Claude</h2></div><div class="panel"><a class="row" data-ask href="' + esc("https://claude.ai/new?q=" + encodeURIComponent(cartAsk())) + '" target="_blank" rel="noopener">' + ICON.share + '<div class="main"><div class="t">Send this list to Claude</div><div class="s">Rechecks prices at your shops</div></div>' + ICON.chev + "</a></div>" +
         '<p class="note" style="margin-top:10px">A ~ is the market price from Scryfall, not a shop price. Tap a card to change how many, switch shops or remove it.</p>';
       box.innerHTML = h;
@@ -2189,8 +2218,8 @@
     const shop = (s) => {
       const o = offerAt(it, s), priced = o && o.price != null, name = s === "ebay" ? (o && o.seller ? o.seller + " on eBay" : "Any eBay seller") : shopLabel(s);
       const text = s === "ck" ? (priced ? esc(o.edition) + " · " + (COND[o.cond] || esc(o.cond)) + (o.stock ? " · " + o.stock + " in stock" : "") : o ? "Not in stock at last check" : "The cheapest copy they have")
-        : o ? esc(o.what || "Picked listing") + (o.note ? "<br>" + esc(o.note) : "") : s === "ebay" ? "Top-rated sellers, cheapest first" : "Not checked there yet";
-      return '<div class="crow"><button class="body" role="radio" aria-checked="' + (s === at) + '" data-act="cartStore" data-id="' + esc(id) + '" data-v="' + esc(s) + '"><span class="ck"><i>' + ICON.check + '</i></span><span class="main"><div class="n">' + esc(name) + '</div><div class="s">' + text + '</div></span><span class="p">' + (priced ? money(o.price) + (s === "ebay" ? "<small>" + (o.ship ? "+" + money(o.ship) : "free ship") + "</small>" : "") : "") + "</span></button>" +
+        : o ? esc(o.what || "Picked listing") + (o.note ? "<br>" + esc(o.note) : "") : s === "ebay" ? "Top-rated sellers, cheapest first" : "See what they have";
+      return '<div class="crow"><button class="body" role="radio" aria-checked="' + (s === at) + '" data-act="cartStore" data-id="' + esc(id) + '" data-v="' + esc(s) + '"><span class="ck"><i>' + ICON.check + '</i></span><span class="main"><div class="n">' + esc(name) + '</div><div class="s">' + text + '</div></span><span class="p">' + (priced ? money(o.price * offRate(s)) + (s === "ebay" ? "<small>" + (o.ship ? "+" + money(o.ship) : "free ship") + "</small>" : "") : "") + "</span></button>" +
         '<a class="go" href="' + esc(shopLink(it, s)) + '" target="_blank" rel="noopener" aria-label="See it at ' + esc(name) + '">' + ICON.ext + "</a></div>";
     };
     return '<h2 id="sheetTitle">' + esc(cartName(it)) + '</h2><p class="lead">' + (spec ? esc((c.flavor_name ? c.name + " · " : "") + c.set_name + " #" + c.cn + (it.finish !== "nonfoil" ? " · " + FINISH_LABEL[it.finish] : "")) : "Any printing") + "</p>" +
@@ -2216,6 +2245,7 @@
         const f = (c.finishes || []).length && c.finishes.indexOf(it.finish) < 0 ? c.finishes[0] : it.finish, k = ekey(c.set, c.cn, f), ex = state.collection[k];
         if (ex) ex.qty += it.qty; else state.collection[k] = { set: c.set, cn: c.cn, finish: f, qty: it.qty, added: today() };
       });
+      list.forEach((it) => { const l = listing(it); if (l) delete l.added; });
       state.cart.items = state.cart.items.filter((it) => list.indexOf(it) < 0);
       touch(); save("collection"); cartEdited();
     });
